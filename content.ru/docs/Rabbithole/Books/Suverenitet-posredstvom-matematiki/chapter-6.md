@@ -9,6 +9,11 @@ bookFlatSection: false
 bookToc: true
 date: 2019-05-18
 weight: 7
+audio:
+  label: "Редкость"
+  url: "https://audio.21ideas.org/podcasts/books/sovereignty-through-math/chapter-06.mp3"
+  mimeType: "audio/mpeg"
+  durationSeconds: 529
 ---
 
 {{< details "Оглавление" "..." >}}
