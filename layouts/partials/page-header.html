@@ -8,6 +8,16 @@
     </picture>
 </div>
 {{ end }}
+{{- range $t := .Translations }}
+{{- with $t.Site.Params.translationOffer }}
+<div class="markdown translation-offer" data-lang="{{ $t.Language.Lang }}" lang="{{ $t.Language.Lang }}" data-nosnippet>
+  <blockquote class="book-hint warning">
+    <button type="button" aria-label="{{ .close }}">×</button>
+    {{ cond $.IsHome .site .page }} <a href="{{ $t.RelPermalink }}">{{ .link }}</a>
+  </blockquote>
+</div>
+{{- end }}
+{{- end }}
 <h1>
     {{ if .Params.H1 }}
     {{ .Params.H1 }}
