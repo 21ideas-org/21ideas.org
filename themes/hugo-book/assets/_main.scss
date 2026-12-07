@@ -171,9 +171,14 @@ body[dir="rtl"] .book-menu {
     line-height: 0;
   }
 
-  img.book-icon {
+  img.book-icon,
+  .book-header-spacer {
     height: 1.5em;
     width: 1.5em;
+  }
+
+  .book-header-spacer {
+    flex-shrink: 0;
   }
 }
 

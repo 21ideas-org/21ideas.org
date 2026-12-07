@@ -1,3 +1,12 @@
+{{- $showDesktopToc := default true .Site.Params.BookToC -}}
+{{- $toc := "" -}}
+{{- if $showDesktopToc -}}
+  {{- $tocOutput := newScratch -}}
+  {{- template "toc" (dict "Page" . "Output" $tocOutput) -}}
+  {{- $toc = $tocOutput.Get "html" -}}
+{{- end -}}
+{{- $tocLinks := findRE `(?i)<a\s+(?:[^>]*\s)?href\s*=\s*["'][^"']+["']` $toc 1 -}}
+{{- $showMobileToc := and (default true .Params.BookToC) (gt (len $tocLinks) 0) -}}
 <!DOCTYPE html>
 <html lang="{{ .Site.Language.Lang }}" dir="{{ .Site.Language.Direction | default "ltr" }}">
 <head>
@@ -8,7 +17,9 @@
 </head>
 <body dir="{{ .Site.Language.Direction | default "ltr" }}">
   <input type="checkbox" class="hidden toggle" id="menu-control" />
+  {{ if $showMobileToc }}
   <input type="checkbox" class="hidden toggle" id="toc-control" />
+  {{ end }}
   <main class="container flex">
     <aside class="book-menu">
       <div class="book-menu-content">
@@ -18,7 +29,10 @@
 
     <div class="book-page book-page-{{ .Kind }}">
       <header class="book-header">
-        {{ template "header" . }} <!-- Mobile layout header -->
+        {{ partial "docs/header" (dict "Page" . "ShowToc" $showMobileToc) }}
+        {{ if $showMobileToc }}
+        <aside class="hidden clearfix">{{ $toc }}</aside>
+        {{ end }}
       </header>
 
       {{ partial "docs/inject/content-before" . }}
@@ -35,10 +49,10 @@
       <label for="menu-control" class="hidden book-menu-overlay"></label>
     </div>
 
-    {{ if default true .Site.Params.BookToC }}
+    {{ if $showDesktopToc }}
     <aside class="book-toc">
       <div class="book-toc-content">
-        {{ template "toc" . }} <!-- Table of Contents -->
+        {{ $toc }} <!-- Table of Contents -->
       </div>
     </aside>
     {{ end }}
@@ -57,16 +71,6 @@
 
 {{ define "menu" }}
   {{ partial "docs/menu" . }}
-{{ end }}
-
-{{ define "header" }}
-  {{ partial "docs/header" . }}
-
-  {{ if default true .Site.Params.BookToC }}
-  <aside class="hidden clearfix">
-    {{ template "toc" . }}
-  </aside>
-  {{ end }}
 {{ end }}
 
 {{ define "footer" }}
@@ -89,5 +93,5 @@
 {{ end }}
 
 {{ define "toc" }}
-  {{ partial "docs/toc" . }}
+  {{ .Output.Set "html" (partial "docs/toc" .Page) }}
 {{ end }}

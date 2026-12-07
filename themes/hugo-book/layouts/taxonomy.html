@@ -9,5 +9,5 @@
 {{ end }}
 
 {{ define "toc" }}
-  {{ partial "docs/taxonomy" . }}
+  {{ .Output.Set "html" (partial "docs/taxonomy" .Page) }}
 {{ end }}
