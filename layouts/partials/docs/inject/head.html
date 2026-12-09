@@ -14,3 +14,49 @@
 <link rel="stylesheet" href="{{ $audioCSS.RelPermalink }}" integrity="{{ $audioCSS.Data.Integrity }}">
 <script defer src="{{ $audioJS.RelPermalink }}" integrity="{{ $audioJS.Data.Integrity }}"></script>
 {{- end -}}
+
+{{- /* Translation offer: shown when the reader prefers another site language */ -}}
+{{- $langs := slice }}{{ $offers := slice }}
+{{- range hugo.Sites }}
+  {{- $langs = $langs | append .Language.Lang }}
+  {{- $offers = $offers | append (printf "[data-offer=%s] .translation-offer[data-lang=%s]" .Language.Lang .Language.Lang) }}
+{{- end }}
+<style>
+.translation-offer { display: none; margin-top: 1.34rem; }
+{{ delimit $offers ", " | safeCSS }} { display: block; }
+[data-offer] .translation-offer + h1 { margin-top: 1.34rem; }
+.translation-offer blockquote { margin: 0; }
+.translation-offer button { float: right; margin-left: 1em; padding: 0; border: 0; background: none; color: inherit; font: inherit; font-size: 1.25em; line-height: 1; cursor: pointer; }
+</style>
+<script>
+(function () {
+  if (/bot|crawl|spider|slurp/i.test(navigator.userAgent)) return;
+  var root = document.documentElement, page = root.lang, saved, dismissed;
+  var langs = {{ $langs }}, base = {{ hugo.Sites.Default.Language.Lang }};
+  function langOf(url) {
+    var prefix = new URL(url, location.href).pathname.split('/')[1];
+    return prefix !== base && langs.indexOf(prefix) > -1 ? prefix : base;
+  }
+  function save(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
+  try { saved = localStorage.getItem('lang'); dismissed = localStorage.getItem('lang.dismissed'); } catch (e) {}
+  if (langs.indexOf(saved) < 0) saved = null;
+  var browser = (navigator.languages || [navigator.language]).map(function (tag) {
+    return String(tag).split('-')[0].toLowerCase();
+  });
+  var want = saved || (browser.indexOf(page) > -1 ? page : browser.filter(function (lang) {
+    return langs.indexOf(lang) > -1;
+  })[0] || {{ site.Params.languageFallback }});
+  if (want !== page && want !== dismissed) root.setAttribute('data-offer', want);
+  document.addEventListener('click', function (event) {
+    var target = event.target.closest('.book-languages a[href], .translation-offer a, .translation-offer button');
+    if (!target) return;
+    if (target.tagName === 'BUTTON') {
+      save('lang.dismissed', want);
+      root.removeAttribute('data-offer');
+    } else {
+      save('lang', langOf(target.href));
+      save('lang.dismissed', '');
+    }
+  });
+})();
+</script>

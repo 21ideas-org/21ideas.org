@@ -33,6 +33,12 @@ languages:
     label: English
     contentDir: content.en
     weight: 2
+    params:
+      translationOffer:
+        site: "This site is also available in English."
+        page: "This page is also available in English."
+        link: "Read in English"
+        close: "Close"
     menus:
       after:
         - name: GM, bitcoiner
@@ -46,6 +52,12 @@ languages:
     locale: ru-RU
     contentDir: content.ru
     weight: 1
+    params:
+      translationOffer:
+        site: "Этот сайт доступен и на русском."
+        page: "Эта страница доступна и на русском."
+        link: "Читать на русском"
+        close: "Закрыть"
     menus:
       after:
         - name: Сторожевая вышка
@@ -57,6 +69,9 @@ menu:
   # after: []
 
 params:
+  # Language offered when the browser prefers none of the site languages.
+  languageFallback: en
+
   # Site Lightning address to receive donations.
   LightningAddress: "21ideas@getalby.com"
 
