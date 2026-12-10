@@ -73,7 +73,17 @@ test('Hugo renders audio only on the published Russian chapters, before its text
     assert.match(chapter6, /<audio controls preload=none/);
     assert.ok(chapter6.indexOf('<h1>') < chapter6.indexOf('data-audio-player'));
     assert.ok(chapter6.indexOf('data-audio-player') < chapter6.indexOf('<article'));
-    for (const url of ['suverenitet-posredstvom-matematiki/glava-7',
+    const chapter7 = page('suverenitet-posredstvom-matematiki/glava-7');
+    assert.match(chapter7, /data-audio-player/);
+    assert.match(chapter7, /src=https:\/\/audio\.21ideas\.org\/podcasts\/books\/sovereignty-through-math\/chapter-07\.mp3/);
+    assert.match(chapter7, /data-audio-duration=875/);
+    assert.match(chapter7, /class=audio-heading>Ходл Он<\/p>/);
+    assert.match(chapter7, /0:00 \/ 14:35/);
+    assert.match(chapter7, /<audio controls preload=none/);
+    assert.ok(chapter7.indexOf('<h1>') < chapter7.indexOf('data-audio-player'));
+    assert.ok(chapter7.indexOf('data-audio-player') < chapter7.indexOf('<article'));
+    for (const url of ['suverenitet-posredstvom-matematiki/glava-8',
+      'en/suverenitet-posredstvom-matematiki/glava-7',
       'en/suverenitet-posredstvom-matematiki/glava-6',
       'en/suverenitet-posredstvom-matematiki/glava-5',
       'en/suverenitet-posredstvom-matematiki/glava-4',
