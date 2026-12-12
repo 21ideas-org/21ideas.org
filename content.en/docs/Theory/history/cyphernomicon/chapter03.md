@@ -10,6 +10,8 @@ bookToc: true
 Original text: Timothy C. May, "The Cyphernomicon", 1994.
 {{< /hint >}}
 
+{{< book-toc >}}
+
 ## 3.1. copyright
 
 THE  CYPHERNOMICON: Cypherpunks FAQ and More, Version 0.666, 1994-09-10, Copyright Timothy C. May. All rights reserved. See the detailed disclaimer. Use short sections under "fair use" provisions, with appropriate credit, but don't put your name on my words.
@@ -429,3 +431,4 @@ THE  CYPHERNOMICON: Cypherpunks FAQ and More, Version 0.666, 1994-09-10, Copyrig
   - a kind of crypto underground, to spread crypto tools, to help sow discord, to undermine corrupt governments (to my mind, all governments now on the planet are intrinsically corrupt and need to be undermined)
   - links to the criminal underworlds of these countries is one gutsy thing to consider....fraught with dangers, but ultimately destabilizing of governments
 
+{{< book-toc >}}

@@ -10,6 +10,8 @@ bookToc: true
 Original text: Timothy C. May, "The Cyphernomicon", 1994.
 {{< /hint >}}
 
+{{< book-toc >}}
+
 ## 1.1. copyright
 
 THE  CYPHERNOMICON: Cypherpunks FAQ and More, Version 0.666, 1994-09-10, Copyright Timothy C. May. All rights reserved. See the detailed disclaimer. Use short sections under "fair use" provisions, with appropriate credit, but don't put your name on my words.
@@ -211,3 +213,4 @@ THE  CYPHERNOMICON: Cypherpunks FAQ and More, Version 0.666, 1994-09-10, Copyrig
 1.10.4.
   - Written and compiled by Tim May, except as noted by credits. (Influenced by years of good posts on the Cypherpunks list.) Permission is granted to post and distribute this document in an unaltered and complete state, for non-profit and educational purposes only. Reasonable quoting under "fair use" provisions is permitted. See the detailed disclaimer of responsibilities and liabilities in the Introduction chapter.
 
+{{< book-toc >}}

@@ -10,6 +10,8 @@ bookToc: true
 Original text: Timothy C. May, "The Cyphernomicon", 1994.
 {{< /hint >}}
 
+{{< book-toc >}}
+
 ## 17.1. copyright
 
 THE  CYPHERNOMICON: Cypherpunks FAQ and More, Version 0.666, 1994-09-10, Copyright Timothy C. May. All rights reserved. See the detailed disclaimer. Use short sections under "fair use" provisions, with appropriate credit, but don't put your name on my words.
@@ -452,3 +454,4 @@ The precise form may be unpredictable, but certain end states are fairly easy to
 
   - to ensure spoofing and counterfeiting is reduced (recall Habitat's problems with people figuring out the loopholes)
 
+{{< book-toc >}}

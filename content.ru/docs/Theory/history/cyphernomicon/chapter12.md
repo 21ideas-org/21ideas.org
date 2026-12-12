@@ -10,6 +10,8 @@ bookToc: true
 Оригинал: Timothy C. May, «The Cyphernomicon», 1994. Перевод на русский: [KeyspaceDecay](https://github.com/KeyspaceDecay), 21ideas.
 {{< /hint >}}
 
+{{< book-toc >}}
+
 ## 12.1. авторские права
 
    THE CYPHERNOMICON («Шифрономикон»): Cypherpunks FAQ and More,
@@ -1510,3 +1512,4 @@ bookToc: true
      мошенничество (людей, дизавуирующих контракты заявлениями
      о краже ключа).
 
+{{< book-toc >}}

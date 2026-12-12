@@ -10,6 +10,8 @@ bookToc: true
 Original text: Timothy C. May, "The Cyphernomicon", 1994.
 {{< /hint >}}
 
+{{< book-toc >}}
+
 ## 8.1. copyright
 
 THE  CYPHERNOMICON: Cypherpunks FAQ and More, Version 0.666, 1994-09-10, Copyright Timothy C. May. All rights reserved. See the detailed disclaimer. Use short sections under "fair use" provisions, with appropriate credit, but don't put your name on my words.
@@ -1202,3 +1204,4 @@ group.name@demon.co.uk group.name@news.demon.co.uk group.name@bull.com group.nam
 
   - Anonymous AIDS testing. Kits for self-testing have been under FDA review for 5 years, but counseling advocates have delayed release on the grounds that some people will react badly and perhaps kill themselves upon getting a positive test result...they want the existing system to prevail. (I mention this to show that anonymous systems are somtimes opposed for ideological reasons.)
 
+{{< book-toc >}}

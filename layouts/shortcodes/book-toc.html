@@ -1,0 +1,15 @@
+{{- $page := .Page -}}
+{{- $section := $page.CurrentSection -}}
+{{- $label := cond (eq $page.Language.Lang "en") "Contents" "Оглавление" -}}
+<details>
+  <summary>{{ $label }}</summary>
+  <div class="markdown-inner">
+    <ol>
+      {{- range $section.Pages.ByWeight }}
+      {{- if .Title }}
+      <li><a href="{{ .RelPermalink }}"{{ if eq . $page }} aria-current="page"{{ end }}>{{ .Title }}</a></li>
+      {{- end }}
+      {{- end }}
+    </ol>
+  </div>
+</details>

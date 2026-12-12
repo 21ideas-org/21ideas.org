@@ -10,6 +10,8 @@ bookToc: true
 Original text: Timothy C. May, "The Cyphernomicon", 1994.
 {{< /hint >}}
 
+{{< book-toc >}}
+
 ## 20.1. copyright
 
 THE  CYPHERNOMICON: Cypherpunks FAQ and More, Version 0.666, 1994-09-10, Copyright Timothy C. May. All rights reserved. See the detailed disclaimer. Use short sections under "fair use" provisions, with appropriate credit, but don't put your name on my words.
@@ -95,3 +97,5 @@ Tim May or an agent of his has been advised of the possibility of such damages. 
 Cypherpunks. Certain ideas are explored which, if implemented, would be illegal to various extents in most countries in the world. Think of these explorations of ideas as just that.
 
 ## 20.8. I've decided to release this before the RSA patents run out...
+
+{{< book-toc >}}

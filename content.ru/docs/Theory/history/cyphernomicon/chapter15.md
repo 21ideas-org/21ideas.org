@@ -10,6 +10,8 @@ bookToc: true
 Оригинал: Timothy C. May, «The Cyphernomicon», 1994. Перевод на русский: [KeyspaceDecay](https://github.com/KeyspaceDecay), 21ideas.
 {{< /hint >}}
 
+{{< book-toc >}}
+
 ## 15.1. авторские права
 
    THE CYPHERNOMICON («Шифрономикон»): Cypherpunks FAQ and More,
@@ -357,3 +359,4 @@ bookToc: true
   - сбор денег на убийство кого-то — пример, хоть и
      малоприятный
 
+{{< book-toc >}}

@@ -10,6 +10,8 @@ bookToc: true
 Original text: Timothy C. May, "The Cyphernomicon", 1994.
 {{< /hint >}}
 
+{{< book-toc >}}
+
 ## 12.1. copyright
 
 THE  CYPHERNOMICON: Cypherpunks FAQ and More, Version 0.666, 1994-09-10, Copyright Timothy C. May. All rights reserved. See the detailed disclaimer. Use short sections under "fair use" provisions, with appropriate credit, but don't put your name on my words.
@@ -154,8 +156,7 @@ But also an area that is even more detailed than is crypto. And endless confusio
 
 "In this system, a piece of cash is a pair (x, f(x)^di), where f() is a one-way function.  MD5 would be a reasonable choice for f(), but notice that it produces a 128-bit result.  f() should take this 128-bit output of MD5 and "reblock" it to be an multi-precision number by padding it; PGP has a "preblock" routine which does this, following the PKCS standard.
 
-"The way the process works, with the blinding, is like this.  The user chooses a random x.  This should probably be at least 64 or 128 bits, enough to preclude exhaustive search.  He calculates f(x), which is what he wants the bank to sign by raising to the power di.  But rather than sending f(x) to the bank directly, the user first blinds it by choosing a random number r, and calculating D=f(x)
-      - r^ei.  (I should make it clear that ^ is the power operator, not xor.)  D is what he sends to the bank, along with some information about what ei is, which tells the denomination of the cash, and also information about his account number."  [Hal Finney, 1993-12-04]
+"The way the process works, with the blinding, is like this.  The user chooses a random x.  This should probably be at least 64 or 128 bits, enough to preclude exhaustive search.  He calculates f(x), which is what he wants the bank to sign by raising to the power di.  But rather than sending f(x) to the bank directly, the user first blinds it by choosing a random number r, and calculating D=f(x) * r^ei.  (I should make it clear that ^ is the power operator, not xor.)  D is what he sends to the bank, along with some information about what ei is, which tells the denomination of the cash, and also information about his account number."  [Hal Finney, 1993-12-04]
 
 **12.5.4. "What is happening with DigiCash?"**
 
@@ -634,3 +635,4 @@ In 1994 thing heated up on several fronts:
   - Contracts are the essence...what contracts do people voluntarily enter into?
   - And locality--who better to keep keys secure than the owner? Anything that transfers blame to "the banks" or to "society" breaks the feedback loop of responsibility, provides an "out" for the lazy, and encourages fraud (people who disavow contracts by claiming their key was stolen).
 
+{{< book-toc >}}

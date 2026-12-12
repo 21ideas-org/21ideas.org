@@ -10,6 +10,8 @@ bookToc: true
 Original text: Timothy C. May, "The Cyphernomicon", 1994.
 {{< /hint >}}
 
+{{< book-toc >}}
+
 ## 19.1. copyright
 
 THE  CYPHERNOMICON: Cypherpunks FAQ and More, Version 0.666, 1994-09-10, Copyright Timothy C. May. All rights reserved. See the detailed disclaimer. Use short sections under "fair use" provisions, with appropriate credit, but don't put your name on my words.
@@ -142,7 +144,7 @@ THE  CYPHERNOMICON: Cypherpunks FAQ and More, Version 0.666, 1994-09-10, Copyrig
 
 ## 19.4. Appendix -- Glossary
 
-**19.4.1. **Comments****
+**19.4.1. Comments**
 
   - Release Note: I regret that I haven't had time to add many new entries here. There are a lot of specialized terms, and I probably could have doubled the number of entries here.
   - Much more work is needed here. In fact, I debated at one point making the FAQ instead into a kind of "Encycopedia Cypherpunkia," with a mix of short and long articles on each of hundreds of topics. Such an organization would suffer the disadvantages found in nearly all lexicographically-organized works: confusion of the concepts.
@@ -742,3 +744,4 @@ Vinge's novel of the same name.
 
 Things are moving quickly, so if one is interested in "AmigaPGP," for example, then the right place to look for the latest versions is in the groups just mentioned, or in groups and ftp sites specific to the Amiga. (Be careful that sabotaged or spoofed versions are not used, as in all crypto. "Joe's AmigaPGP" might need a closer look.)
 
+{{< book-toc >}}

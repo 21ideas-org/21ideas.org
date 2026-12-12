@@ -10,6 +10,8 @@ bookToc: true
 Original text: Timothy C. May, "The Cyphernomicon", 1994.
 {{< /hint >}}
 
+{{< book-toc >}}
+
 ## 5.1. copyright
 
 THE  CYPHERNOMICON: Cypherpunks FAQ and More, Version 0.666, 1994-09-10, Copyright Timothy C. May. All rights reserved. See the detailed disclaimer. Use short sections under "fair use" provisions, with appropriate credit, but don't put your name on my words.
@@ -965,3 +967,4 @@ It might be an interesting hack to offer this as a front end for PGP. Even a sim
   - of central importance to proofs of identity (a la Fiat- Shamir)
   - "terrorist" and "Mafia spoof" problems
 
+{{< book-toc >}}

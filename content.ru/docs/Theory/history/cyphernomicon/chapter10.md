@@ -10,6 +10,8 @@ bookToc: true
 Оригинал: Timothy C. May, «The Cyphernomicon», 1994. Перевод на русский: [KeyspaceDecay](https://github.com/KeyspaceDecay), 21ideas.
 {{< /hint >}}
 
+{{< book-toc >}}
+
 ## 10.1. авторские права
 
    THE CYPHERNOMICON («Шифрономикон»): Cypherpunks FAQ and More,
@@ -1838,4 +1840,4 @@ IV. Разговоры о судебных исках, акциях и т.д.
 
 **10.21.18. «эскроу личности», Eric Hughes — для ограничений на почтовые аккаунты и электронные абонентские ящики (об этом говорили, по-видимому...деталей нет)**
 
-
+{{< book-toc >}}

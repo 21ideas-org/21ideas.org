@@ -10,6 +10,8 @@ bookToc: true
 Оригинал: Timothy C. May, «The Cyphernomicon», 1994. Перевод на русский: [KeyspaceDecay](https://github.com/KeyspaceDecay), 21ideas.
 {{< /hint >}}
 
+{{< book-toc >}}
+
 ## 2.1. авторские права
 
    THE CYPHERNOMICON («Шифрономикон»): Cypherpunks FAQ and More,
@@ -1696,3 +1698,4 @@ bookToc: true
         агент, как утверждают многие.
      - Не в одной лиге с Детвейлером.
 
+{{< book-toc >}}

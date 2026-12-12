@@ -12,11 +12,6 @@ bookToc: true
 weight: 90
 ---
 
-<style>
-.book-page-section h1 { font-size: 38px; }
-@media screen and (max-width: 768px) { .book-page-section h1 { font-size: 30px; } }
-</style>
-
 «Шифрономикон» (The Cyphernomicon) Тимоти К. Мэя — ключевой документ движения шифропанков 1994 года, в котором задолго до появления Биткоина были систематизированы идеи цифровой наличности, анонимных сетей и криптоанархизма.
 
 {{< hint btc >}}
@@ -24,28 +19,7 @@ weight: 90
 {{< /hint >}}
 
 
-## Главы
-
-- [Глава 1. Введение](/cyphernomicon/chapter-01)
-- [Глава 2. MFAQ — Most Frequently Asked Questions (наиболее часто задаваемые вопросы)](/cyphernomicon/chapter-02)
-- [Глава 3. Шифропанки — история, организация, повестка](/cyphernomicon/chapter-03)
-- [Глава 4. Цели и идеология — Приватность, свобода, новые подходы](/cyphernomicon/chapter-04)
-- [Глава 5. Криптология](/cyphernomicon/chapter-05)
-- [Глава 6. Необходимость сильной криптографии](/cyphernomicon/chapter-06)
-- [Глава 7. PGP — Pretty Good Privacy](/cyphernomicon/chapter-07)
-- [Глава 8. Анонимность, цифровые миксы и ремейлеры](/cyphernomicon/chapter-08)
-- [Глава 9. Политика: Clipper, депонирование ключей и цифровая телефония](/cyphernomicon/chapter-09)
-- [Глава 10. Правовые вопросы](/cyphernomicon/chapter-10)
-- [Глава 11. Слежка, приватность и разведывательные агентства](/cyphernomicon/chapter-11)
-- [Глава 12. Цифровые наличные и сетевая коммерция](/cyphernomicon/chapter-12)
-- [Глава 13. Активизм и проекты](/cyphernomicon/chapter-13)
-- [Глава 14. Другие передовые применения криптографии](/cyphernomicon/chapter-14)
-- [Глава 15. Репутации и верительные грамоты](/cyphernomicon/chapter-15)
-- [Глава 16. Криптоанархия](/cyphernomicon/chapter-16)
-- [Глава 17. Будущее](/cyphernomicon/chapter-17)
-- [Глава 18. Хвосты и разные темы](/cyphernomicon/chapter-18)
-- [Глава 19. Приложения](/cyphernomicon/chapter-19)
-- [Глава 20. README](/cyphernomicon/chapter-20)
+{{< book-toc >}}
 
 Скачать исходный текст: [cyphernomicon_ru.txt](/files/cyphernomicon_ru.txt)
 

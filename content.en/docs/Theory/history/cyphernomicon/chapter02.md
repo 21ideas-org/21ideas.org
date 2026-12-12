@@ -10,6 +10,8 @@ bookToc: true
 Original text: Timothy C. May, "The Cyphernomicon", 1994.
 {{< /hint >}}
 
+{{< book-toc >}}
+
 ## 2.1. copyright
 
 THE  CYPHERNOMICON: Cypherpunks FAQ and More, Version 0.666, 1994-09-10, Copyright Timothy C. May. All rights reserved. See the detailed disclaimer. Use short sections under "fair use" provisions, with appropriate credit, but don't put your name on my words.
@@ -811,3 +813,4 @@ There are some ways to reduce the popularity of this Murder, Incorporated system
     - He has views at odds with most of us, and a baiting style of expressing his views, but this does not mean he is a government agent as so many people claim.
     - Not in the same class as Detweiler.
 
+{{< book-toc >}}

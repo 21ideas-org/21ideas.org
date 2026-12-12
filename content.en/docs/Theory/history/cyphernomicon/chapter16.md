@@ -10,6 +10,8 @@ bookToc: true
 Original text: Timothy C. May, "The Cyphernomicon", 1994.
 {{< /hint >}}
 
+{{< book-toc >}}
+
 ## 16.1. copyright
 
 THE  CYPHERNOMICON: Cypherpunks FAQ and More, Version 0.666, 1994-09-10, Copyright Timothy C. May. All rights reserved. See the detailed disclaimer. Use short sections under "fair use" provisions, with appropriate credit, but don't put your name on my words.
@@ -2115,3 +2117,4 @@ Confuse the Issues
       - the costs involved (perhaps a few pennies worth of water, to wash a car or water some roses) are often trivial...meanwhile, billions of acre-feet of water are sold far below cost to farmers who grow monsoon crops like rice in the California desert
       - this hypocrisy is high on my list of reasons why free markets are morally preferable to rationing-based systems
 
+{{< book-toc >}}
