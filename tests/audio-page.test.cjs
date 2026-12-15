@@ -82,7 +82,16 @@ test('Hugo renders audio only on the published Russian chapters, before its text
     assert.match(chapter7, /<audio controls preload=none/);
     assert.ok(chapter7.indexOf('<h1>') < chapter7.indexOf('data-audio-player'));
     assert.ok(chapter7.indexOf('data-audio-player') < chapter7.indexOf('<article'));
-    for (const url of ['suverenitet-posredstvom-matematiki/glava-8',
+    const chapter8 = page('suverenitet-posredstvom-matematiki/glava-8');
+    assert.match(chapter8, /data-audio-player/);
+    assert.match(chapter8, /src=https:\/\/audio\.21ideas\.org\/podcasts\/books\/sovereignty-through-math\/chapter-08\.mp3/);
+    assert.match(chapter8, /data-audio-duration=891/);
+    assert.match(chapter8, /class=audio-heading>Изменение правил<\/p>/);
+    assert.match(chapter8, /0:00 \/ 14:51/);
+    assert.match(chapter8, /<audio controls preload=none/);
+    assert.ok(chapter8.indexOf('<h1>') < chapter8.indexOf('data-audio-player'));
+    assert.ok(chapter8.indexOf('data-audio-player') < chapter8.indexOf('<article'));
+    for (const url of ['en/suverenitet-posredstvom-matematiki/glava-8',
       'en/suverenitet-posredstvom-matematiki/glava-7',
       'en/suverenitet-posredstvom-matematiki/glava-6',
       'en/suverenitet-posredstvom-matematiki/glava-5',
