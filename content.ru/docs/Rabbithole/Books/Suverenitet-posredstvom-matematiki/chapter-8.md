@@ -9,6 +9,11 @@ bookFlatSection: false
 bookToc: true
 date: 2019-05-18
 weight: 9
+audio:
+  label: "Изменение правил"
+  url: "https://audio.21ideas.org/podcasts/books/sovereignty-through-math/chapter-08.mp3"
+  mimeType: "audio/mpeg"
+  durationSeconds: 891
 ---
 
 {{< details "Оглавление" "..." >}}
