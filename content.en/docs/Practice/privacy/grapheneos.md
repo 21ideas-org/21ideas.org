@@ -338,7 +338,7 @@ If you decide to add a separate profile to suit your use case, the app [Insular]
 
 ## e-Sims
 
-If you want to take your phone privacy to the next level and have a cell service that is detached from your real world identity, an eSIM might be for you. An eSIM is a virtual SIM that you can purchase online and add to your phone via a QR code. Companies offering such services that can be paid for anonymously with Bitcoin include [Silent.Link](https://silent.link/) and [Bitrefill](https://www.bitrefill.com/gb/en/esims/).
+If you want to take your phone privacy to the next level and have a cell service that is detached from your real world identity, an eSIM might be for you. An eSIM is a virtual SIM that you can purchase online and add to your phone via a QR code. Companies offering such services that can be paid for anonymously with Bitcoin include [Silent.Link](https://silent.link/), [Bitrefill](https://www.bitrefill.com/gb/en/esims/), and [priveSIM](https://privesim.com/).
 
 eSIMs should not be looked at as a complete panacea for phone privacy. They can be a useful tool when in the right hands, but please do your research on the [tradeoffs](https://grapheneos.org/faq#cellular-tracking) of using any type of cell service if you intentions is to go completely ‘off grid’.
 
