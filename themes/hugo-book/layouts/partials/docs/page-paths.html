@@ -1,0 +1,12 @@
+{{- /* Resolve custom URLs in both languages without treating aliases as pages. */ -}}
+{{- $paths := newScratch -}}
+{{- range hugo.Sites -}}
+  {{- range .Pages -}}
+    {{- with .RelPermalink -}}
+      {{- if strings.HasSuffix . "/" -}}
+        {{- $paths.Set . true -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $paths.Values -}}

@@ -1,7 +1,14 @@
 {{- if .Page.Site.Params.BookPortableLinks -}}
   {{- template "portable-link" . -}}
 {{- else -}}
-  <a href="{{ .Destination | safeURL }}"{{ with .Title}} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
+  {{- $href := .Destination -}}
+  {{- if strings.HasPrefix $href "/" -}}
+    {{- $path := index (findRE `^[^?#]+` $href 1) 0 -}}
+    {{- if index (partialCached "docs/page-paths" .) (print $path "/") -}}
+      {{- $href = replace $href $path (print $path "/") 1 -}}
+    {{- end -}}
+  {{- end -}}
+  <a href="{{ $href | safeURL }}"{{ with .Title}} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
 {{- end -}}
 
 {{- define "portable-link" -}}

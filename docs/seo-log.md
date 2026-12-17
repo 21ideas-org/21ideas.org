@@ -1,14 +1,39 @@
 # SEO change log
 
+## SEO-009 · Canonical internal links
+
+**Verified locally · Production check pending**
+
+On `b86c7df7`, all 841 sitemap pages linked to at least one page without
+its trailing slash. The Markdown render hook now checks the published
+paths for both languages. Updated the shared RSS link and 34 raw HTML
+links in the Russian library. The library edit affects Git-based lastmod.
+
+Compared all 260,954 anchor destinations before and after. Only the 9,085
+expected links to 504 page paths changed. No missing slashes remained.
+Canonical and hreflang links, visible text and both languages’ llms.txt
+and llms-full.txt files stayed unchanged. Links embedded in 138 feeds
+changed without altering item URLs, GUIDs, titles or publication dates.
+All 66 tests passed, including the [link checks](../tests/canonical-links.test.cjs).
+
+After deployment, repeat the sitemap-wide link scan and verify that the
+updated destinations respond directly. Legacy alias cleanup is separate.
+
+## SEO-008 · English chapters of 21 Ways
+
+**Deferred · [Issue #656](https://github.com/21ideas-org/21ideas.org/issues/656)**
+
+Keep links to Gigi’s published chapters until local hosting is revisited.
+
 ## SEO-007 · Five English book overviews
 
-**English copy approved · Verified locally · Production check pending**
+**Completed · 2026-12-17 · Verified in production**
 
 Starting from `63c9fb7e`, replaced 57 Russian-language pages under /en/
 with five English overviews. All 66 Russian book pages remain. The 61
 child pages use manual language fallback. The English catalog links to
-all five overviews. The English editions remain on external sites. SEO-008 will cover
-reviewing the license and hosting eligible English chapters of 21 Ways.
+all five overviews. The English editions remain on external sites. Hosting English chapters
+of 21 Ways was deferred to issue #656.
 
 | Book | RU pages | Former EN pages | Older aliases |
 | --- | ---: | ---: | ---: |
@@ -20,15 +45,21 @@ reviewing the license and hosting eligible English chapters of 21 Ways.
 
 Old BitMEX links led to the blog homepage. The 21 Russian chapters now
 link to the corresponding English chapters on Farside Investors. These
-link edits will update Git-based modification dates.
+link edits updated Git-based modification dates.
 
 Sitemap entries fell from 899 to 841, including six retired English tag
 archives. All 109 old book URLs and 12 archive URLs use HTML redirects.
 Eleven old feeds retain notices. Five pagination URLs disappeared with
 no remaining links in the built HTML. All 64 tests passed locally.
 
-Before closing, verify live redirects, menus, language annotations, feeds,
-search data, sitemaps and llms.txt for all five books.
+[PR #655](https://github.com/21ideas-org/21ideas.org/pull/655) merged as
+`b86c7df7`. After the [Pages deployment](https://github.com/21ideas-org/21ideas.org/actions/runs/50056316645),
+all 37 book checks passed on live files across seven books. Verified 160
+book redirects, 18 archive redirects, 85 manual chapter fallbacks and
+117 additional internal destinations. Search, sitemaps and llms.txt
+listed 92 Russian pages and seven English overviews. Sitemaps and feeds
+matched the tested build. Direct automated requests to Farside returned
+403. All 21 linked chapter pages were confirmed via the web index.
 
 ## SEO-006 · English overview for Inventing Bitcoin
 
