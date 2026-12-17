@@ -10,6 +10,8 @@ Russian translation. The 15 previous English paths and 14 older aliases
 use direct HTML redirects. Only the two overviews share hreflang links.
 All 14 Russian child pages use the parent translation for manual navigation
 without offering a chapter translation. Eight audio players remain available.
+The twelve numbered chapter titles follow the
+[Bitcoin Infinity Academy episode list](https://www.bitcoininfinityshow.com/episodes/).
 
 | Book pages in each sitemap, search index and llms.txt | Before | After |
 | --- | ---: | ---: |
