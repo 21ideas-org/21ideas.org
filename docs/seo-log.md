@@ -1,8 +1,34 @@
 # SEO change log
 
-## SEO-005 · English overview for Bitcoin: Sovereignty Through Mathematics
+## SEO-006 · English overview for Inventing Bitcoin
 
 **2026-12-17 · Verified locally · English copy approved · Production check pending**
+
+On `4caa90d7` all 11 English files were identical to their Russian counterparts.
+The overview links to [Swan's free copy](https://www.swanbitcoin.com/inventing-bitcoin/)
+and the Russian translation. No English EPUB is hosted. The ten Russian
+child pages use the existing manual language fallback. Their article bodies
+and the Russian overview body were unchanged.
+
+| Book pages in each sitemap, search index and llms.txt | Before | After |
+| --- | ---: | ---: |
+| RU | 11 | 11 |
+| EN | 11 | 1 |
+
+All 22 legacy book paths and both retired introduction archive paths lead
+directly to the overview via HTML redirects. Both old feeds retain notices.
+The sitemap count fell from 910 to 899 including the retired archive.
+Four pagination URLs disappeared across three tags, with no remaining
+links in generated HTML.
+
+The [shared book checks](../tests/book-overviews.test.cjs) initially passed
+for Sovereignty Through Mathematics and failed all five Inventing Bitcoin
+cases. All 37 tests passed after the changes. After deployment, verify the
+overview, redirects, language menus, offers, feeds and indexes on production.
+
+## SEO-005 · English overview for Bitcoin: Sovereignty Through Mathematics
+
+**Completed · 2026-12-17 · Verified in production**
 
 On `f38419c5` all 15 English book pages duplicated the Russian Markdown
 bodies. One English overview now links to the original edition and the
@@ -24,10 +50,18 @@ page-one aliases lead to the overview. Three retired feeds retain a final
 notice. Three other tag archives lost their last pagination page, with
 no links to those pages in the generated HTML.
 
-Four initial [book tests](../tests/sovereignty.test.cjs) failed on the
+Four initial [book tests](../tests/book-overviews.test.cjs) failed on the
 baseline. All 32 tests passed after the change, including a fifth check
-for retired feeds. The store and EPUB returned HTTP 200. After deployment,
-verify the redirects, language menus, offers, indexes and feeds on production.
+for retired feeds. The store and EPUB returned HTTP 200.
+
+[PR #653](https://github.com/21ideas-org/21ideas.org/pull/653) merged as
+`4caa90d7`. After the [Pages deployment](https://github.com/21ideas-org/21ideas.org/actions/runs/50043862880),
+all five book checks passed against live files, including 29 direct HTML
+redirects, four archive redirects, chapter language menus, translation
+offers and three retired feeds. Live sitemaps and llms.txt matched the
+tested build. The search indexes referenced by the live scripts contained
+15 RU pages and one EN overview. All eight audio files, the EPUB and the
+store responded to range requests.
 
 ## SEO-004 · Nested documentation in llms.txt
 
