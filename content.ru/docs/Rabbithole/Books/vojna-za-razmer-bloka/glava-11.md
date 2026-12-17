@@ -78,7 +78,7 @@ _Помимо YouTube с аудиокнигой можно ознакомить�
 
 ---
 
-[Оригинал](https://blog.bitmex.com/the-blocksize-war-chapter-11-scaling-iii-milan/)
+[Оригинал](https://farside.co.uk/the-blocksize-war-chapter-11-scaling-iii-milan/)
 
 {{< details "Оглавление" "..." >}}
 

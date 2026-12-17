@@ -102,7 +102,7 @@ SegWit оказался настолько сложным, что даже Дж�
 
 ---
 
-[Оригинал](https://blog.bitmex.com/the-blocksize-war-chapter-5-scaling-ii-segwit/)
+[Оригинал](https://farside.co.uk/the-blocksize-war-chapter-5-scaling-ii-segwit/)
 
 {{< details "Оглавление" "..." >}}
 

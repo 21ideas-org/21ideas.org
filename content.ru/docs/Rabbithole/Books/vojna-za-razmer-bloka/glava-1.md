@@ -142,7 +142,7 @@ BitcoinTalk и /r/Bitcoin контролировались одним и тем 
 
 ---
 
-[Оригинал](https://blog.bitmex.com/the-blocksize-war-chapter-1-first-strike/)
+[Оригинал](https://farside.co.uk/the-blocksize-war-chapter-1-first-strike/)
 
 {{< details "Оглавление" "..." >}}
 

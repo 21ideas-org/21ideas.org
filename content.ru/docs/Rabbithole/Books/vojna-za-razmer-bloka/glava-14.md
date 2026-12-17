@@ -115,7 +115,7 @@ ASICBoost – это способ уменьшить объем работы, к
 
 ---
 
-[Оригинал](https://blog.bitmex.com/the-blocksize-war-chapter-14-asicboost/)
+[Оригинал](https://farside.co.uk/the-blocksize-war-chapter-14-asicboost/)
 
 {{< details "Оглавление" "..." >}}
 

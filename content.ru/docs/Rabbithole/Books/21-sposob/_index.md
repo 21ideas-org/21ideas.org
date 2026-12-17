@@ -7,6 +7,7 @@ url: 21-sposob
 aliases: ['/books-21-ways']
 cover: /img/08.webp
 bookCollapseSection: true
+bookChapterLanguageFallback: true
 bookFlatSection: false
 bookToc: false
 weight: 5

@@ -132,7 +132,7 @@ Ethereum – это криптовалюта, впервые задуманна�
 
 ---
 
-[Оригинал](https://blog.bitmex.com/the-blocksize-war-chapter-10-the-dao/)
+[Оригинал](https://farside.co.uk/the-blocksize-war-chapter-10-the-dao/)
 
 {{< details "Оглавление" "..." >}}
 

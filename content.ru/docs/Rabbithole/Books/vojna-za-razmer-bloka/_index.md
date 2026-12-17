@@ -6,6 +6,7 @@ description: "Перевод книги Джонатана Бира The Blocksiz
 url: vojna-za-razmer-bloka
 aliases: ['/book-the-blocksize-war']
 bookCollapseSection: true
+bookChapterLanguageFallback: true
 bookFlatSection: false
 bookToc: false
 weight: 7

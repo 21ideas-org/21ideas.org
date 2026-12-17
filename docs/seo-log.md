@@ -1,8 +1,38 @@
 # SEO change log
 
+## SEO-007 · Five English book overviews
+
+**English copy approved · Verified locally · Production check pending**
+
+Starting from `63c9fb7e`, replaced 57 Russian-language pages under /en/
+with five English overviews. All 66 Russian book pages remain. The 61
+child pages use manual language fallback. The English catalog links to
+all five overviews. The English editions remain on external sites. SEO-008 will cover
+reviewing the license and hosting eligible English chapters of 21 Ways.
+
+| Book | RU pages | Former EN pages | Older aliases |
+| --- | ---: | ---: | ---: |
+| The Blocksize War | 22 | 22 | 22 |
+| The Sovereign Individual | 13 | 13 | 13 |
+| 21 Ways | 8 | 8 | 8 |
+| The Bullish Case for Bitcoin | 9 | 9 | 9 |
+| The Price of Tomorrow | 14 | 5 | 0 |
+
+Old BitMEX links led to the blog homepage. The 21 Russian chapters now
+link to the corresponding English chapters on Farside Investors. These
+link edits will update Git-based modification dates.
+
+Sitemap entries fell from 899 to 841, including six retired English tag
+archives. All 109 old book URLs and 12 archive URLs use HTML redirects.
+Eleven old feeds retain notices. Five pagination URLs disappeared with
+no remaining links in the built HTML. All 64 tests passed locally.
+
+Before closing, verify live redirects, menus, language annotations, feeds,
+search data, sitemaps and llms.txt for all five books.
+
 ## SEO-006 · English overview for Inventing Bitcoin
 
-**2026-12-17 · Verified locally · English copy approved · Production check pending**
+**Completed · 2026-12-17 · Verified in production**
 
 On `4caa90d7` all 11 English files were identical to their Russian counterparts.
 The overview links to [Swan's free copy](https://www.swanbitcoin.com/inventing-bitcoin/)
@@ -23,8 +53,15 @@ links in generated HTML.
 
 The [shared book checks](../tests/book-overviews.test.cjs) initially passed
 for Sovereignty Through Mathematics and failed all five Inventing Bitcoin
-cases. All 37 tests passed after the changes. After deployment, verify the
-overview, redirects, language menus, offers, feeds and indexes on production.
+cases. All 37 tests passed after the changes.
+
+[PR #654](https://github.com/21ideas-org/21ideas.org/pull/654) merged as
+`63c9fb7e`. After the [Pages deployment](https://github.com/21ideas-org/21ideas.org/actions/runs/50047146821),
+all five Inventing Bitcoin checks passed against live files. Both llms.txt
+files matched the local build. Search, sitemaps and llms.txt listed 11 RU
+pages and one EN overview. Only lastmod differed from the pre-commit
+sitemaps, with all 14 changed page dates matching `05bf58ae`. Swan offered
+the free copy and the Russian EPUB responded to a range request.
 
 ## SEO-005 · English overview for Bitcoin: Sovereignty Through Mathematics
 

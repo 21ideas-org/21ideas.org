@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Books | 21ideas</title>
+    <link>https://21ideas.org/en/books/</link>
+    <description>This feed has been retired. Visit the English book catalog.</description>
+    <item>
+      <title>Read Books in Russian</title>
+      <link>https://21ideas.org/books/</link>
+    </item>
+  </channel>
+</rss>

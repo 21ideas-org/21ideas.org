@@ -5,6 +5,7 @@ cover: /img/books/price-of-tomorrow.webp
 description: "Книга предлагает интригующий тезис, основанный на дефляционном воздействии технологического прогресса в сочетании с все более доступным кредитом."
 url: cena
 bookCollapseSection: true
+bookChapterLanguageFallback: true
 bookFlatSection: false
 bookToc: false
 weight: 1

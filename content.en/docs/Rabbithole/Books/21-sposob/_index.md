@@ -1,75 +1,59 @@
 ---
-title: "21 способ"
-h1: "21 способ"
-tags: ["книга", "новичкам", "биткоин"]
-description: "Книга, которая покажет вам 21 способ взглянуть на Биткоин"
-url: 21-sposob
-aliases: ['/books-21-ways']
+title: "21 Ways to Look at Bitcoin"
 cover: /img/08.webp
-bookCollapseSection: true
-bookFlatSection: false
+description: "Explore Bitcoin as an idea, a clock and a scarce digital good. Read the published chapters of Gigi’s 21 Ways in English or Russian."
+url: 21-ways
+aliases:
+  - /tags/идея/
+  - /tags/идея/page/1/
+  - /tags/время/
+  - /tags/время/page/1/
+  - /tags/деньги/
+  - /tags/деньги/page/1/
+  - /tags/редкость/
+  - /tags/редкость/page/1/
+  - /tags/vvedenie/
+  - /tags/vvedenie/page/1/
+  - /21-sposob/
+  - /21-sposob/vvedenie/
+  - /21-sposob/glava-0/
+  - /21-sposob/glava-01/
+  - /21-sposob/glava-1-bitcoin-eto-ideya/
+  - /21-sposob/glava-2-bitcoin-eto-vremya/
+  - /21-sposob/glava-3-bitcoin-volshebnye-internet-dengi/
+  - /21-sposob/glava-6-bitcoin-eto-cifrovaya-redkost/
+  - /books-21-ways/
+  - /books-21-ways-intro/
+  - /books-21-ways-chapter-0/
+  - /books-21-ways-chapter-0-1/
+  - /books-21-ways-chapter-1/
+  - /books-21-ways-chapter-2/
+  - /books-21-ways-chapter-3/
+  - /books-21-ways-chapter-6/
 bookToc: false
 weight: 5
 ---
 
-Проекты [21 идея](/)💡, [BitKorn](https://www.youtube.com/c/BitKornRUS)🌽 и [∞/21М](https://t.me/gametheoryhub)⚡️ объединяют усилия, чтобы предоставить вам русскоязычную версию книги [GiGi](https://dergigi.com/) "[21 ways](https://21-ways.com/)". Книга будет доступна как в текстовом, так и в аудиоформате и будет появляться на этой страничке. Мы также настоятельно советуем подписаться на YouTube-канал [BitKorn](https://www.youtube.com/c/BitKornRUS) и подкасты 21ideas ([традиционные площадки](https://anchor.fm/tony-lightning) / [лайтнинг-площадка](https://fountain.fm/show/chmjnVB1ZkSY3MC2FxY8)), чтобы своевременно получать свежие аудио- и форматы.
+*By Gigi*
 
-Поддержать инициативу можно, перейдя на нашу [страничку донатов](https://tallycoin.app/@21ideas/21-zho0IO4x/) (ончейн). В качестве альтернативы вы можете использовать лайтнинг-адрес 21ways-ru@coinos.io перейдя по ссылке [https://coinos.io/21ways-ru](https://coinos.io/21ways-ru).
+What do a clock, a currency and an idea have in common? Each offers a way to understand Bitcoin. In *21 Ways*, Gigi takes up a different question in each chapter. How can a network agree on the order of events? How can a digital good be scarce when anyone can copy a file?
 
-{{< details "Оглавление" "..." >}}
+## English edition
 
- [Главная страница](/21-sposob)
+Gigi is still writing the book. You can [read the published chapters on the author’s website](https://21-ways.com/) and see which topics he plans to cover next.
 
- - [Введение](/21-sposob/vvedenie)
-   
- - [Глава 0](/21-sposob/glava-0)
-   
- - [Глава 0.1](/21-sposob/glava-01)
-   
- - 21 способ взглянуть на Биткоин:
-   
- [Глава 1: Биткоин – это идея](/21-sposob/glava-1-bitcoin-eto-ideya)
- 
- [Глава 2: Биткоин – это время](/21-sposob/glava-2-bitcoin-eto-vremya)
-  
- [Глава 3: Биткоин – волшебные интернет–деньги](/21-sposob/glava-3-bitcoin-volshebnye-internet-dengi)
-  
- Глава 4: Биткоин – разумные деньги
+## Russian translation
 
- Глава 5: Биткоин – лучшие деньги, которые у нас когда–либо были
-    
- [Глава 6: Биткоин – это цифровая редкость](/21-sposob/glava-6-bitcoin-eto-cifrovaya-redkost)
+21ideas, BitKorn and ∞/21M have teamed up to bring the book to Russian readers. [Visit the Russian edition](/21-sposob/) for the translation and links to audio recordings.
 
- Глава 7: Биткоин – это абсолютная редкость
+## Available chapters
 
- Глава 8: Биткоин – это машина истины
+Each title opens the English original on Gigi’s website. The RU links open the corresponding translations on 21ideas. The numbering follows the author’s table of contents.
 
- Глава 9: Биткоин – это страхование богатства
-  
- Глава 10: Биткоин – это децентрализованная компьютерная сеть
-  
- Глава 11: Биткоин – это платежная система
-
- Глава 12: Биткоин – это глобальный расчетный слой
-
- Глава 13: Биткоин – это разделение денег и государства
-
- Глава 14: Биткоин – это мирная революция
-
- Глава 15: Биткоин – это параллельная экономика
-
- Глава 16: Биткоин – это игра
-
- Глава 17: Биткоин – это информация
-
- Глава 18: Биткоин – это речь
-
- Глава 19: Биткоин – это свобода
-
- Глава 20: Биткоин – это монетарная черная дыра
-
- Глава 21: Биткоин – это живой организм
-    
- - Чем Биткоин не является
-
-{{< /details >}}
+- [Introduction](https://21-ways.com/ch0-02-introduction/) ([RU](/21-sposob/vvedenie/))
+- [Chapter Zero — A Quick and Dirty Explanation](https://21-ways.com/ch0-03-quick-and-dirty/) ([RU](/21-sposob/glava-0/))
+- [Chapter 0.1 — Bitcoin’s Building Blocks](https://21-ways.com/ch0-04-building-blocks/) ([RU](/21-sposob/glava-01/))
+- [Chapter 1 — Bitcoin Is an Idea](https://21-ways.com/1/) ([RU](/21-sposob/glava-1-bitcoin-eto-ideya/))
+- [Chapter 2 — Bitcoin Is Time](https://21-ways.com/2/) ([RU](/21-sposob/glava-2-bitcoin-eto-vremya/))
+- [Chapter 3 — Bitcoin Is Magic Internet Money](https://21-ways.com/3/) ([RU](/21-sposob/glava-3-bitcoin-volshebnye-internet-dengi/))
+- [Chapter 6 — Bitcoin Is Digital Scarcity](https://21-ways.com/6/) ([RU](/21-sposob/glava-6-bitcoin-eto-cifrovaya-redkost/))

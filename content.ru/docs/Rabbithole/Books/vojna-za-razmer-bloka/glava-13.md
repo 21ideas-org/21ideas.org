@@ -90,7 +90,7 @@ _Помимо YouTube с аудиокнигой можно ознакомить�
 
 ---
 
-[Оригинал](https://blog.bitmex.com/the-blocksize-war-chapter-13-exchanges/)
+[Оригинал](https://farside.co.uk/the-blocksize-war-chapter-13-exchanges/)
 
 {{< details "Оглавление" "..." >}}
 

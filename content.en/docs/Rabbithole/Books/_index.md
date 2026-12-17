@@ -1,8 +1,11 @@
 ---
 title: "Books"
 tags: ["книги", "биткоин", "чтение", "биткоин-книги"]
-description: "Библиотека обязательных к прочтению книг о Биткоине, экономике и суверенитете."
+description: "Books on Bitcoin, economics and sovereignty, with links to original editions and Russian translations."
 url: books
+aliases:
+  - /tags/книга/
+  - /tags/книга/page/1/
 cover: /img/main-section/books.webp
 bookCollapseSection: true
 bookFlatSection: false
@@ -10,7 +13,7 @@ bookHidden: true
 weight: 1
 ---
 
-Библиотека книг о Биткоине, экономике и личностном суверенитете.
+Explore books on Bitcoin, economics and individual sovereignty. The book overviews link to English sources and Russian translations.
 
 {{< details "Белая книга Биткоина" "...">}}
 
@@ -34,51 +37,39 @@ weight: 1
 [Bitcoin: Sovereignty Through Mathematics](/en/sovereignty-through-mathematics/) by Knut Svanholm. Find the original English edition or read the free Russian translation by 21ideas.
 {{< /details >}}
 
-{{< details "Война за размер блока" "...">}}
+{{< details "The Blocksize War" "...">}}
 
 {{% image src="/img/vrb-432.webp#center" /%}}
 
-Перевод книги Джонатана Бира **The Blocksize War** о том как Биткоин-коммьюнити отстояло свое видение протокола. Книга также доступна в аудиоформате: [21ideas.org/en/audiobooks](/en/audiobooks). Узнать больше о книге и прочитать ее прямо на сайте можно, посетив страничку [Война за размер блока](/vojna-za-razmer-bloka)
+[The Blocksize War](/en/the-blocksize-war/) by Jonathan Bier. Follow the Bitcoin scaling debate chapter by chapter in English or Russian.
 {{< /details >}}
 
-{{< details "Бычий кейс для Биткоина" "...">}}
+{{< details "The Bullish Case for Bitcoin" "...">}}
 
 {{% image src="/img/bkb-469.webp#center" /%}}
 
-Эта книга будет очень полезна новичкам для понимания значимости Биткоина и основных механизмов его работы. Узнать больше о книге и прочитать ее прямо на сайте можно, посетив страничку [Бычий кейс для Биткоина](/bychij-kejs-dlya-bitcoin).
+[The Bullish Case for Bitcoin](/en/the-bullish-case-for-bitcoin/) by Vijay Boyapati. Explore the original essay, the expanded book and the Russian translation.
 {{< /details >}}
 
-{{< details "21 способ" "...">}}
+{{< details "21 Ways to Look at Bitcoin" "...">}}
 
-{{% image src="/img/08.webp" /%}}
+{{% image src="/img/08.webp#center" /%}}
 
-Проекты [21 идея](/)💡, [BitKorn](https://www.youtube.com/c/BitKornRUS)🌽 и [∞/21М](https://t.me/gametheoryhub)⚡️ объединяют усилия, чтобы предоставить вам русскоязычную версию книги [GiGi](https://dergigi.com/) "[21 ways](https://21-ways.com/)". Книга будет доступна как в текстовом, так и в аудиоформате и будет появляться на этой страничке.
-
-Поддержать инициативу можно, перейдя на нашу [страничку донатов](https://tallycoin.app/@21ideas/21-zho0IO4x/) (ончейн). В качестве альтернативы вы можете использовать лайтнинг-адрес 21ways-ru@coinos.io перейдя по ссылке [https://coinos.io/21ways-ru](https://coinos.io/21ways-ru).
-
-Узнать больше о книге и прочитать ее прямо на сайте можно, посетив страничку [21 способ](/21-sposob/).
+[21 Ways to Look at Bitcoin](/en/21-ways/) by Gigi. Explore different ways of understanding Bitcoin through the original essays and available Russian translations.
 {{< /details >}}
 
-{{< details "Суверенная личность" "...">}}
+{{< details "The Sovereign Individual" "...">}}
 
-{{% image src="/img/sl-752.webp" %}}
-Джеймс Дейл Дэвидсон, Лорд Уилльям Рис-Могг
-{{% /image %}}
+{{% image src="/img/sl-752.webp#center" /%}}
 
-Один из величайших трудов ушедшего столетия — книга, написанная в 1997 году  Джеймсом Дейлом Дэвидсоном и лордом Уильямом Рис-Моггом, поясняющая чем чреват перехода от индустриальной эпохи к информационной.
-
-Узнать больше о книге и прочитать ее прямо на сайте можно, посетив страничку [Суверенная личность](/suverennaya-lichnost).
+[The Sovereign Individual](/en/the-sovereign-individual/) by James Dale Davidson and William Rees-Mogg. Find the English edition or read the Russian translation edited by 21ideas.
 {{< /details >}}
 
-{{< details "Цена завтрашнего дня" "...">}}
+{{< details "The Price of Tomorrow" "...">}}
 
-{{% image src="/img/price/price-cover.webp" %}}
-Джефф Бут
-{{% /image %}}
+{{% image src="/img/books/price-of-tomorrow.webp#center" /%}}
 
-“Цена завтрашнего дня” - не книга о Биткоине. Это - книга о важнейших факторах, влияющих на современный мир, о причинах их возникновения, возможных сценариях дальнейшего развития событий и шагах, которые вы можете предпринять, чтобы оказаться в лучшем положении, чем те, кто не читал или не слушал эту книгу.
-
-Перевод книги доступен на [этой странице](/cena)
+[The Price of Tomorrow](/en/the-price-of-tomorrow/) by Jeff Booth. Explore the link between technology and deflation in the English edition or the Russian translation.
 {{< /details >}}
 
 {{< details "Дорога к рабству" "...">}}

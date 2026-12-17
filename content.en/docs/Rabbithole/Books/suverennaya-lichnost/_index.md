@@ -1,66 +1,74 @@
 ---
-title: "Суверенная личность"
-h1: "Джеймс Дейл Дэвидсон, Лорд Уилльям Рис-Могг. Суверенная личность"
+title: "The Sovereign Individual"
 cover: /img/sl-752.webp
-description: "Один из величайших трудов ушедшего столетия — книга, написанная в 1997 году  Джеймсом Дейлом Дэвидсоном и лордом Уильямом Рис-Моггом, поясняющая чем чреват перехода от индустриальной эпохи к информационной."
-url: suverennaya-lichnost
-aliases: ['/books-sovereign-individual']
-bookCollapseSection: true
-bookFlatSection: false
+description: "Explore Davidson and Rees-Mogg’s predictions about digital money and state power. Read an English excerpt or browse the Russian translation on 21ideas."
+url: the-sovereign-individual
+aliases:
+  - /suverennaya-lichnost/
+  - /suverennaya-lichnost/glava-1/
+  - /suverennaya-lichnost/glava-2/
+  - /suverennaya-lichnost/glava-3/
+  - /suverennaya-lichnost/glava-4/
+  - /suverennaya-lichnost/glava-5/
+  - /suverennaya-lichnost/glava-6/
+  - /suverennaya-lichnost/glava-7/
+  - /suverennaya-lichnost/glava-8/
+  - /suverennaya-lichnost/glava-9/
+  - /suverennaya-lichnost/glava-10/
+  - /suverennaya-lichnost/glava-11/
+  - /suverennaya-lichnost/rezyume/
+  - /books-sovereign-individual/
+  - /book-sovereign-individual-chapter-1/
+  - /book-sovereign-individual-chapter-2/
+  - /book-sovereign-individual-chapter-3/
+  - /book-sovereign-individual-chapter-4/
+  - /book-sovereign-individual-chapter-5/
+  - /book-sovereign-individual-chapter-6/
+  - /book-sovereign-individual-chapter-7/
+  - /book-sovereign-individual-chapter-8/
+  - /book-sovereign-individual-chapter-9/
+  - /book-sovereign-individual-chapter-10/
+  - /book-sovereign-individual-chapter-11/
+  - /book-sovereign-individual-implications-and-strategies/
 bookToc: false
 weight: 6
 ---
 
-Лучше всего суть данной книги передает следующее подготовленное мною видео:
+*By James Dale Davidson and William Rees-Mogg*
 
-{{< youtube _WVdJgbrL0U />}}
+If you could earn a living anywhere and carry your savings across borders, how would you choose where to live? In *The Sovereign Individual*, first published in 1997, Davidson and Rees-Mogg argue that as people and capital become more mobile, governments will have to compete for residents.
 
-{{< hint btc >}}
-Перевод подготовлен энтузиастом и участником сообщества 21идея.  
-Поддержать переводчика:  
-BTC: 1BccoM4QMj9D671UcDTLgnz4g85ss8bJTf  
-Lightning: LNURL1DP68GURN8GHJ7MRWW3UXYMM59E3K7MF0D3H82UNV9ACXZ7FLW4EK2UNWV9KK20T5WFJK2EN9V4JQ0LHPXV
-{{< /hint >}}
+For readers interested in Bitcoin, Chapter 7 is a good place to start. More than a decade before Bitcoin launched, the authors imagined what would happen if people could use digital money beyond the control of any one government.
 
-{{< hint btc >}}
-Редактура подготовлена проектом 21идея  
-Поддержать [редактора](/contribute)
-{{< /hint >}}
+## English edition
 
-{{< hint btc >}}
-Скачать книгу можно [здесь](https://media.21ideas.org/epubs/suverennaya-lichnost.epub)
-{{< /hint >}}
+[Read an excerpt from Chapter 1 at Simon & Schuster](https://www.simonandschuster.com/books/The-Sovereign-Individual/James-Dale-Davidson/9781439144732)
 
-## Предисловие переводчика
+[Find the English eBook on Google Play Books](https://play.google.com/store/books/details?id=gxDADwAAQBAJ)
 
-Вместо скучной информации об авторских правах на книгу, ее обработку и перевод, я лучше сообщу вам, что либертарианцы не признают авторские права в качестве имущественных. Более того, мы считаем их вредными, поскольку они ограничивают распространение полезной информации. Поэтому этот перевод книги “Суверенная личность” я дарю вам: можете копировать, распространять, менять его и использовать в каких угодно целях.
+[Get the EPUB edition from Kobo](https://www.kobo.com/us/en/ebook/the-sovereign-individual-1) (EPUB 3 with Adobe DRM)
 
-{{< details "Оглавление" "..." >}}
+## Russian translation
 
-[Главная страница](/suverennaya-lichnost)
+A member of the 21ideas community translated the book into Russian. The 21ideas team edited the translation.
 
-[Глава 1: Переходный период 2000 года](/suverennaya-lichnost/glava-1)
+[Read the Russian translation online](/suverennaya-lichnost/)
 
-[Глава 2: Метаполитические трансформации в исторической перспективе](/suverennaya-lichnost/glava-2)
+[Download the Russian EPUB](https://media.21ideas.org/epubs/suverennaya-lichnost.epub)
 
-[Глава 3: К востоку от Эдема](/suverennaya-lichnost/glava-3)
+## Contents
 
-[Глава 4: Последние дни политики](/suverennaya-lichnost/glava-4)
+All links below open the Russian translation.
 
-[Глава 5: Самочувствие национального государства](/suverennaya-lichnost/glava-5)
-
-[Глава 6: Мегаполитика информационной эпохи](/suverennaya-lichnost/glava-6)
-
-[Глава 7: Выход за рамки локальности](/suverennaya-lichnost/glava-7)
-
-[Глава 8: Конец уравнительной экономики](/suverennaya-lichnost/glava-8)
-
-[Глава 9: Национализм, реакция и новые луддиты](/suverennaya-lichnost/glava-9)
-
-[Глава 10: Сумерки демократии](/suverennaya-lichnost/glava-10)
-
-[Глава 11: Мораль и преступность в "естественной экономике" информационного века](/suverennaya-lichnost/glava-11)
-
-[Резюме: Последствия и стратегии](/suverennaya-lichnost/rezyume)
-
-{{< /details >}}
+- [Chapter 1 — The Transition of the Year 2000](/suverennaya-lichnost/glava-1/) (RU)
+- [Chapter 2 — Megapolitical Transformations in Historic Perspective](/suverennaya-lichnost/glava-2/) (RU)
+- [Chapter 3 — East of Eden](/suverennaya-lichnost/glava-3/) (RU)
+- [Chapter 4 — The Last Days of Politics](/suverennaya-lichnost/glava-4/) (RU)
+- [Chapter 5 — The Life and Death of the Nation-State](/suverennaya-lichnost/glava-5/) (RU)
+- [Chapter 6 — The Megapolitics of the Information Age](/suverennaya-lichnost/glava-6/) (RU)
+- [Chapter 7 — Transcending Locality](/suverennaya-lichnost/glava-7/) (RU)
+- [Chapter 8 — The End of Egalitarian Economics](/suverennaya-lichnost/glava-8/) (RU)
+- [Chapter 9 — Nationalism, Reaction, and the New Luddites](/suverennaya-lichnost/glava-9/) (RU)
+- [Chapter 10 — The Twilight of Democracy](/suverennaya-lichnost/glava-10/) (RU)
+- [Chapter 11 — Morality and Crime in the “Natural Economy” of the Information Age](/suverennaya-lichnost/glava-11/) (RU)
+- [Summary — Implications and Strategies](/suverennaya-lichnost/rezyume/) (RU)
