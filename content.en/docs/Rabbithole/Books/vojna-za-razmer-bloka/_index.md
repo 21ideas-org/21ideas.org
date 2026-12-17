@@ -72,8 +72,6 @@ Hype Coin News organized the Russian translation. @alexeynefedov, @notgeld and @
 
 [Read the Russian translation on 21ideas](/vojna-za-razmer-bloka/)
 
-[Browse Russian audiobooks](/audiobooks/)
-
 ## Contents
 
 | Chapter | English on Farside Investors | Russian on 21ideas |

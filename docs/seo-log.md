@@ -1,14 +1,37 @@
 # SEO change log
 
-## SEO-012 · English Bitcoin whitepaper overview
+## SEO-013 · English navigation and reading lists
 
 **Verified locally · Production check pending**
 
+On `12cd247f`, the English homepage and introduction sent readers to
+seven Russian destinations. Start had no body text and Rabbithole still
+announced a future launch. The four pages now link to English guides,
+essays and books. The catalog link flags its remaining Russian entries.
+
+Removed the three Russian media copies under /en/ and the audiobook
+catalog link from The Blocksize War. Eight English tag archives lost
+their last entries. All 19 former HTML paths, including pagination, now
+redirect to the corresponding Russian collections. Eleven feed URLs
+serve retirement notices. The Russian page bodies are unchanged.
+
+The sitemap went from 838 to 827 pages. All 1,495 index.html paths and
+317 index.xml paths remain available. The four pages have 19 internal
+content links to English destinations and none to Russian pages.
+The new [navigation checks](../tests/english-navigation.test.cjs) failed
+on all six baseline cases. All 83 tests passed after the changes.
+
+After deployment, verify the four routes, localized links, search,
+llms.txt, llms-full.txt and the retired media and tag URLs.
+
+## SEO-012 · English Bitcoin whitepaper overview
+
+**Completed · 2026-12-17 · Verified in production**
+
 On `005b4e95`, /en/whitepaper/ repeated the Russian article and the
 English book catalog linked to /whitepaper/. Added seven historical facts
-with links to the original PDF, six English
-Bitcoin Calendar cards and Satoshi’s reply to Hal Finney. Verified the
-links and checked the paper against the hosted PDF. The catalog now
+with links to the original PDF, six English Bitcoin Calendar cards and
+Satoshi’s reply to Hal Finney. The catalog now
 links to /en/whitepaper/. English search and llms.txt identify the paper
 in English. The Russian article, both canonical URLs and the reciprocal
 language links on the two whitepaper pages are unchanged.
@@ -20,8 +43,16 @@ as translations. All 317 feed paths remain available. No HTML paths were
 lost. The English bitcoin tag gained a seventh page.
 
 All three new [checks](../tests/book-overviews.test.cjs) failed on the
-baseline. All 77 tests passed locally. After deployment, verify the live
-catalog, PDF, calendar links, search, llms.txt, language links and retired tag paths.
+baseline. All 77 tests passed locally.
+
+[PR #661](https://github.com/21ideas-org/21ideas.org/pull/661) merged as
+`12cd247f`. After the [Pages deployment](https://github.com/21ideas-org/21ideas.org/actions/runs/50090200667),
+the live sitemap matched all 838 expected URLs. Both whitepaper articles,
+the English catalog entry, canonical and hreflang links matched the build.
+Verified the final heading in the live English search index and checked
+llms.txt. The PDF, all six Calendar cards and the email returned HTTP 200.
+All six retired tag paths redirected to the overview and the three feeds
+retained their item GUIDs.
 
 ## SEO-011 · Vestnik archive and daily digest subscriptions
 
