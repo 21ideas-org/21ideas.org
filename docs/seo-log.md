@@ -1,8 +1,32 @@
 # SEO change log
 
-## SEO-010 · Direct links to published pages
+## SEO-011 · Vestnik archive and daily digest subscriptions
 
 **Verified locally · Production check pending**
+
+On `2b8ca835`, both RSS pages promised new Vestnik issues and all 841
+menu buttons led to the Russian page. The updated pages link to the
+Russian and English GM feeds respectively. All 309 English menu buttons
+now open /en/rss/. All 532 Russian buttons still open /rss/.
+
+Marked the January 2024 issues and section as archival, linked to GM
+and updated both languages’ llms.txt. The two issues now use standalone
+summaries. Unresolved fragments dropped from five to zero in each of
+/index.xml and /vestnik/index.xml.
+
+Compared all 317 feeds. Only the Vestnik feed gained a closing notice,
+with a fixed publication date and GUID. Existing GUIDs, links and dates
+are unchanged. The sitemap still contains 841 pages with unchanged
+canonical and hreflang destinations. All five new [archive checks](../tests/vestnik-archive.test.cjs)
+failed on the baseline. All 74 tests passed after the changes.
+
+After deployment, verify the live notice, both historical entries, the
+archive pages and localized subscription links. The notice becomes
+available to existing subscribers when their readers refresh the feed.
+
+## SEO-010 · Direct links to published pages
+
+**Completed · 2026-12-17 · Verified in production**
 
 On `07944055`, 25 sitemap pages linked to ten Hugo aliases 36 times.
 Updated 31 links in 20 Markdown files, including five local links in
@@ -18,8 +42,11 @@ Both new [checks](../tests/canonical-links.test.cjs) failed on the original
 content. All 69 tests passed after the fix. Git-based modification dates
 can change for edited pages and related indexes.
 
-After deployment, repeat the live alias scan and verify the five fragments,
-the ten redirects and their destinations.
+[PR #658](https://github.com/21ideas-org/21ideas.org/pull/658) merged as
+`2b8ca835`. All 841 live sitemap pages returned HTTP 200. The scan of
+260,942 links found all 36 corrections and no links to the 619 internal
+Hugo aliases. All ten redirects still pointed to the correct pages, and
+all five fragments matched headings in the live issue.
 
 ## SEO-009 · Canonical internal links
 

@@ -1,7 +1,11 @@
 {{ define "main" }}
 {{ partial "page-header.html" . }}
 <article class="markdown">
-  {{- .Content -}}
+  <blockquote class="book-hint">
+    <strong><a href="{{ .Parent.RelPermalink }}">Архивный выпуск Биткоин-вестника</a></strong>
+    {{ .Parent.Content }}
+  </blockquote>
+  {{ .Content }}
 </article>
 {{ partial "docs/comments.html" . }}
 {{ end }}
