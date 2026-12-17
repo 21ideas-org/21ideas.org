@@ -80,7 +80,7 @@ Don't forget that the above wallets and their developers store your sats for you
 With a little understanding of the mechanics of how the network works, you can move on to more advanced solutions to store and transfer value in the Lightning Network. One simple non-custodial solution is the [Phoenix Wallet](https://phoenix.acinq.co), a guide to which is available [here](/en/phoenix). Alternatively, you can use Valet, Breez or Blixt wallet. The best and most flexible solution - although requiring more resources and knowledge - is to run your own Lightning node and manage your channels yourself.
 
 {{< hint btc >}}
-A thorough comparison of Lightning wallets can be found in our guide [here](/lightning-wallets).
+A thorough comparison of Lightning wallets can be found in our guide [here](/lajtning-koshelki/).
 {{< /hint >}}
 
 Once you have created a wallet you will need to send some bitcoins to it, and then within the app you will be able to withdraw the bitcoins received "to the second layer". Different apps interact with the user differently, but generally all are intuitive and should not cause any difficulties. End of the day, you'll be able to use your sats on the Lightning Network similarly to how you use onchain bitcoin wallets - you can create and pay invoices and interact with anyone who accepts payments via Lightning.

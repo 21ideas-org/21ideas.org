@@ -205,7 +205,7 @@ weight: 3
 
 **Дополнительные материалы:**
 
-1. [Подключаем собственную ноду](/practice/bitcoin-noda)
+1. [Подключаем собственную ноду](/practice/bitcoin-node/)
 2. Раздел [Lightning](/lightning)
 
 {{< youtube NotXjbTbG_Q >}}

@@ -1,8 +1,29 @@
 # SEO change log
 
-## SEO-009 · Canonical internal links
+## SEO-010 · Direct links to published pages
 
 **Verified locally · Production check pending**
+
+On `07944055`, 25 sitemap pages linked to ten Hugo aliases 36 times.
+Updated 31 links in 20 Markdown files, including five local links in
+[Vestnik 825769](https://21ideas.org/vestnik/825769/). Three fragments
+needed a leading hyphen to match the rendered headings. The external
+calendar redirects are unchanged.
+
+Compared 260,954 links across all 841 sitemap pages before committing.
+Only the 36 expected destinations changed. All five contents links
+resolve to distinct headings. All ten alias pages remain byte-identical
+and their destinations returned HTTP 200 directly on the live site.
+Both new [checks](../tests/canonical-links.test.cjs) failed on the original
+content. All 69 tests passed after the fix. Git-based modification dates
+can change for edited pages and related indexes.
+
+After deployment, repeat the live alias scan and verify the five fragments,
+the ten redirects and their destinations.
+
+## SEO-009 · Canonical internal links
+
+**Completed · 2026-12-17 · Verified in production**
 
 On `b86c7df7`, all 841 sitemap pages linked to at least one page without
 its trailing slash. The Markdown render hook now checks the published
@@ -16,8 +37,13 @@ and llms-full.txt files stayed unchanged. Links embedded in 138 feeds
 changed without altering item URLs, GUIDs, titles or publication dates.
 All 66 tests passed, including the [link checks](../tests/canonical-links.test.cjs).
 
-After deployment, repeat the sitemap-wide link scan and verify that the
-updated destinations respond directly. Legacy alias cleanup is separate.
+[PR #657](https://github.com/21ideas-org/21ideas.org/pull/657) merged as
+`07944055`. After the [Pages deployment](https://github.com/21ideas-org/21ideas.org/actions/runs/50065379350),
+all 841 live sitemap pages returned HTTP 200 without redirects, including
+all 504 corrected destinations. The scan found all 9,085 expected fixes
+among 260,942 live links and no root-relative links missing a trailing
+slash for a sitemap page. Only X embeds on three pages differed from
+the local link lists. Legacy alias cleanup is separate.
 
 ## SEO-008 · English chapters of 21 Ways
 

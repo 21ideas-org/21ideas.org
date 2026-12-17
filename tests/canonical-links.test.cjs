@@ -1,6 +1,6 @@
 const assert = require('node:assert/strict');
 const { execFileSync } = require('node:child_process');
-const { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } = require('node:fs');
+const { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } = require('node:fs');
 const { tmpdir } = require('node:os');
 const path = require('node:path');
 const test = require('node:test');
@@ -12,6 +12,10 @@ function build(t, args = []) {
   execFileSync('hugo', ['--noBuildLock', '--destination', destination, ...args], {
     cwd: root, stdio: 'pipe'
   });
+  return destination;
+}
+
+function reader(destination) {
   return file => readFileSync(path.join(destination, file), 'utf8');
 }
 
@@ -21,7 +25,7 @@ function hrefs(html) {
 }
 
 test('internal links use the trailing slash of published sitemap pages', t => {
-  const read = build(t, ['--minify']);
+  const read = reader(build(t, ['--minify']));
   const pages = new Set();
   for (const lang of ['ru', 'en']) {
     for (const [, loc] of read(lang + '/sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)) {
@@ -55,6 +59,47 @@ test('Markdown changes only known page paths and preserves query strings and fra
     'mailto:reader@example.org', 'bitcoin:example', 'lightning:example'];
   const inputs = ['/guide', '/guide?b=2&a=1#top', '/guide#part%202', ...unchanged];
   write('content/_index.md', inputs.map(url => '[link](' + url + ')').join('\n\n'));
-  const read = build(t, ['--source', source, '--themesDir', path.join(root, 'themes')]);
+  const read = reader(build(t, ['--source', source, '--themesDir', path.join(root, 'themes')]));
   assert.deepEqual(hrefs(read('index.html')), ['/guide/', '/guide/?b=2&a=1#top', '/guide/#part%202', ...unchanged]);
+});
+
+test('sitemap pages bypass internal Hugo aliases and Vestnik links reach their headings', async t => {
+  const destination = build(t, ['--minify']);
+  const read = reader(destination);
+  const origin = 'https://21ideas.org';
+  const aliases = new Set();
+  for (const file of readdirSync(destination, { recursive: true })) {
+    if (!file.endsWith('/index.html')) continue;
+    const redirect = read(file).includes('<meta http-equiv=refresh content="0; url=' + origin + '/');
+    if (redirect) aliases.add('/' + path.dirname(file));
+  }
+  assert.ok(aliases.has('/practice/bitcoin-noda'));
+  assert.ok(aliases.has('/posts/vestnik-02'));
+
+  await t.test('links resolve without alias pages', () => {
+    const failures = [];
+    for (const lang of ['ru', 'en']) {
+      for (const [, loc] of read(lang + '/sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)) {
+        const page = decodeURIComponent(new URL(loc).pathname);
+        for (const href of hrefs(read(page + 'index.html'))) {
+          const url = new URL(href, loc);
+          if (url.origin !== origin) continue;
+          const target = decodeURIComponent(url.pathname).replace(/\/$/, '');
+          if (aliases.has(target)) failures.push(page + ' → ' + href);
+        }
+      }
+    }
+    assert.equal(failures.length, 0, failures.length + ' links to aliases: ' + failures.slice(0, 4).join(', '));
+  });
+
+  await t.test('all five issue 825769 contents links point to local headings', () => {
+    const html = read('vestnik/825769/index.html');
+    const contents = html.match(/<h3 id=в-печать>.*?<\/h3>(.*?)<h1 /s);
+    assert.ok(contents);
+    const links = hrefs(contents[1]).map(decodeURIComponent);
+    const headings = new Set([...html.matchAll(/<h[1-6] id=([^ >]+)/g)].map(m => '#' + m[1]));
+    assert.equal(links.length, 5);
+    assert.equal(new Set(links).size, 5);
+    for (const link of links) assert.ok(headings.has(link), link);
+  });
 });

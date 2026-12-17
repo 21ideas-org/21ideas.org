@@ -27,7 +27,7 @@ weight: 4
 
 8. [Proof of Work: доказательство проделанной работы](/proof-of-work)
 
-9. [Proof of Stake – это скам](/proof-of-stake–eto-skam)
+9. [Proof of Stake – это скам](/proof-of-stake-eto-skam/)
 
 10. [Был ли Сатоши жадным майнером?](/byl-li-satoshi-zhadnym-majnerom)
 
