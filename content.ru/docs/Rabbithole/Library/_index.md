@@ -33,7 +33,7 @@ weight: 1
             <p>Автор: Сатоши Накамото</p> 
         </div>
             <div class="button-container">
-                <a href="/whitepaper" class="button">Подробнее</a>
+                <a href="/whitepaper/" class="button">Подробнее</a>
                 <a href="https://media.21ideas.org/epubs/bitcoin_ru.pdf" class="button">Скачать</a>
             </div>
 </div>
@@ -94,7 +94,7 @@ weight: 1
         <p>Автор: Майкл Карас</p> 
         </div> 
         <div class="button-container">
-            <a href="/bitcoin-money" class="button">Подробнее</a>
+            <a href="/bitcoin-money/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/bitcoin-money.pdf" class="button">Скачать</a>
         </div>
 </div>
@@ -123,7 +123,7 @@ weight: 1
         <p>Автор: Сейфедин Аммус</p> 
         </div> 
         <div class="button-container">
-            <a href="/fiatniy-standart" class="button">Читать</a>
+            <a href="/fiatniy-standart/" class="button">Читать</a>
         </div>
 </div>
 
@@ -137,7 +137,7 @@ weight: 1
         <p>Автор: Андреас Антонопулос</p> 
         </div> 
         <div class="button-container">
-            <a href="/internet-deneg" class="button">Подробнее</a>
+            <a href="/internet-deneg/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/internet-deneg.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -152,7 +152,7 @@ weight: 1
         <p>Автор: Джонатан Бир</p> 
         </div> 
         <div class="button-container">
-            <a href="/vojna-za-razmer-bloka" class="button">Подробнее</a>
+            <a href="/vojna-za-razmer-bloka/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/vojna-za-razmer-bloka.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -167,7 +167,7 @@ weight: 1
         <p>Автор: Друв Бансал</p> 
         </div> 
         <div class="button-container">
-            <a href="/ba" class="button">Подробнее</a>
+            <a href="/ba/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/bitcoin-astronomy.pdf" class="button">Скачать</a>
         </div>
 </div>
@@ -182,7 +182,7 @@ weight: 1
         <p>Автор: Андреас Антонопулос</p> 
         </div> 
         <div class="button-container">
-            <a href="/osvaivaem-bitcoin" class="button">Подробнее</a>
+            <a href="/osvaivaem-bitcoin/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/mastering-bitcoin-3e.pdf" class="button">Скачать</a>
         </div>
 </div>
@@ -197,7 +197,7 @@ weight: 1
         <p>Автор: Андреас Антонопулос</p> 
         </div> 
         <div class="button-container">
-            <a href="/osvaivaem-lightning" class="button">Подробнее</a>
+            <a href="/osvaivaem-lightning/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/mastering-lightning-network.pdf" class="button">Скачать</a>
         </div>
 </div>
@@ -212,7 +212,7 @@ weight: 1
         <p>Автор: Калле Розенбаум</p> 
         </div> 
         <div class="button-container">
-            <a href="/grokaem-bitcoin" class="button">Подробнее</a>
+            <a href="/grokaem-bitcoin/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/grokaem-tekhnologiyu-bitcoin.pdf" class="button">Скачать</a>
         </div>
 </div>
@@ -227,7 +227,7 @@ weight: 1
         <p>Автор: Джимми Сонг</p> 
         </div> 
         <div class="button-container">
-            <a href="/programming-bitcoin" class="button">Подробнее</a>
+            <a href="/programming-bitcoin/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/programming-bitcoin.pdf" class="button">Скачать</a>
         </div>
 </div>
@@ -242,7 +242,7 @@ weight: 1
         <p>Автор: ДжиДжи</p> 
         </div> 
         <div class="button-container">
-            <a href="/21-sposob" class="button">Читать</a>
+            <a href="/21-sposob/" class="button">Читать</a>
         </div>
 </div>
 
@@ -256,7 +256,7 @@ weight: 1
         <p>Автор: Алекс Глэдстайн</p>
         </div> 
         <div class="button-container">
-            <a href="/strukturnaya-perestrojka" class="button">Подробнее</a>
+            <a href="/strukturnaya-perestrojka/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/strukturnaya-perestrojka.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -271,7 +271,7 @@ weight: 1
         <p>Автор: Сергей Базанов</p>
         </div> 
         <div class="button-container">
-            <a href="/bitcoin-dlya-vseh" class="button">Подробнее</a>
+            <a href="/bitcoin-dlya-vseh/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/bitcoin-dlya-vseh.pdf" class="button">Скачать</a>
         </div>
 </div>
@@ -286,7 +286,7 @@ weight: 1
         <p>Автор: Натаниель Поппер</p>
         </div> 
         <div class="button-container">
-            <a href="/cifrovoe-zoloto" class="button">Подробнее</a>
+            <a href="/cifrovoe-zoloto/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/cifrovoe-zoloto.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -301,7 +301,7 @@ weight: 1
         <p>Автор: Анил Патель</p>
         </div> 
         <div class="button-container">
-            <a href="/bitcoin-handbook" class="button">Подробнее</a>
+            <a href="/bitcoin-handbook/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/bitcoin-handbook.pdf" class="button">Скачать</a>
         </div>
 </div>
@@ -316,7 +316,7 @@ weight: 1
         <p>Автор: Анил Патель</p>
         </div> 
         <div class="button-container">
-            <a href="/anil-slides" class="button">Подробнее</a>
+            <a href="/anil-slides/" class="button">Подробнее</a>
         </div>
 </div>
 
@@ -330,7 +330,7 @@ weight: 1
         <p>Автор: Майкл Кейси / Пол Винья</p>
         </div> 
         <div class="button-container">
-            <a href="/epoha-kriptovalyut" class="button">Подробнее</a>
+            <a href="/epoha-kriptovalyut/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/epoha-kriptovalyut.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -345,7 +345,7 @@ weight: 1
         <p>Автор: Майкл Кейси / Пол Винья</p>
         </div> 
         <div class="button-container">
-            <a href="/mashina-pravdy" class="button">Подробнее</a>
+            <a href="/mashina-pravdy/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/mashina-pravdy.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -363,7 +363,7 @@ weight: 1
         <p>Автор: Джефф Бут</p>
         </div> 
         <div class="button-container">
-            <a href="/cena" class="button">Читать</a>
+            <a href="/cena/" class="button">Читать</a>
         </div>
 </div>
 
@@ -377,7 +377,7 @@ weight: 1
         <p>Автор: Джеймс Дейл Дэвидсон / Уильям Рис-Могг</p>
         </div> 
         <div class="button-container">
-            <a href="/suverennaya-lichnost" class="button">Подробнее</a>
+            <a href="/suverennaya-lichnost/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/suverennaya-lichnost.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -392,7 +392,7 @@ weight: 1
         <p>Автор: Генри Хазлитт</p>
         </div> 
         <div class="button-container">
-            <a href="/economika-za-1-urok" class="button">Подробнее</a>
+            <a href="/economika-za-1-urok/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/economika-za-1-urok.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -407,7 +407,7 @@ weight: 1
         <p>Автор: Дэвид Фридман</p>
         </div> 
         <div class="button-container">
-            <a href="/mehanika-svobody" class="button">Подробнее</a>
+            <a href="/mehanika-svobody/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/mehanika-svobody.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -422,7 +422,7 @@ weight: 1
         <p>Автор: Фредерик Бастиа</p>
         </div> 
         <div class="button-container">
-            <a href="/chto-vidno" class="button">Подробнее</a>
+            <a href="/chto-vidno/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/chto-vidno.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -437,7 +437,7 @@ weight: 1
         <p>Автор: Эдвард Гриффин</p>
         </div> 
         <div class="button-container">
-            <a href="/jekyll" class="button">Подробнее</a>
+            <a href="/jekyll/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/jekyll.zip" class="button">Скачать</a>
         </div>
 </div>
@@ -452,7 +452,7 @@ weight: 1
         <p>Автор: Филипп Багус</p>
         </div> 
         <div class="button-container">
-            <a href="/v-zaschitu-defliazii-book" class="button">Подробнее</a>
+            <a href="/v-zaschitu-defliazii-book/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/v-zashchitu-deflyacii.pdf" class="button">Скачать</a>
         </div>
 </div>
@@ -467,7 +467,7 @@ weight: 1
         <p>Автор: Фридрих Хайек</p>
         </div> 
         <div class="button-container">
-            <a href="/doroga-k-rabstvu" class="button">Подробнее</a>
+            <a href="/doroga-k-rabstvu/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/road-to-serfdom-ru.pdf" class="button">Скачать</a>
         </div>
 </div>
@@ -484,7 +484,7 @@ weight: 1
         <p>Автор: Джордж Оруэлл</p>
         </div> 
         <div class="button-container">
-            <a href="/1984" class="button">Подробнее</a>
+            <a href="/1984/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/1984.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -499,7 +499,7 @@ weight: 1
         <p>Автор: Айн Рэнд</p>
         </div> 
         <div class="button-container">
-            <a href="/atlant-raspravil-plechi" class="button">Подробнее</a>
+            <a href="/atlant-raspravil-plechi/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/atlant-raspravil-plechi.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -514,7 +514,7 @@ weight: 1
         <p>Автор: Роберт Хайнлайн</p>
         </div> 
         <div class="button-container">
-            <a href="/luna-surovaya-hozyajka" class="button">Подробнее</a>
+            <a href="/luna-surovaya-hozyajka/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/luna-surovaya-hozyajka.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -529,7 +529,7 @@ weight: 1
         <p>Автор: Нил Стивенсон</p>
         </div> 
         <div class="button-container">
-            <a href="/lavina" class="button">Подробнее</a>
+            <a href="/lavina/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/lavina.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -544,7 +544,7 @@ weight: 1
         <p>Автор: Джордж Карлин</p>
         </div> 
         <div class="button-container">
-            <a href="/budushchee-uzhe-ne-to-chto-prezhde" class="button">Подробнее</a>
+            <a href="/budushchee-uzhe-ne-to-chto-prezhde/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/budushchee-uzhe-ne-to-chto-prezhde.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -559,7 +559,7 @@ weight: 1
         <p>Автор: Карл Саган</p>
         </div> 
         <div class="button-container">
-            <a href="/contact_mir" class="button">Подробнее</a>
+            <a href="/contact_mir/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/contact_mir.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -574,7 +574,7 @@ weight: 1
         <p>Автор: Карл Саган</p>
         </div> 
         <div class="button-container">
-            <a href="/mir-polnyj-demonov" class="button">Подробнее</a>
+            <a href="/mir-polnyj-demonov/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/mir-polnyj-demonov.epub" class="button">Скачать</a>
         </div>
 </div>
@@ -589,7 +589,7 @@ weight: 1
         <p>Автор: Джордж Сэмюэль Клейсон</p>
         </div> 
         <div class="button-container">
-            <a href="/samyj-bogatyj-chelovek-v-vavilone" class="button">Подробнее</a>
+            <a href="/samyj-bogatyj-chelovek-v-vavilone/" class="button">Подробнее</a>
             <a href="https://media.21ideas.org/epubs/samyj-bogatyj-chelovek-v-vavilone.epub" class="button">Скачать</a>
         </div>
 </div>
