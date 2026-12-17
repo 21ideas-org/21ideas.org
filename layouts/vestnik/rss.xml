@@ -1,0 +1,28 @@
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ .Title }} | {{ .Site.Title }}</title>
+    <link>{{ .Permalink }}</link>
+    <description>{{ .Description }}</description>
+    <language>{{ .Site.Language.Locale }}</language>
+    <atom:link href="{{ (.OutputFormats.Get "rss").Permalink }}" rel="self" type="application/rss+xml" />
+    {{/* Keep the notice exclusive to this feed and stable across rebuilds. */}}
+    <item>
+      <title>Биткоин-вестник переходит в архив</title>
+      <link>https://gm.21ideas.org/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">21ideas-vestnik-archive-2026-12-17</guid>
+      <description>{{ .Content | transform.XMLEscape | safeHTML }}
+        &lt;p&gt;Оба выпуска за январь 2024 года остаются в &lt;a href="{{ .Permalink }}"&gt;архиве Вестника&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    {{ range .RegularPages.ByDate.Reverse }}
+    <item>
+      <title>{{ .Title }}</title>
+      <link>{{ .Permalink }}</link>
+      <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
+      <guid>{{ .Permalink }}</guid>
+      <description>{{ .Params.list_description }}</description>
+    </item>
+    {{ end }}
+  </channel>
+</rss>

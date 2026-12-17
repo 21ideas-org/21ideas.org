@@ -1,13 +1,9 @@
 ---
-# menu:
-#  after:
-#    weight: 2
-# title: Вестник
-# description: "Еженедельний дайджест новостей о Биткоине, деньгах и свободе."
-# cover: "/img/herald/main/banner-grey.webp"
-
-# This content is not rendered to the visitors 
-# but used when pasting category link to Telegram.
+title: "Биткоин-вестник — архив (2024)"
+description: "Архив еженедельного Биткоин-вестника за январь 2024 года. Выпуск завершён. Ежедневные дайджесты выходят на gm.21ideas.org."
+cover: "/img/herald/main/banner-grey.webp"
 ---
 
-Еженедельний дайджест новостей о Биткоине, деньгах и свободе.
+Выпуск Вестника завершён. Теперь мы публикуем ежедневный дайджест [«Доброе утро, биткоинер»](https://gm.21ideas.org/).
+
+[Подписаться на дайджест по RSS](https://gm.21ideas.org/rss.xml)

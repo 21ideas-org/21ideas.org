@@ -1,20 +1,28 @@
 ---
-title: RSS-ленты
+title: RSS feeds
 url: rss
-h1: "RSS-ленты 21 идеи"
+h1: "21ideas RSS feeds"
+description: "Subscribe to GM, bitcoiner, the daily Bitcoin digest, and follow 21ideas in your RSS reader."
 cover: /img/bitcoin-wings.webp
 bookHidden: true
 ---
 
-Чтобы получать уведомления о новых записях в [Блоге](/posts) и выпусках [Вестника](/vestnik), подпишитесь на наши ленты:
+Open a feed or copy its address into your RSS reader.
 
-{{< hint >}}
-### Все материалы 
-`https://21ideas.org/index.xml`
+## GM, bitcoiner
 
-### Блог 
-`https://21ideas.org/posts/index.xml`
+[Our daily digest](https://gm.21ideas.org/en/) covers Bitcoin news, technology and the community.
 
-### Вестник 
-`https://21ideas.org/vestnik/index.xml`
-{{< /hint >}}
+<https://gm.21ideas.org/en/rss.xml>
+
+## 21ideas in English
+
+English articles and guides from the main site. The daily digest has its own feed.
+
+<https://21ideas.org/en/index.xml>
+
+## 21ideas blog in Russian
+
+New posts from our [Russian-language blog](/posts/).
+
+<https://21ideas.org/posts/index.xml>
