@@ -6,7 +6,7 @@
 
 On `005b4e95`, /en/whitepaper/ repeated the Russian article and the
 English book catalog linked to /whitepaper/. Added seven historical facts
-inspired by Pete Rizzo’s thread, with the original PDF, six English
+with links to the original PDF, six English
 Bitcoin Calendar cards and Satoshi’s reply to Hal Finney. Verified the
 links and checked the paper against the hosted PDF. The catalog now
 links to /en/whitepaper/. English search and llms.txt identify the paper

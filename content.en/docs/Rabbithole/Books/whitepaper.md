@@ -24,11 +24,9 @@ On [October 31, 2008](https://bitcoin-calendar.org/en/events/2008-10-31/bitcoin-
 
 ## Seven facts about the Bitcoin whitepaper
 
-*Inspired by [Pete Rizzo’s thread](https://x.com/pete_rizzo_/status/1587048080540684290) on the paper’s 14th anniversary.*
-
 - **Satoshi wrote the code first.** In [a reply to Hal Finney](https://www.metzdowd.com/pipermail/cryptography/2008-November/014832.html), Satoshi explained that writing the software was the only way to be sure the design would work. The paper came afterward.
 
-- **The first reference was a late addition.** In August 2008, Satoshi [emailed Adam Back](https://bitcoin-calendar.org/en/events/2008-08-20/satoshis-first-email-to-adam-back) to check the citation for Hashcash. Back pointed out a similarity to Wei Dai’s b-money. Two days later, [Satoshi asked Dai](https://bitcoin-calendar.org/en/events/2008-08-22/satoshi-reaches-out-to-wei-dai) when he had published it. In the final paper, b-money comes first on a list of eight references. Hashcash comes sixth.
+- **How b-money became reference number one.** In August 2008, Satoshi [emailed Adam Back](https://bitcoin-calendar.org/en/events/2008-08-20/satoshis-first-email-to-adam-back) to check the citation for Hashcash. Back pointed out a similarity to Wei Dai’s b-money. Two days later, [Satoshi asked Dai](https://bitcoin-calendar.org/en/events/2008-08-22/satoshi-reaches-out-to-wei-dai) when he had published it. In the final paper, b-money comes first on a list of eight references. Hashcash comes sixth.
 
 - **The name disappears after the first page.** Search the PDF for “Bitcoin” and you’ll get just two hits. One is in the title. The other is in the web address beneath Satoshi’s name.
 

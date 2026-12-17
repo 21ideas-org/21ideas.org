@@ -174,7 +174,7 @@ describe('Bitcoin whitepaper', () => {
   const ru = '/whitepaper/';
   const title = 'Bitcoin: A Peer-to-Peer Electronic Cash System';
 
-  test('the English whitepaper links to the original PDF, attribution and Bitcoin Calendar', () => {
+  test('the English whitepaper links to the original PDF, Satoshi’s email and Bitcoin Calendar', () => {
     const html = page(en);
     const article = html.match(/<article[^>]*>(.*?)<\/article>/s)[1];
     assert.ok(html.includes('<h1>' + title + '</h1>'));
@@ -183,7 +183,10 @@ describe('Bitcoin whitepaper', () => {
     assert.doesNotMatch(html.match(/<meta name=description [^>]+>/)[0], /Russian/i);
     const calendar = 'https://bitcoin-calendar.org/en/events/';
     for (const url of ['https://media.21ideas.org/epubs/whitepaper.pdf',
-      'https://x.com/pete_rizzo_/status/1587048080540684290',
+      'https://www.metzdowd.com/pipermail/cryptography/2008-November/014832.html',
+      calendar + '2008-08-20/satoshis-first-email-to-adam-back',
+      calendar + '2008-08-22/satoshi-reaches-out-to-wei-dai',
+      calendar + '2009-01-12/first-bitcoin-transaction',
       calendar + '2008-10-31/bitcoin-whitepaper-day',
       calendar + '2008-11-07/hal-finneys-response-to-the-bitcoin-launch-announcement',
       calendar + '2013-04-06/bitcoin-whitepaper-embedded-onchain']) {
