@@ -1,8 +1,31 @@
 # SEO change log
 
-## SEO-003 · Complete hreflang sets
+## SEO-004 · Nested documentation in llms.txt
 
 **2026-12-17 · Verified locally · Production check pending**
+
+The old template stopped after two levels. Both language indexes now walk
+sections recursively. Skip links marked bookHidden, bookSearchExclude or
+bookHref, but keep eligible children under hidden menu sections.
+
+| Index | Eligible docs before | Eligible docs after | Total links before → after |
+| --- | ---: | ---: | ---: |
+| RU | 9/306 | 306/306 | 94 → 397 |
+| EN | 4/237 | 237/237 | 36 → 269 |
+
+The [coverage test](../tests/llms.test.cjs) failed on `211c6496` and passed
+after the fix. All 666 links were unique and in their respective language
+sitemaps. All 27 omitted legacy links had bookHidden set. Language follows
+Hugo site membership. Some English-site titles still contain Cyrillic.
+All 27 tests passed. HTML, sitemaps and both llms-full.txt files were
+byte-identical across builds.
+
+After deployment, compare both live indexes with the tested files and
+verify their links against the live sitemaps and published pages.
+
+## SEO-003 · Complete hreflang sets
+
+**Completed · 2026-12-17 · Verified in production**
 
 Translated pages listed only the other language in HTML. The head template
 now includes the current page as well, matching the existing `ru-RU` and `en`
@@ -15,7 +38,13 @@ The sitemap index and both language sitemaps were byte-identical across
 builds. All 926 canonical URLs and 51 Article dateModified values stayed
 unchanged. All 26 tests passed, including duplicate output detection.
 
-After deployment, compare live HTML language links with both sitemaps.
+[PR #651](https://github.com/21ideas-org/21ideas.org/pull/651) merged as
+`211c6496`. After the [Pages deployment](https://github.com/21ideas-org/21ideas.org/actions/runs/50015612232),
+the live sitemap index and both language sitemaps matched the tested build
+byte for byte. The first pass found 59 pages with incomplete language links.
+All 59 passed on recheck at the original URLs. All 926 pages returned HTTP
+200 with matching canonicals. All 666 translated pages matched the reciprocal
+sitemap sets including self, and the other 260 had no hreflang links.
 
 ## SEO-002 · Duplicate output paths
 

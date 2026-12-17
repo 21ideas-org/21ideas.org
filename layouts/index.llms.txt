@@ -1,16 +1,23 @@
 # {{ .Site.Title }}
 
 > {{ with .Description }}{{ . }}{{ else }}Образовательный ресурс о Биткоине / Bitcoin educational resource{{ end }}
-
 {{ range .Site.Sections -}}
-## {{ .Title }}
-{{ range .Pages -}}
-- [{{ default .RelPermalink .LinkTitle }}]({{ .Permalink }}){{ with .Description }}: {{ . }}{{ end }}
+  {{ template "llms-section" (dict "section" . "level" 2) }}
+{{- end -}}
+
+{{ define "llms-section" -}}
+  {{- $level := .level -}}
+  {{- $pages := where .section.Pages "Params.bookhidden" "!=" true -}}
+  {{- $pages = where $pages "Params.booksearchexclude" "!=" true -}}
+  {{- $pages = where $pages "Params.bookhref" "eq" nil -}}
+  {{- if or $pages .section.Sections }}
+{{ strings.Repeat $level "#" }} {{ default (.section.Section | title) .section.LinkTitle }}
+{{ range $pages -}}
+- [{{ default .RelPermalink .LinkTitle | plainify }}]({{ .Permalink }}){{ with .Description }}: {{ . | plainify | replaceRE "\\s+" " " }}{{ end }}
 {{ end -}}
-{{ range .Sections -}}
-### {{ .Title }}
-{{ range .Pages -}}
-- [{{ default .RelPermalink .LinkTitle }}]({{ .Permalink }}){{ with .Description }}: {{ . }}{{ end }}
-{{ end -}}
-{{ end -}}
-{{ end }}
+  {{- end -}}
+  {{- /* A hidden menu entry can still have public chapters. */ -}}
+  {{- range .section.Sections -}}
+    {{- template "llms-section" (dict "section" . "level" (math.Min 6 (add $level 1))) -}}
+  {{- end -}}
+{{- end }}
