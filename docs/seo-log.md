@@ -1,8 +1,37 @@
 # SEO change log
 
+## SEO-005 · English overview for Bitcoin: Sovereignty Through Mathematics
+
+**2026-12-17 · Verified locally · English copy approved · Production check pending**
+
+On `f38419c5` all 15 English book pages duplicated the Russian Markdown
+bodies. One English overview now links to the original edition and the
+Russian translation. The 15 previous English paths and 14 older aliases
+use direct HTML redirects. Only the two overviews share hreflang links.
+All 14 Russian child pages use the parent translation for manual navigation
+without offering a chapter translation. Eight audio players remain available.
+The twelve numbered chapter titles follow the
+[Bitcoin Infinity Academy episode list](https://www.bitcoininfinityshow.com/episodes/).
+
+| Book pages in each sitemap, search index and llms.txt | Before | After |
+| --- | ---: | ---: |
+| RU | 15 | 15 |
+| EN | 15 | 1 |
+
+Combined sitemap entries fell from 926 to 910, including two retired
+English tag archives that only listed this book. Their HTML paths and
+page-one aliases lead to the overview. Three retired feeds retain a final
+notice. Three other tag archives lost their last pagination page, with
+no links to those pages in the generated HTML.
+
+Four initial [book tests](../tests/sovereignty.test.cjs) failed on the
+baseline. All 32 tests passed after the change, including a fifth check
+for retired feeds. The store and EPUB returned HTTP 200. After deployment,
+verify the redirects, language menus, offers, indexes and feeds on production.
+
 ## SEO-004 · Nested documentation in llms.txt
 
-**2026-12-17 · Verified locally · Production check pending**
+**Completed · 2026-12-17 · Verified in production**
 
 The old template stopped after two levels. Both language indexes now walk
 sections recursively. Skip links marked bookHidden, bookSearchExclude or
@@ -20,8 +49,13 @@ Hugo site membership. Some English-site titles still contain Cyrillic.
 All 27 tests passed. HTML, sitemaps and both llms-full.txt files were
 byte-identical across builds.
 
-After deployment, compare both live indexes with the tested files and
-verify their links against the live sitemaps and published pages.
+[PR #652](https://github.com/21ideas-org/21ideas.org/pull/652) merged as
+`f38419c5`. After the [Pages deployment](https://github.com/21ideas-org/21ideas.org/actions/runs/50021279272),
+the public URLs initially served the previous indexes. On recheck without
+query parameters, both llms.txt files and both language sitemaps matched
+the tested build byte for byte. All 397 RU and 269 EN links were unique,
+appeared in the corresponding sitemap and returned HTTP 200 with matching
+canonical URLs and no meta refresh redirects.
 
 ## SEO-003 · Complete hreflang sets
 
