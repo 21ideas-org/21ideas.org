@@ -1,8 +1,26 @@
 # SEO change log
 
+## SEO-002 · Duplicate output paths
+
+**2026-12-17 · Verified locally · Production check pending**
+
+Reserved `/calendar/` for the Bitcoin calendar and linked the digest directly
+from the Russian menu. Removed the hidden copy of the monetary standards
+article, fixed the malformed English `pow` tag and kept the common sense
+alias on chapter 14 only.
+
+The [output path test](../tests/output-paths.test.cjs) reported eight duplicate
+targets on `18973315`. Two clean builds with `hugo --minify --printPathWarnings`
+reported none. Combined language sitemaps went from 929 entries to 926 with
+the same 926 unique URLs. Russian RSS went from 369 entries to 368 distinct
+GUIDs without duplicates. All 25 tests passed.
+
+After deployment, verify both legacy article redirects, the calendar and
+digest destinations, the four English PoW listings and sitemap uniqueness.
+
 ## SEO-001 · Page modification dates
 
-**Verified locally · 2026-12-17 · Deployment pending**
+**Completed · 2026-12-17 · Verified in production**
 
 The Pages checkout exposed only the tip commit to Hugo. Set
 [`fetch-depth: 0`](../.github/workflows/hugo.yml) so Hugo can read file history.
@@ -27,9 +45,12 @@ Repeated full builds produced identical dates. Two known output collisions
 varied independently of history depth (`/sravnenie-monetarnyh-standartov/`
 and `/en/tags/pow/`). Hugo also warned about unavailable X embeds.
 
-After deployment, check both language sitemaps and the Article metadata
-for `/posts/faketoshi-hearing/` against the deployed source history.
-The expected date at `8b5090fc` is 2024-09-28.
+[PR #649](https://github.com/21ideas-org/21ideas.org/pull/649) merged into
+`main` as `18973315`. After the [Pages build](https://github.com/21ideas-org/21ideas.org/actions/runs/50007012168)
+succeeded, the live sitemap index and both language sitemaps matched the local
+build byte for byte. All 616 individual page URLs had matching Git dates.
+All 51 live articles returned HTTP 200 and their dateModified values matched
+Git, including 2024-09-28 for `/posts/faketoshi-hearing/`.
 
 ## SEO-000 · Baseline audit
 

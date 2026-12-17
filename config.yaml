@@ -60,6 +60,9 @@ languages:
         close: "Закрыть"
     menus:
       after:
+        - name: Доброе утро, биткоинер
+          url: https://gm.21ideas.org/
+          weight: 3
         - name: Сторожевая вышка
           url: https://sec.21ideas.org
           weight: 5

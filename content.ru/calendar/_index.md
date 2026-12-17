@@ -11,7 +11,7 @@ bookHref: https://bitcoin-calendar.org/ru/
 ---
 
 {{< hint btc >}}
-Перенаправление на [Дайджест](https://bitcoin-calendar.org/ru/)...
+Перенаправление на [Биткоин-календарь](https://bitcoin-calendar.org/ru/)...
 {{< /hint >}}
 
 <script>
