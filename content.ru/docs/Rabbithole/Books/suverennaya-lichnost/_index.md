@@ -6,6 +6,7 @@ description: "Один из величайших трудов ушедшего �
 url: suverennaya-lichnost
 aliases: ['/books-sovereign-individual']
 bookCollapseSection: true
+bookChapterLanguageFallback: true
 bookFlatSection: false
 bookToc: false
 weight: 6

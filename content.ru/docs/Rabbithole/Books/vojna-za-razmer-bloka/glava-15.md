@@ -78,7 +78,7 @@ _Помимо YouTube с аудиокнигой можно ознакомить�
 
 ---
 
-[Оригинал](https://blog.bitmex.com/the-blocksize-war-chapter-15-dragons-den/)
+[Оригинал](https://farside.co.uk/the-blocksize-war-chapter-15-dragons-den/)
 
 {{< details "Оглавление" "..." >}}
 

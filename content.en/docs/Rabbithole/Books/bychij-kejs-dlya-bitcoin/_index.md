@@ -1,39 +1,58 @@
 ---
-title: "Бычий кейс для Биткоина"
-h1: "Бычий кейс для Биткоина"
+title: "The Bullish Case for Bitcoin"
 cover: /img/bkb-469.webp
-tags: ["книга", "bitcoin", "новичкам"]
-description: "Эта книга будет очень полезна новичкам для понимания значимости Биткоина и основных механизмов его работы."
-url: bychij-kejs-dlya-bitcoin
-aliases: ['/books-bc4b']
-bookCollapseSection: true
-bookFlatSection: false
+description: "Explore Vijay Boyapati’s argument for Bitcoin as a store of value. Read the original essay, listen to audiobook samples or read the book in Russian."
+url: the-bullish-case-for-bitcoin
+aliases:
+  - /bychij-kejs-dlya-bitcoin/
+  - /bychij-kejs-dlya-bitcoin/predislovie/
+  - /bychij-kejs-dlya-bitcoin/prolog/
+  - /bychij-kejs-dlya-bitcoin/glava-1/
+  - /bychij-kejs-dlya-bitcoin/glava-2/
+  - /bychij-kejs-dlya-bitcoin/glava-3/
+  - /bychij-kejs-dlya-bitcoin/glava-4/
+  - /bychij-kejs-dlya-bitcoin/glava-5/
+  - /bychij-kejs-dlya-bitcoin/epilog/
+  - /books-bc4b/
+  - /books-bc4b-foreword/
+  - /books-bc4b-prologue/
+  - /books-bc4b-chapter-1/
+  - /books-bc4b-chapter-2/
+  - /books-bc4b-chapter-3/
+  - /books-bc4b-chapter-4/
+  - /books-bc4b-chapter-5/
+  - /books-bc4b-epilogue/
 bookToc: false
 weight: 4
 ---
 
-Эта книга будет очень полезна новичкам для понимания значимости Биткоина и основных механизмов его работы. Поддержать перевод можно, посетив страничку фандрейза: [https://tallycoin.app/@21ideas/----kpjz4HBk/](https://tallycoin.app/@21ideas/----kpjz4HBk/)
+*By Vijay Boyapati*
 
----
+Why do people choose to save in gold, national currencies or bitcoin? In *The Bullish Case for Bitcoin*, Vijay Boyapati compares how easily each can be stored, transferred and verified. He traces the history of money and considers what could stand in the way of Bitcoin’s adoption.
 
-{{< details "Оглавление" "..." >}}
+## English edition
 
-[Главная страница](/bychij-kejs-dlya-bitcoin)
+Boyapati expanded his original essay into a book in 2021, with a foreword by Michael Saylor.
 
-[Предисловие от Майкла Сэйлора](/bychij-kejs-dlya-bitcoin/predislovie)
+[Read the original essay on Medium](https://vijayboyapati.medium.com/the-bullish-case-for-bitcoin-6ecc8bdecc1)
 
-[Пролог](/bychij-kejs-dlya-bitcoin/prolog)
+[Find the print editions and listen to audiobook samples on the book’s website](https://www.bullishcaseforbitcoin.com/)
 
-[Глава 1: Генезис и происхождение денег](/bychij-kejs-dlya-bitcoin/glava-1)
+## Russian translation
 
-[Глава 2: Атрибуты хорошего средства сбережения](/bychij-kejs-dlya-bitcoin/glava-2)
+[Read the Russian translation on 21ideas](/bychij-kejs-dlya-bitcoin/)
 
-[Глава 3: Эволюция денег](/bychij-kejs-dlya-bitcoin/glava-3)
+[Get the free Russian PDF from the publisher](https://www.bullishcaseforbitcoin.com/russian)
 
-[Глава 4: Форма монетизации](/bychij-kejs-dlya-bitcoin/glava-4)
+## Contents
 
-[Глава 5: Новая денежная база](/bychij-kejs-dlya-bitcoin/glava-5)
+All links below open the Russian translation of the book.
 
-[Эпилог](/bychij-kejs-dlya-bitcoin/epilog)
-
-{{< /details >}}
+- [Foreword by Michael Saylor](/bychij-kejs-dlya-bitcoin/predislovie/) (RU)
+- [Prologue](/bychij-kejs-dlya-bitcoin/prolog/) (RU)
+- [Chapter 1 — Genesis and the Origins of Money](/bychij-kejs-dlya-bitcoin/glava-1/) (RU)
+- [Chapter 2 — The Attributes of a Good Store of Value](/bychij-kejs-dlya-bitcoin/glava-2/) (RU)
+- [Chapter 3 — The Evolution of Money](/bychij-kejs-dlya-bitcoin/glava-3/) (RU)
+- [Chapter 4 — The Shape of Monetization](/bychij-kejs-dlya-bitcoin/glava-4/) (RU)
+- [Chapter 5 — A New Monetary Base](/bychij-kejs-dlya-bitcoin/glava-5/) (RU)
+- [Epilogue](/bychij-kejs-dlya-bitcoin/epilog/) (RU)

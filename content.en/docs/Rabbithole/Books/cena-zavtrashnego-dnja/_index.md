@@ -1,43 +1,50 @@
 ---
-title: "Цена завтрашнего дня"
-h1: "Цена завтрашнего дня"
-cover: /img/price/price-cover.webp
-description: "Книга предлагает интригующий тезис, основанный на дефляционном воздействии технологического прогресса в сочетании с все более доступным кредитом."
-url: cena
-bookCollapseSection: true
-bookFlatSection: false
+title: "The Price of Tomorrow"
+cover: /img/books/price-of-tomorrow.webp
+description: "Explore Jeff Booth’s argument about technology, debt and falling prices. Find the English edition or read and listen to the Russian translation."
+url: the-price-of-tomorrow
+aliases:
+  - /cena/
+  - /cena/predislovie/
+  - /cena/vvedenie/
+  - /cena/1/
+  - /cena/2/
 bookToc: false
 weight: 8
 ---
 
-Перевод книги "Цена завтрашнего дня" Джеффа Бута осуществляется совместными усилиями проектов 21 идея,  [BitKorn](https://www.youtube.com/@BitKorn) и [♾️/21M](https://t.me/gametheoryhub). 
+*By Jeff Booth*
 
-> “Цена завтрашнего дня” - не книга о Биткоине. Это - книга о важнейших факторах, влияющих на современный мир, о причинах их возникновения, возможных сценариях дальнейшего развития событий и шагах, которые вы можете предпринять, чтобы оказаться в лучшем положении, чем те, кто не читал или не слушал эту книгу.
+A single phone now does the work of a camera, a map and a music player. If technology keeps making things cheaper, why does life still feel so expensive?
 
-Поддержать работу над переводом и получить ранний доступ к свежим главам можно через [фандрайзинг на Tallycoin](https://tallycoin.app/@21ideas/--V7MP64vf/), посетив нашу [страничку на Coinos](https://coinos.io/21books) (поддержка через Лайтнинг), а также оформив платную подписку на [Boosty](https://boosty.to/21ideas) или [через Лайтнинг](/zapplanner/).
+In *The Price of Tomorrow: Why Deflation Is Key to an Abundant Future*, Jeff Booth explores what happens when falling production costs meet an economy that relies on rising prices to manage its debts.
 
-## Оглавление
+## English edition
 
-- [Предисловие](/cena/predislovie) 
+[Find the book on Jeff Booth’s website](https://www.jeffbooth.ca/books)
 
-- [Введение](/cena/vvedenie): Конец инфляции 
+## Russian translation
 
-1. [Как работает экономика, часть 1: Печать денег](/cena/1) 
+21ideas, BitKorn and ∞/21M collaborated on the Russian edition.
 
-2. [Как работает экономика, часть 2: Cозидательное разрушение](/cena/2) 
+- [Read the Russian translation](/cena/)
+- [Download the Russian EPUB](https://media.21ideas.org/epubs/price-of-tomorrow.epub)
+- [Listen to the Russian edition on YouTube](https://www.youtube.com/playlist?list=PL4Iznl-WZTbBR0ruOVkn3F3NoZxaNrf5s)
 
-3. Сложно думать иначе (уже доступно для [патронов проекта](/patrons))
+## Contents
 
-4. Технологический бум
+These links open the Russian edition.
 
-5. Будущее энергетики
-
-6. Будущее интеллекта
-
-7. Кто окажется в дамках?
-
-8. Мы против них
-
-9. Сможем ли мы сотрудничать?
-
-10. Призыв к действию
+- [About the author](/cena/ob-avtore/)
+- [Preface](/cena/predislovie/)
+- [Introduction — The End of Inflation](/cena/vvedenie/)
+- [Chapter 1 — Printing Money](/cena/1/)
+- [Chapter 2 — Creative Destruction](/cena/2/)
+- [Chapter 3 — It Is Hard to Think Differently](/cena/3/)
+- [Chapter 4 — The Technology Boom](/cena/4/)
+- [Chapter 5 — The Future of Energy](/cena/5/)
+- [Chapter 6 — The Future of Intelligence](/cena/6/)
+- [Chapter 7 — Who Will Be the Masters?](/cena/7/)
+- [Chapter 8 — Us versus Them](/cena/8/)
+- [Chapter 9 — Can We Cooperate?](/cena/9/)
+- [Chapter 10 — A Call to Action](/cena/10/)

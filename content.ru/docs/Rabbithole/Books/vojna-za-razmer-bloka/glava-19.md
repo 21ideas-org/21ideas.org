@@ -106,7 +106,7 @@ Bitcoin Cash запустился так быстро, всего за меся�
 
 ---
 
-[Оригинал](https://blog.bitmex.com/the-blocksize-war-chapter-19-bitcoin-cash/)
+[Оригинал](https://farside.co.uk/the-blocksize-war-chapter-19-bitcoin-cash/)
 
 {{< details "Оглавление" "..." >}}
 

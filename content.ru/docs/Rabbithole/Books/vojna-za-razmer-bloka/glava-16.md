@@ -100,7 +100,7 @@ _Помимо YouTube с аудиокнигой можно ознакомить�
 
 ---
 
-[Оригинал](https://blog.bitmex.com/the-blocksize-war-chapter-16-litecoin/)
+[Оригинал](https://farside.co.uk/the-blocksize-war-chapter-16-litecoin/)
 
 {{< details "Оглавление" "..." >}}
 

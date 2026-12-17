@@ -167,7 +167,7 @@ Bitfinex также прояснила свою позицию в отношен
 
 ---
 
-[Оригинал](https://blog.bitmex.com/the-blocksize-war-chapter-20-segwit2x/)
+[Оригинал](https://farside.co.uk/the-blocksize-war-chapter-20-segwit2x/)
 
 {{< details "Оглавление" "..." >}}
 

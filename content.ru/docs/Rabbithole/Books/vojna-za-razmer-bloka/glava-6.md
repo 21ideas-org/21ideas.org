@@ -82,7 +82,7 @@ SegWit предоставил пользователям возможность 
 
 ---
 
-[Оригинал](https://blog.bitmex.com/the-blocksize-war-chapter-6-lightning-network/)
+[Оригинал](https://farside.co.uk/the-blocksize-war-chapter-6-lightning-network/)
 
 {{< details "Оглавление" "..." >}}
 

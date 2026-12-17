@@ -159,7 +159,7 @@ BIP 91 активировался непосредственно перед кр
 
 ---
 
-[Оригинал](https://blog.bitmex.com/the-blocksize-war-chapter-18-new-york-agreement/)
+[Оригинал](https://farside.co.uk/the-blocksize-war-chapter-18-new-york-agreement/)
 
 {{< details "Оглавление" "..." >}}
 

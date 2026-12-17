@@ -203,7 +203,7 @@ Bitcoin Core было названием эталонной реализации
 
 ---
 
-[Оригинал](https://blog.bitmex.com/the-blocksize-war-chapter-2-march-to-war/)
+[Оригинал](https://farside.co.uk/the-blocksize-war-chapter-2-march-to-war/)
 
 {{< details "Оглавление" "..." >}}
 

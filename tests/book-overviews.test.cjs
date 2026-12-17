@@ -15,43 +15,83 @@ before(() => execFileSync('hugo', ['--minify', '--noBuildLock', '--destination',
   { cwd: path.join(__dirname, '..'), stdio: 'pipe' }));
 after(() => rmSync(destination, { recursive: true, force: true }));
 
+const numbered = (count, prefix = 'glava-') =>
+  Array.from({ length: count }, (_, i) => prefix + (i + 1) + '/');
+const chapterAliases = (prefix, count) => numbered(count, prefix + '-chapter-');
+
 const books = [
   {
     ru: '/suverenitet-posredstvom-matematiki/',
     en: '/en/sovereignty-through-mathematics/',
-    chapterCount: 12,
-    intro: 'intro/',
-    introAlias: '-intro/',
-    ending: ['mysli/'],
-    alias: 'book-stm',
-    archives: ['предисловие', 'послесловие'].map(tag => '/en/tags/' + tag + '/'),
+    parts: ['intro/', ...numbered(12), 'mysli/'],
+    aliases: ['book-stm/', 'book-stm-intro/', ...chapterAliases('book-stm', 12)],
+    tags: ['предисловие', 'послесловие'],
     edition: 'https://bitcoininfinitystore.com/product/sovereignty-through-mathematics/',
     epub: 'stm'
   },
   {
     ru: '/izobretaem-bitkoin/',
     en: '/en/inventing-bitcoin/',
-    chapterCount: 9,
-    intro: 'vstuplenie/',
-    introAlias: '-introduction/',
-    ending: [],
-    alias: 'book-inventing-bitcoin',
-    archives: ['/en/tags/вступление/'],
+    parts: ['vstuplenie/', ...numbered(9)],
+    aliases: ['book-inventing-bitcoin/', 'book-inventing-bitcoin-introduction/',
+      ...chapterAliases('book-inventing-bitcoin', 9)],
+    tags: ['вступление'],
     edition: 'https://www.swanbitcoin.com/inventing-bitcoin/',
     epub: 'inventing-bitcoin'
+  },
+  {
+    ru: '/vojna-za-razmer-bloka/',
+    en: '/en/the-blocksize-war/',
+    parts: numbered(21),
+    aliases: ['book-the-blocksize-war/', ...chapterAliases('book-the-blocksize-war', 21)],
+    edition: 'https://farside.co.uk/the-blocksize-war/'
+  },
+  {
+    ru: '/suverennaya-lichnost/',
+    en: '/en/the-sovereign-individual/',
+    parts: [...numbered(11), 'rezyume/'],
+    aliases: ['books-sovereign-individual/', ...chapterAliases('book-sovereign-individual', 11),
+      'book-sovereign-individual-implications-and-strategies/'],
+    edition: 'https://www.simonandschuster.com/books/The-Sovereign-Individual/James-Dale-Davidson/9781439144732',
+    extraLinks: ['https://www.kobo.com/us/en/ebook/the-sovereign-individual-1',
+      'https://play.google.com/store/books/details?id=gxDADwAAQBAJ'],
+    epub: 'suverennaya-lichnost'
+  },
+  {
+    ru: '/21-sposob/',
+    en: '/en/21-ways/',
+    parts: ['vvedenie/', 'glava-0/', 'glava-01/', 'glava-1-bitcoin-eto-ideya/',
+      'glava-2-bitcoin-eto-vremya/', 'glava-3-bitcoin-volshebnye-internet-dengi/',
+      'glava-6-bitcoin-eto-cifrovaya-redkost/'],
+    aliases: ['books-21-ways/', 'books-21-ways-intro/',
+      ...['0', '0-1', '1', '2', '3', '6'].map(id => 'books-21-ways-chapter-' + id + '/')],
+    tags: ['идея', 'время', 'деньги', 'редкость', 'vvedenie'],
+    edition: 'https://21-ways.com/'
+  },
+  {
+    ru: '/bychij-kejs-dlya-bitcoin/',
+    en: '/en/the-bullish-case-for-bitcoin/',
+    parts: ['predislovie/', 'prolog/', ...numbered(5), 'epilog/'],
+    aliases: ['books-bc4b/', 'books-bc4b-foreword/', 'books-bc4b-prologue/',
+      ...chapterAliases('books-bc4b', 5), 'books-bc4b-epilogue/'],
+    edition: 'https://www.bullishcaseforbitcoin.com/'
+  },
+  {
+    ru: '/cena/',
+    en: '/en/the-price-of-tomorrow/',
+    parts: ['ob-avtore/', 'predislovie/', 'vvedenie/', ...numbered(10, '')],
+    formerParts: ['predislovie/', 'vvedenie/', '1/', '2/'],
+    edition: 'https://www.jeffbooth.ca/books',
+    epub: 'price-of-tomorrow'
   }
 ];
 
 for (const book of books) {
   describe(book.en, () => {
-    const { ru, en, chapterCount, intro, ending, alias, archives, edition, epub } = book;
-    const chapters = Array.from({ length: chapterCount }, (_, i) => i + 1);
-    const parts = [intro, ...chapters.map(n => 'glava-' + n + '/'), ...ending];
-    const prefix = '/en/' + alias;
-    const legacy = ['', ...parts].map(part => '/en' + ru + part).concat(
-      prefix + '/', prefix + book.introAlias,
-      chapters.map(n => prefix + '-chapter-' + n + '/')
-    );
+    const { ru, en, parts, formerParts = parts, aliases = [], tags = [], edition, epub } = book;
+    const archives = tags.map(tag => '/en/tags/' + tag + '/');
+    const legacy = ['', ...formerParts].map(part => '/en' + ru + part)
+      .concat(aliases.map(alias => '/en/' + alias));
 
     test('legacy English book and chapter URLs point directly to the overview', () => {
       for (const url of [...legacy, ...archives, ...archives.map(url => url + 'page/1/')]) {
@@ -77,11 +117,14 @@ for (const book of books) {
       }
     });
 
-    test('the English overview links to the English edition, EPUB and every Russian chapter', () => {
+    test('the English overview links to the English edition, available EPUB and every Russian chapter', () => {
       const article = page(en).match(/<article[^>]*>(.*?)<\/article>/s)[1];
       assert.doesNotMatch(article, /[А-Яа-яЁё]|\p{Extended_Pictographic}/u);
-      for (const url of [edition, 'https://media.21ideas.org/epubs/' + epub + '.epub', ru, ...parts.map(part => ru + part)]) {
-        assert.ok(article.includes('href=' + url + '>') || article.includes('href=' + url + ' '), url);
+      const links = [edition, ...(book.extraLinks || []), ru, ...parts.map(part => ru + part)];
+      if (epub) links.push('https://media.21ideas.org/epubs/' + epub + '.epub');
+      for (const url of links) {
+        assert.ok(article.includes('href=' + url + '>') || article.includes('href=' + url + ' ') ||
+          article.includes('href="' + url + '"'), url);
       }
     });
 
@@ -106,3 +149,22 @@ for (const book of books) {
     });
   });
 }
+
+test('the English catalog links to each overview and accepts the old book tag', () => {
+  const catalog = page('/en/books/').match(/<article[^>]*>(.*?)<\/article>/s)[1];
+  for (const { en } of books) assert.ok(catalog.includes('href=' + en + '>'), en);
+  for (const suffix of ['', 'page/1/']) {
+    assert.ok(page('/en/tags/книга/' + suffix).includes('http-equiv=refresh content="0; url=' + site + '/en/books/"'));
+  }
+  assert.ok(read('/en/tags/книга/index.xml').includes('<link>' + site + '/en/books/</link>'));
+});
+
+test('each Blocksize War chapter links to the same original as the English overview', () => {
+  const overview = page('/en/the-blocksize-war/');
+  for (let n = 1; n <= 21; n++) {
+    const chapter = page('/vojna-za-razmer-bloka/glava-' + n + '/');
+    const original = chapter.match(/href=(https:\/\/farside\.co\.uk\/the-blocksize-war-chapter-\d+-[^ >]+)/)?.[1];
+    assert.ok(original?.includes('chapter-' + n + '-'), 'chapter ' + n);
+    assert.ok(overview.includes('href=' + original + '>'), original);
+  }
+});

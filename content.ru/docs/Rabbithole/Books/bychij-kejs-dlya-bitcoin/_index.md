@@ -7,6 +7,7 @@ description: "Эта книга будет очень полезна нович�
 url: bychij-kejs-dlya-bitcoin
 aliases: ['/books-bc4b']
 bookCollapseSection: true
+bookChapterLanguageFallback: true
 bookFlatSection: false
 bookToc: false
 weight: 4

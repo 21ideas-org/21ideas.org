@@ -141,7 +141,7 @@ Bitcoin Unlimited так и не смог полностью восстанов�
 
 ---
 
-[Оригинал](https://blog.bitmex.com/the-blocksize-war-chapter-12-bitcoin-unlimited/)
+[Оригинал](https://farside.co.uk/the-blocksize-war-chapter-12-bitcoin-unlimited/)
 
 {{< details "Оглавление" "..." >}}
 
