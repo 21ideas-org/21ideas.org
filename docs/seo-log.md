@@ -1,8 +1,25 @@
 # SEO change log
 
-## SEO-002 · Duplicate output paths
+## SEO-003 · Complete hreflang sets
 
 **2026-12-17 · Verified locally · Production check pending**
+
+Translated pages listed only the other language in HTML. The head template
+now includes the current page as well, matching the existing `ru-RU` and `en`
+sitemap links. Untranslated pages still omit hreflang.
+
+The [regression test](../tests/hreflang.test.cjs) found 666 mismatches on
+`a075be27` and none after the fix. All 333 pairs had reciprocal HTTPS links
+including self. All 260 untranslated pages retained zero language links.
+The sitemap index and both language sitemaps were byte-identical across
+builds. All 926 canonical URLs and 51 Article dateModified values stayed
+unchanged. All 26 tests passed, including duplicate output detection.
+
+After deployment, compare live HTML language links with both sitemaps.
+
+## SEO-002 · Duplicate output paths
+
+**Completed · 2026-12-17 · Verified in production**
 
 Reserved `/calendar/` for the Bitcoin calendar and linked the digest directly
 from the Russian menu. Removed the hidden copy of the monetary standards
@@ -15,8 +32,14 @@ reported none. Combined language sitemaps went from 929 entries to 926 with
 the same 926 unique URLs. Russian RSS went from 369 entries to 368 distinct
 GUIDs without duplicates. All 25 tests passed.
 
-After deployment, verify both legacy article redirects, the calendar and
-digest destinations, the four English PoW listings and sitemap uniqueness.
+[PR #650](https://github.com/21ideas-org/21ideas.org/pull/650) merged as
+`a075be27`. After the [Pages deployment](https://github.com/21ideas-org/21ideas.org/actions/runs/50011560961),
+the live sitemaps and Russian RSS matched the local sets of 926 URLs and
+368 GUIDs with no duplicates. Both legacy article pages had the expected
+canonical and meta refresh targets. The calendar redirect and direct digest
+menu link led to separate destinations that returned HTTP 200. The English
+PoW page and feed listed the same four articles, and page 1 redirected
+to the tag page.
 
 ## SEO-001 · Page modification dates
 
