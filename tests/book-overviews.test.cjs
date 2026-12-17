@@ -1,6 +1,6 @@
 const assert = require('node:assert/strict');
 const { execFileSync } = require('node:child_process');
-const { mkdtempSync, readFileSync, rmSync } = require('node:fs');
+const { mkdtempSync, readdirSync, readFileSync, rmSync } = require('node:fs');
 const { tmpdir } = require('node:os');
 const path = require('node:path');
 const { test, describe, before, after } = require('node:test');
@@ -167,4 +167,59 @@ test('each Blocksize War chapter links to the same original as the English overv
     assert.ok(original?.includes('chapter-' + n + '-'), 'chapter ' + n);
     assert.ok(overview.includes('href=' + original + '>'), original);
   }
+});
+
+describe('Bitcoin whitepaper', () => {
+  const en = '/en/whitepaper/';
+  const ru = '/whitepaper/';
+  const title = 'Bitcoin: A Peer-to-Peer Electronic Cash System';
+
+  test('the English whitepaper links to the original PDF, attribution and Bitcoin Calendar', () => {
+    const html = page(en);
+    const article = html.match(/<article[^>]*>(.*?)<\/article>/s)[1];
+    assert.ok(html.includes('<h1>' + title + '</h1>'));
+    assert.match(html, /<meta name=description content="[^"]*Bitcoin whitepaper/);
+    assert.doesNotMatch(article, /[а-яё]|Russian|bitcoin_ru|href=\/whitepaper\//i);
+    assert.doesNotMatch(html.match(/<meta name=description [^>]+>/)[0], /Russian/i);
+    const calendar = 'https://bitcoin-calendar.org/en/events/';
+    for (const url of ['https://media.21ideas.org/epubs/whitepaper.pdf',
+      'https://x.com/pete_rizzo_/status/1587048080540684290',
+      calendar + '2008-10-31/bitcoin-whitepaper-day',
+      calendar + '2008-11-07/hal-finneys-response-to-the-bitcoin-launch-announcement',
+      calendar + '2013-04-06/bitcoin-whitepaper-embedded-onchain']) {
+      assert.ok(article.includes('href=' + url + '>'), url);
+    }
+    for (const url of [ru, en]) {
+      assert.ok(page(url).includes('rel=canonical href=' + site + url + '>'));
+      assert.ok(page(url).includes('hreflang=en href=' + site + en + ' '));
+      assert.ok(page(url).includes('hreflang=ru-RU href=' + site + ru + ' '));
+    }
+  });
+
+  test('the catalog, search and llms.txt surface the English page', () => {
+    const catalog = page('/en/books/').match(/<article[^>]*>(.*?)<\/article>/s)[1];
+    assert.ok(catalog.includes('href=' + en + '>'));
+    assert.ok(!catalog.includes('href=' + ru + '>'));
+    const file = readdirSync(destination).find(name => name.startsWith('en.search-data.') && name.endsWith('.json'));
+    const entry = JSON.parse(read(file)).find(item => item.href === en);
+    assert.match(entry.title, /Bitcoin/);
+    assert.match(entry.content, /Hal Finney/);
+    assert.doesNotMatch(entry.content, /[а-яё]/i);
+    const line = read('en/llms.txt').split('\n').find(line => line.includes('(' + site + en + ')'));
+    assert.match(line, /Bitcoin whitepaper/);
+    assert.doesNotMatch(line, /[а-яё]|Russian/i);
+  });
+
+  test('old single-item tags retain their URLs and feeds', () => {
+    for (const tag of ['сатоши', 'основы', 'криптовалюта']) {
+      const url = '/en/tags/' + tag + '/';
+      for (const suffix of ['', 'page/1/']) {
+        assert.ok(page(url + suffix).includes('http-equiv=refresh content="0; url=' + site + en + '"'));
+      }
+      assert.ok(read(url + 'index.xml').includes('<link>' + site + en + '</link>'));
+    }
+    for (const tag of ['whitepaper', 'bitcoin', 'satoshi']) {
+      assert.ok(read('en/tags/' + tag + '/index.xml').includes('<link>' + site + en + '</link>'));
+    }
+  });
 });

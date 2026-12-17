@@ -1,9 +1,16 @@
 ---
-title: "Белая книга"
-h1: "Белая книга"
-tags: ["whitepaper", "сатоши", "биткоин", "основы", "криптовалюта"]
-description: "Книги."
+title: "Bitcoin Whitepaper"
+h1: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+tags: ["whitepaper", "bitcoin", "satoshi"]
+description: "Download the Bitcoin whitepaper and discover how Satoshi Nakamoto wrote it, who replied and how the PDF ended up in the blockchain."
 url: whitepaper
+aliases:
+  - /tags/сатоши/
+  - /tags/сатоши/page/1/
+  - /tags/основы/
+  - /tags/основы/page/1/
+  - /tags/криптовалюта/
+  - /tags/криптовалюта/page/1/
 cover: /img/wp-01.webp
 bookCollapseSection: false
 bookFlatSection: false
@@ -11,42 +18,24 @@ bookToc: false
 weight: 1
 ---
 
-31 октября 2008 года Сатоши Накамото опубликовал "white paper", где впервые описал основные (но не все) характеристики будущей системы пиринговой электронной наличности. Наравне с запуском самой сети, это событие стало историческим.
+On [October 31, 2008](https://bitcoin-calendar.org/en/events/2008-10-31/bitcoin-whitepaper-day), Satoshi Nakamoto sent a message to the Cryptography mailing list with the subject line “Bitcoin P2P e-cash paper.” It contained a link to a nine-page PDF.
 
-{{< hint btc >}}
-### Загрузить PDF-файл
-- [Оригинал](https://media.21ideas.org/epubs/whitepaper.pdf)
-- [На русском](https://media.21ideas.org/epubs/bitcoin_ru.pdf)
-{{< /hint >}}
+**[Download the Bitcoin whitepaper (PDF)](https://media.21ideas.org/epubs/whitepaper.pdf)**
 
-## Интересные факты о белой книге
+## Seven facts about the Bitcoin whitepaper
 
-_Перевод_ [_ветки_](https://twitter.com/pete_rizzo_/status/1587048080540684290) _Пита Риццо_
+*Inspired by [Pete Rizzo’s thread](https://x.com/pete_rizzo_/status/1587048080540684290) on the paper’s 14th anniversary.*
 
-- White Paper Биткоина, состоит из 2736 слов! Он короче, чем «[Великая хартия вольностей](https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0%D1%8F_%D1%85%D0%B0%D1%80%D1%82%D0%B8%D1%8F_%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9)» (3550 слов), Конституция США (4543 слова) и последний законопроект об инфраструктуре США (2700 страниц). Средняя книга содержит от 70 000 до 120 000 слов.
+- **Satoshi wrote the code first.** In [a reply to Hal Finney](https://www.metzdowd.com/pipermail/cryptography/2008-November/014832.html), Satoshi explained that writing the software was the only way to be sure the design would work. The paper came afterward.
 
-- White paper вызвал **большое** обсуждение после публикации! Модераторы списка рассылки шифропанков даже вмешались в обсуждение, попросив Сатоши перенести свои идеи и непрекращающиеся разговоры в другое место.
+- **The first reference was a late addition.** In August 2008, Satoshi [emailed Adam Back](https://bitcoin-calendar.org/en/events/2008-08-20/satoshis-first-email-to-adam-back) to check the citation for Hashcash. Back pointed out a similarity to Wei Dai’s b-money. Two days later, [Satoshi asked Dai](https://bitcoin-calendar.org/en/events/2008-08-22/satoshi-reaches-out-to-wei-dai) when he had published it. In the final paper, b-money comes first on a list of eight references. Hashcash comes sixth.
 
-- Первым публичным сторонником Биткоина был Хэл Финни, но он ответил на электронное письмо только через неделю после публикации, 7 ноября. Всё это время Сатоши имел дело только с критиками его работы!
+- **The name disappears after the first page.** Search the PDF for “Bitcoin” and you’ll get just two hits. One is in the title. The other is in the web address beneath Satoshi’s name.
 
-- Слово «Bitcoin» встречается лишь 2 раза во всём документе и оба раза только в заголовке. Существует мнение, что название «Bitcoin» пришло Сатоши на поздних этапах создания. Есть свидетельства, что одними из вариантов были _«Electronic Cash»_ и _«Netcoin»_
+- **The word “blockchain” never appears.** Section 3 is called “Timestamp Server.” To explain how someone could prove that a piece of data existed at a particular time, Satoshi suggested publishing its hash in a newspaper.
 
-- Сатоши начал писать код Биткоина задолго до того как написал технический документ к нему. В одном из его сообщений он упомянул, что работал над кодом в течении 2х лет до публикации белой книги.
+- **Satoshi did the math for a 2008 desktop.** Section 7 puts a typical computer’s memory at 2 GB. At one block every ten minutes, Satoshi estimated that a year’s worth of block headers would take up just 4.2 MB.
 
-- В документе нет слова «blockchain». В описании протокола, Сатоши использовал название «Сервер временных меток» (Timestamp server) отмечая его функцию (сохранение времени для сети).
+- **Hal Finney saw a parallel with Wikipedia.** [A week after the announcement](https://bitcoin-calendar.org/en/events/2008-11-07/hal-finneys-response-to-the-bitcoin-launch-announcement), Finney wrote that he had once doubted Wikipedia could work. He thought the same ability to draw on many small contributions might help Bitcoin succeed. In January, [Finney received the first bitcoin payment from Satoshi](https://bitcoin-calendar.org/en/events/2009-01-12/first-bitcoin-transaction).
 
-- Сатоши описывал Биткоин как альтернативу «модели на основе монетного двора» используемой в старых цифровых денежных системах. Это отсылка на предыдущую работу, такую как DigiCash Дэвида Чаума, которая не была одноранговой. Скорее сеть была разделена на два уровня: банки и пользователи.
-
-- Самое распространенное слово в белой книге биткоина — «блок». Оно используется 48 раз. Блоки — пакеты транзакций, которые были отмечены временными метками в блокчейне Биткоина.
-
-- Белая книга Биткоина включает в себя 8 ссылок на другие работы, в том числе на проекты цифровых денег, такие как B-money от Веи Дай и Hashcash от Адама Бэка. Бэк — единственный упомянутый криптограф, который до сих пор активно вносит свой вклад в Биткоин.
-
-- В официальном документе говорится, что «мощность процессора» используется для генерации блоков. Сегодня так говорить было бы не совсем корректно (но и не ошибочно). Большая часть генерации выполняется специализированными компьютерами — ASIC. Они обеспечивают «вычислительную мощность», необходимую сети для работы.
-
-- Разработчики больше не работают над одним из пунктов белой книги Биткоина. В документе Сатоши делает первое «предложение по масштабированию» Биткоина, названное «Простой Проверкой Платежей» (Simple Payment Verification). Позже, разработчики отказались от него в силу его нежизнеспособности.
-
-- После череды юридических нападок, белая книга Биткоина теперь размещена на веб-сайтах по всему миру, в том числе на сайтах правительства США и города Майами. Документ находится в открытом доступе и может свободно размещаться в сети.
-
-- С момента публикации, разработчики [ведут список](https://gist.github.com/harding/dabea3d83c695e6b937bf090eddf2bb3) известных проблем в документе Сатоши, а также делают примечания об изменениях терминологии и о том, чем реализация Биткоина отличается от описанной им в белой книге.
-
-- Первый сайт, на котором была размещена техническая документация биткоина, bitcoin.org, всё ещё хранит оригинальный документ. Теперь он доступен более чем на 40 языках мира и любой человек может зайти туда и прочитать его.
+- **The paper eventually became part of Bitcoin itself.** On April 6, 2013, someone [embedded the entire PDF in a single Bitcoin transaction](https://bitcoin-calendar.org/en/events/2013-04-06/bitcoin-whitepaper-embedded-onchain). You can still find it in block 230,009.
