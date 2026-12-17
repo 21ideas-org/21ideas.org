@@ -15,11 +15,11 @@ weight: 1
 
 Explore books on Bitcoin, economics and individual sovereignty. The book overviews link to English sources and Russian translations.
 
-{{< details "Белая книга Биткоина" "...">}}
+{{< details "Bitcoin Whitepaper" "...">}}
 
-![cover](/img/wp-01.webp)
+![Bitcoin whitepaper](/img/wp-01.webp)
 
-Оригинальная работа Сатоши Накамото по-прежнему рекомендуется к [прочтению](/whitepaper/) всем, кто изучает принципы работы Биткоина.
+[Bitcoin: A Peer-to-Peer Electronic Cash System](/en/whitepaper/) by Satoshi Nakamoto. Download the original paper and discover seven facts about its history.
 
 {{< /details >}}
 

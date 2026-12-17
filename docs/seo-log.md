@@ -1,8 +1,31 @@
 # SEO change log
 
-## SEO-011 · Vestnik archive and daily digest subscriptions
+## SEO-012 · English Bitcoin whitepaper overview
 
 **Verified locally · Production check pending**
+
+On `005b4e95`, /en/whitepaper/ repeated the Russian article and the
+English book catalog linked to /whitepaper/. Added seven historical facts
+with links to the original PDF, six English
+Bitcoin Calendar cards and Satoshi’s reply to Hal Finney. Verified the
+links and checked the paper against the hosted PDF. The catalog now
+links to /en/whitepaper/. English search and llms.txt identify the paper
+in English. The Russian article, both canonical URLs and the reciprocal
+language links on the two whitepaper pages are unchanged.
+
+The sitemap went from 841 to 838 pages. Three single-item English tag
+archives (сатоши, основы, криптовалюта) and their page/1/ URLs now redirect
+to the overview. The Russian tag pages no longer advertise those archives
+as translations. All 317 feed paths remain available. No HTML paths were
+lost. The English bitcoin tag gained a seventh page.
+
+All three new [checks](../tests/book-overviews.test.cjs) failed on the
+baseline. All 77 tests passed locally. After deployment, verify the live
+catalog, PDF, calendar links, search, llms.txt, language links and retired tag paths.
+
+## SEO-011 · Vestnik archive and daily digest subscriptions
+
+**Completed · 2026-12-17 · Verified in production**
 
 On `2b8ca835`, both RSS pages promised new Vestnik issues and all 841
 menu buttons led to the Russian page. The updated pages link to the
@@ -20,9 +43,15 @@ are unchanged. The sitemap still contains 841 pages with unchanged
 canonical and hreflang destinations. All five new [archive checks](../tests/vestnik-archive.test.cjs)
 failed on the baseline. All 74 tests passed after the changes.
 
-After deployment, verify the live notice, both historical entries, the
-archive pages and localized subscription links. The notice becomes
-available to existing subscribers when their readers refresh the feed.
+[PR #659](https://github.com/21ideas-org/21ideas.org/pull/659) merged as
+`005b4e95`. After the [Pages deployment](https://github.com/21ideas-org/21ideas.org/actions/runs/50077142263),
+all 841 live pages had the expected RSS menu destinations. Verified both
+subscription pages, the archive and both issues. The live Vestnik feed
+and both llms.txt files matched the tested build byte for byte. Across
+317 feeds the notice appeared once, only in Vestnik. Existing GUIDs,
+links and publication dates were preserved. Neither feed retained broken
+issue fragments. Further RSS work is deferred to
+[issue #660](https://github.com/21ideas-org/21ideas.org/issues/660).
 
 ## SEO-010 · Direct links to published pages
 
