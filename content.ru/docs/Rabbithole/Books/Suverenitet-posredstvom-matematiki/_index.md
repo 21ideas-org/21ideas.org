@@ -7,6 +7,7 @@ description: "Книга о Биткоине, которая отлично по
 url: suverenitet-posredstvom-matematiki
 aliases: ['/book-stm']
 bookCollapseSection: true
+bookChapterLanguageFallback: true
 bookFlatSection: false
 bookToc: false
 weight: 3

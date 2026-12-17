@@ -6,6 +6,14 @@
     {{ $translations = merge $translations (dict .Language.Lang .) }}
   {{ end }}
 {{ end }}
+{{/* Chapter fallback is for manual navigation only. Real translations take precedence. */}}
+{{ with .Parent }}
+  {{ if .Params.bookChapterLanguageFallback }}
+    {{ range .Translations }}
+      {{ $translations = merge $translations (dict .Language.Lang .) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
 {{ range .Translations }}
   {{ $translations = merge $translations (dict .Language.Lang .) }}
 {{ end }}

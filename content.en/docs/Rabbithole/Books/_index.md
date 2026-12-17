@@ -27,11 +27,11 @@ weight: 1
 Эта книга отлично подойдет новичкам, желающим понять основы работы Биткоина и причины его значимости. Книга [доступна в формате epub](https://media.21ideas.org/epubs/inventing-bitcoin.epub). Узнать больше о книге и прочитать ее прямо на сайте можно, посетив страничку "[Изобретаем Биткоин](/izobretaem-bitkoin/)".
 {{< /details >}}
 
-{{< details "Cуверенитет посредством математики" "...">}}
+{{< details "Bitcoin: Sovereignty Through Mathematics" "...">}}
 
 {{% image src="/img/149.webp#center" /%}}
 
-Эта книга Кнута Сванхольма — пожалуй моя любимая работа, призванная познакомить новичка с Биткоином. Автор затрагивает самые острые проблемы современного общества — как экономические, так и социальные. Делитесь этой работой с родными и близкими; это — лучший способ заинтересовать их в путешествии сквозь кроличью нору Биткоина. Книга [доступна в формате epub](https://media.21ideas.org/epubs/stm.epub). Узнать больше о книге и прочитать ее прямо на сайте можно, посетив страничку [Cуверенитет посредством математики](/suverenitet-posredstvom-matematiki/)
+[Bitcoin: Sovereignty Through Mathematics](/en/sovereignty-through-mathematics/) by Knut Svanholm. Find the original English edition or read the free Russian translation by 21ideas.
 {{< /details >}}
 
 {{< details "Война за размер блока" "...">}}
