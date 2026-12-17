@@ -13,9 +13,9 @@ weight: 8
 
 1. [Что такое сеть Лайтнинг?](/chto-takoe-laitning)
 
-2. [Лайтнинг-кошельки](/lightning-wallets)
+2. [Лайтнинг-кошельки](/lajtning-koshelki/)
 
-2. [Лайтнинг-адреса](/lightning-addresses)
+2. [Лайтнинг-адреса](/lajtning-adresa/)
 
 3. [Приватность в сети Lightning](/privatnost-v-lajtning)
 

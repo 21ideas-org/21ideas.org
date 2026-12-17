@@ -15,7 +15,7 @@ weight: 8
 31 декабря 2024 года команда Mutiny Wallet отключила веб-версию кошелька и убрала приложение из App Store и Google Play. Подробности опубликованы в [графике закрытия и ответах на частые вопросы](https://blog.mutinywallet.com/mutiny-timeline/). Это архивное руководство.
 {{< /hint >}}
 
-Недавно я послушал эпизод [SLP551](https://fountain.fm/episode/JLUwVlKLRjkUpbffvQEC), в котором  [@stephanlivera](https://stacker.news/stephanlivera) и [@benthecarman](https://stacker.news/benthecarman) рассказывали о кошельке Mutiny. Бен наглядно описал несложный процесс начала работы с Mutiny — простая отправка ссылки подключает вас непосредственно к [сети Лайтнинг](/what-is-lightning-network). Мне уже давно было интересно узнать о Mutiny, так что самое время проверить его в деле. Давайте окунемся глубже и посмотрим, что же это такое.
+Недавно я послушал эпизод [SLP551](https://fountain.fm/episode/JLUwVlKLRjkUpbffvQEC), в котором  [@stephanlivera](https://stacker.news/stephanlivera) и [@benthecarman](https://stacker.news/benthecarman) рассказывали о кошельке Mutiny. Бен наглядно описал несложный процесс начала работы с Mutiny — простая отправка ссылки подключает вас непосредственно к [сети Лайтнинг](/chto-takoe-laitning/). Мне уже давно было интересно узнать о Mutiny, так что самое время проверить его в деле. Давайте окунемся глубже и посмотрим, что же это такое.
 
 {{< hint btc>}}
 Перевод [руководства](https://stacker.news/items/467711/r/Tony) от [@runningbitcoin](https://stacker.news/runningbitcoin).
@@ -37,7 +37,7 @@ weight: 8
 - Федерации
 
 {{< hint btc >}}
-Помимо Mutiny представлено множество кошельков, которые подойдут как новичку, так и опытному пользователю. Советуем ознакомиться с нашим сравнительным гидом по Лайтнинг-кошелькам [здесь](/lightning-wallets).
+Помимо Mutiny представлено множество кошельков, которые подойдут как новичку, так и опытному пользователю. Советуем ознакомиться с нашим сравнительным гидом по Лайтнинг-кошелькам [здесь](/lajtning-koshelki/).
 {{< /hint >}}
 
 ## Начало работы с кошельком Mutiny
