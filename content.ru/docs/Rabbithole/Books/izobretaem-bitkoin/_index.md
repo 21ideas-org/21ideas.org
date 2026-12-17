@@ -7,6 +7,7 @@ description: "Книга о Биткоине, которая отлично по
 url: izobretaem-bitkoin
 aliases: ['/book-inventing-bitcoin']
 bookCollapseSection: true
+bookChapterLanguageFallback: true
 bookFlatSection: false
 bookToc: false
 weight: 2

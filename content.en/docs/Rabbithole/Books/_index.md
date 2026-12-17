@@ -20,11 +20,11 @@ weight: 1
 
 {{< /details >}}
 
-{{< details "Изобретаем Биткоин" "...">}}
+{{< details "Inventing Bitcoin" "...">}}
 
 {{% image src="/img/148.webp#center" /%}}
 
-Эта книга отлично подойдет новичкам, желающим понять основы работы Биткоина и причины его значимости. Книга [доступна в формате epub](https://media.21ideas.org/epubs/inventing-bitcoin.epub). Узнать больше о книге и прочитать ее прямо на сайте можно, посетив страничку "[Изобретаем Биткоин](/izobretaem-bitkoin/)".
+[Inventing Bitcoin](/en/inventing-bitcoin/) by Yan Pritzker. Discover how Bitcoin works, get a free English copy from Swan Bitcoin or read the Russian translation by 21ideas.
 {{< /details >}}
 
 {{< details "Bitcoin: Sovereignty Through Mathematics" "...">}}
