@@ -2,7 +2,7 @@
 title: "Bitcoin Does Not Waste Energy"
 h1: "Bitcoin Does Not Waste Energy"
 cover: /img/mining.webp
-tags: ["bitcoin", "economics", "gradually then suddenly", pow", "proof-of-work"]
+tags: ["bitcoin", "economics", "gradually then suddenly", "pow", "proof-of-work"]
 description: ""
 url: gradually-then-suddenly/bitcoin-does-not-waste-energy
 date: 2019-08-16

@@ -5,7 +5,6 @@ cover: /img/antifragile.webp
 tags: ["биткоин", "экономика", "постепенно затем внезапно", "инфляция"]
 description: "Бананы растут на деревьях. Деньги — нет, а биткоин — это сила, которая пробуждает всех к той реальности, которая всегда была реальностью."
 url: pzv/bitkoin-antihrupok
-aliases: ['/theory-economics-bitcoin-is-common-sense']
 date: 2020-05-01
 bookFlatSection: false
 bookToc: true
