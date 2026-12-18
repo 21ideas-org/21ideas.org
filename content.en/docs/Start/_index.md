@@ -24,3 +24,7 @@ Read [Satoshi Nakamoto’s whitepaper](/en/whitepaper/). Sections 2 through 5 ex
 ## 3. What can others see?
 
 Bitcoin’s transaction history is public. [Bitcoin Privacy: Best Practices](/en/privacy/best-practices/) explains how separate payments can become linked to the same person.
+
+## Next steps
+
+Ready to put the basics into practice? [Using Bitcoin](/en/start/guide/) covers buying bitcoin, choosing a wallet, making payments and protecting your backup.
