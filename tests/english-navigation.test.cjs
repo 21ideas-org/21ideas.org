@@ -89,8 +89,15 @@ test('Using Bitcoin preserves the illustrated guide and beginner route', () => {
   const originals = images(article('/start/guide/'));
   assert.ok(originals.length > 0);
   assert.ok(originals.includes('/img/129.webp'));
-  assert.deepEqual(images(guide), originals.map(src =>
-    src === '/img/129.webp' ? '/img/hwws/trezor-t.webp' : src));
+  assert.ok(originals.includes('/img/131.webp'));
+  const localized = {
+    '/img/129.webp': '/img/hwws/trezor-t.webp',
+    '/img/131.webp': '/img/bitrefill-en.webp',
+  };
+  assert.deepEqual(images(guide), originals.map(src => localized[src] ?? src));
+  for (const src of Object.values(localized)) {
+    assert.ok(readFileSync(path.join(output, src)).length > 0, src);
+  }
   assert.doesNotMatch(guide, /coldcard/i);
   assert.match(guide, /href=https:\/\/sec\.21ideas\.org\/en\/>Bitcoin Security Watcher/);
   for (const dest of ['start/start', 'how-to-hold-private-keys', 'privacy/no-kyc', 'seedsigner']) {
@@ -120,7 +127,7 @@ test('Using Bitcoin points readers to English walkthroughs and omits retired rec
   for (const href of ['/en/hodl-hodl/', '/en/electrum/', 'https://opensats.org/donate']) {
     assert.ok(guide.includes('href=' + href + '>'), href);
   }
-  assert.doesNotMatch(guide, /in Russian|Russian translation|kucoin|\/join\/TONYB|svtv\.org|roskomsvoboda/i);
+  assert.doesNotMatch(guide, /in Russian|Russian translation|kucoin|raivo|\/join\/TONYB|svtv\.org|roskomsvoboda/i);
   assert.doesNotMatch(guide, /href="?\/(?!en\/)/);
 });
 

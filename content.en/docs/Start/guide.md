@@ -144,9 +144,9 @@ A bitcoin debit card can help you spend your bitcoin at merchants that accept th
 
 ### Buying gift cards with bitcoin
 
-{{% image "/img/131.webp" "Gift card catalog on Bitrefill" /%}}
+{{% image "/img/bitrefill-en.webp" "Bitrefill’s US gift card catalog showing Amazon, Etsy, Groupon, and eBay" /%}}
 
-You can use bitcoin to buy gift cards for brands such as Sportmaster, Ozon, and IKEA, depending on the provider and your region. [Bitrefill](https://www.bitrefill.com/) is one service that sells gift cards and mobile top-ups for bitcoin.
+You can use bitcoin to buy gift cards for brands such as Amazon and Etsy, depending on the provider and your region. [Bitrefill](https://www.bitrefill.com/) is one service that sells gift cards and mobile top-ups for bitcoin.
 
 ---
 
@@ -188,7 +188,7 @@ Be especially careful with emails and social media messages that appear to come 
 
 A hardware wallet is an optional layer of protection. It keeps your signing keys offline and, with self-custody, reduces your exposure to exchange failures. Always check transaction details on the signing device when it has a trusted display. You can still lose funds to phishing, a compromised seed phrase, or a transaction you approve by mistake.
 
-Enable two-factor authentication wherever it’s available on exchanges and other services you use. An authenticator app such as [Raivo OTP](https://github.com/raivo-otp/ios-application#readme) on iOS or [Aegis](https://getaegis.app/) on Android is generally preferable to codes sent by SMS.
+Enable two-factor authentication wherever it’s available on exchanges and other services you use. An authenticator app is generally preferable to codes sent by SMS. On Android, one option is [Aegis](https://getaegis.app/).
 
 Losing both your wallet and its recovery information can mean losing access to your bitcoin permanently. Back up your seed phrase and store it securely, separate from the wallet. Keep any other information your setup requires for recovery, such as a passphrase or multisig configuration. It can be worth keeping backups for old, empty wallets in case you ever need to recover funds sent to them.
 
