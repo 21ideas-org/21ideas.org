@@ -325,4 +325,4 @@ Every day, a lot of new people are trying out Bitcoin. They have realized that a
 
 ---
 
-_Have you enjoyed our guide to the basics of Bitcoin? Skip ahead to [practical part](/en/start/guide) of Intro to Bitcoin, where we cover the basics of interacting with Bitcoin - everything from buying to the possibilities of spending bitcoin, how to store it, and the basics of how to ensure the security and privacy of interacting with Bitcoin.👇_
+_Continue with [Using Bitcoin](/en/start/guide/) to learn how to buy your first sats, choose a wallet and check a payment before you send it._

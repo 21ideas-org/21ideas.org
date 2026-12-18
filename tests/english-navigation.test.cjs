@@ -13,7 +13,7 @@ const site = 'https://21ideas.org';
 const routes = {
   '/en/': ['intro', 'start', 'theory', 'practice', 'rabbithole', 'feedback', 'contribute'],
   '/en/intro/': ['start', 'theory', 'practice', 'rabbithole'],
-  '/en/start/': ['start/start', 'whitepaper', 'privacy/best-practices'],
+  '/en/start/': ['start/start', 'start/guide', 'whitepaper', 'privacy/best-practices'],
   '/en/rabbithole/': ['books', 'inventing-bitcoin', 'the-blocksize-war']
 };
 
@@ -80,4 +80,57 @@ test('retired media and tag URLs still lead to the Russian originals', () => {
       assert.ok(read(url + 'index.xml').includes('<link>' + site + encodeURI(target) + '</link>'));
     }
   }
+});
+
+test('Using Bitcoin preserves the illustrated guide and beginner route', () => {
+  const url = '/en/start/guide/';
+  const guide = article(url);
+  const images = html => [...html.matchAll(/<img [^>]*src="?([^" >]+)/g)].map(match => match[1]);
+  const originals = images(article('/start/guide/'));
+  assert.ok(originals.length > 0);
+  assert.ok(originals.includes('/img/129.webp'));
+  assert.deepEqual(images(guide), originals.map(src =>
+    src === '/img/129.webp' ? '/img/hwws/trezor-t.webp' : src));
+  assert.doesNotMatch(guide, /coldcard/i);
+  assert.match(guide, /href=https:\/\/sec\.21ideas\.org\/en\/>Bitcoin Security Watcher/);
+  for (const dest of ['start/start', 'how-to-hold-private-keys', 'privacy/no-kyc', 'seedsigner']) {
+    assert.ok(guide.includes('href=/en/' + dest + '/>'), dest);
+  }
+  assert.ok(article('/en/start/start/').includes('href=' + url + '>'));
+  assert.ok(page('/en/basics-bitcoin-guide-practical/').includes('url=' + site + url + '"'));
+});
+
+test('Using Bitcoin is indexed as an English practical guide', () => {
+  const url = '/en/start/guide/';
+  const search = JSON.parse(read(readdirSync(output).find(f => /^en\.search-data.*\.json$/.test(f))));
+  const entry = search.find(item => item.href === url);
+  assert.ok(entry);
+  const full = read('en/llms-full.txt').split('#### [Using Bitcoin](' + site + url + ')')[1].split('\n#### ')[0];
+  for (const text of [entry.content, full]) {
+    assert.doesNotMatch(text, /not yet available in English|[а-яё]/i);
+    assert.match(text, /hardware wallet/i);
+    assert.match(text, /confirmations/i);
+  }
+  const listing = read('en/llms.txt').split('\n').find(line => line.includes('(' + site + url + ')'));
+  assert.match(listing, /wallet/i);
+});
+
+test('Using Bitcoin points readers to English walkthroughs and omits retired recommendations', () => {
+  const guide = article('/en/start/guide/');
+  for (const href of ['/en/hodl-hodl/', '/en/electrum/', 'https://opensats.org/donate']) {
+    assert.ok(guide.includes('href=' + href + '>'), href);
+  }
+  assert.doesNotMatch(guide, /in Russian|Russian translation|kucoin|\/join\/TONYB|svtv\.org|roskomsvoboda/i);
+  assert.doesNotMatch(guide, /href="?\/(?!en\/)/);
+});
+
+test('Using Bitcoin distinguishes the Trezor store from the disclosed referral link', () => {
+  const guide = article('/en/start/guide/');
+  assert.ok(guide.includes('href=https://trezor.io/>Trezor</a>'));
+  const links = guide.match(/<a [^>]*affil\.trezor\.io[^>]*>[^<]*<\/a>/g) || [];
+  assert.equal(links.length, 1);
+  assert.ok(links[0].includes('https://affil.trezor.io/SH19H'));
+  assert.match(links[0], /rel="?sponsored/);
+  assert.match(links[0], /referral link/i);
+  assert.match(guide, /referral link<\/a>[^<]*discount[^<]*commission/i);
 });

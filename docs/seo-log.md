@@ -1,8 +1,32 @@
 # SEO change log
 
+## SEO-014 · Using Bitcoin in English
+
+**Approved and verified locally · Production check pending**
+
+On `d5097624`, all 295 English sitemap pages linked to a placeholder
+at /en/start/guide/. Translated Tony’s Russian guide, retaining all 17
+headings and eight illustrations. Replaced the COLDCARD example and
+image with Trezor and linked to Bitcoin Security Watcher for alerts.
+Disclosed the sponsored Trezor link alongside a direct store link.
+Linked to English Hodl Hodl and Electrum guides and OpenSats. Omitted
+Russian-only references and the KuCoin recommendation. Clarified ATM
+identification, Lightning support, backups, confirmations and price risk.
+Updated the next steps in Start and Bitcoin Basics.
+
+The guide now links to eight distinct internal destinations instead of
+one. Verified the guide in the English search index and both llms files.
+The original Russian article, all 827 sitemap URLs, 1,495 HTML paths,
+317 feed paths, canonical and hreflang destinations were preserved.
+
+The [guide checks](../tests/english-navigation.test.cjs) caught the
+placeholder and missing links in earlier drafts. All 87 tests passed
+after revision. After deployment, recheck both entry points, the legacy
+alias, illustrations, referral disclosure, links and search results.
+
 ## SEO-013 · English navigation and reading lists
 
-**Verified locally · Production check pending**
+**Completed · 2026-12-17 · Verified in production**
 
 On `12cd247f`, the English homepage and introduction sent readers to
 seven Russian destinations. Start had no body text and Rabbithole still
@@ -21,8 +45,13 @@ content links to English destinations and none to Russian pages.
 The new [navigation checks](../tests/english-navigation.test.cjs) failed
 on all six baseline cases. All 83 tests passed after the changes.
 
-After deployment, verify the four routes, localized links, search,
-llms.txt, llms-full.txt and the retired media and tag URLs.
+[PR #662](https://github.com/21ideas-org/21ideas.org/pull/662) merged as
+`d5097624`. After the [Pages deployment](https://github.com/21ideas-org/21ideas.org/actions/runs/50105503919),
+all 827 live sitemap URLs matched the tested build. Verified the four
+English pages, their 19 internal links, the Russian media pages and the
+English search index. Both English llms files matched the build. All
+19 retired HTML paths pointed to the expected Russian destinations
+and all 11 retired feeds linked to the corresponding collections.
 
 ## SEO-012 · English Bitcoin whitepaper overview
 
