@@ -106,3 +106,21 @@ test('Hugo renders audio only on the published Russian chapters, before its text
     rmSync(destination, { recursive: true, force: true });
   }
 });
+
+test('an embedded podcast loads the player once inside the article', () => {
+  const destination = mkdtempSync(path.join(tmpdir(), '21ideas-podcast-'));
+  try {
+    execFileSync('hugo', ['--buildDrafts', '--noBuildLock', '--destination', destination], {
+      cwd: path.join(__dirname, '..'), stdio: 'pipe'
+    });
+    const html = readFileSync(path.join(destination, 'posts/waystone/index.html'), 'utf8');
+    const article = html.match(/<article class="markdown">([\s\S]*?)<\/article>/)?.[1];
+    assert.equal(html.match(/data-audio-player/g)?.length, 1);
+    assert.match(article, /<audio controls preload="none"/);
+    assert.match(article, /<source src="https:\/\/audio\.21ideas\.org\/podcasts\/streams\/[^"]+\.mp3"/);
+    assert.match(html, /audio-player[^"\s<>]*\.css/);
+    assert.match(html, /audio-player-init[^"\s<>]*\.js/);
+  } finally {
+    rmSync(destination, { recursive: true, force: true });
+  }
+});

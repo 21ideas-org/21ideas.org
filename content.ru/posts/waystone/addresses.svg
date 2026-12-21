@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="710" viewBox="0 0 760 710" role="img" aria-labelledby="title desc">
+  <title id="title">Два поступления по 0,1 BTC</title>
+  <desc id="desc">У одного адреса общий ключ для двух платежей. У двух свежих адресов с разными ключами трата первого платежа не раскрывает второй ключ.</desc>
+  <style>
+    svg { font: 27px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #333; text-anchor: middle }
+    .box { fill: #f8f9fa; stroke: #adb5bd; stroke-width: 2 }
+    .route { stroke: #ff9500; stroke-width: 5; fill: none }
+    .unused { stroke: #adb5bd; stroke-width: 3; stroke-dasharray: 9 8; fill: none }
+    .strong { font-weight: 700 }
+    @media (prefers-color-scheme: dark) {
+      svg { fill: #e9ecef }
+      .box { fill: rgba(255,255,255,.1); stroke: rgba(255,255,255,.2) }
+      .unused { stroke: rgba(255,255,255,.5) }
+    }
+  </style>
+  <text x="380" y="44" font-size="35" class="strong">Два поступления по 0,1 BTC</text>
+  <text x="380" y="92" font-size="29">Вы тратите только первые 0,1 BTC</text>
+  <rect class="box" x="12" y="123" width="736" height="273" rx="7"/>
+  <text x="380" y="167" font-size="31" class="strong">Один адрес</text>
+  <path class="route" d="M380 188v117"/>
+  <text x="196" y="227" font-size="29">Потрачено 0,1 BTC</text>
+  <text x="196" y="280" font-size="30" class="strong">Показан ключ А</text>
+  <text x="564" y="227" font-size="29">Осталось 0,1 BTC</text>
+  <text x="564" y="280" font-size="30" class="strong">Нужен ключ А</text>
+  <text x="380" y="359" font-size="30" class="strong">Ключ для остатка уже виден</text>
+  <rect class="box" x="12" y="419" width="736" height="273" rx="7"/>
+  <text x="380" y="463" font-size="31" class="strong">Два адреса с разными ключами</text>
+  <path class="route" d="M380 484v117"/>
+  <text x="196" y="523" font-size="29">Потрачено 0,1 BTC</text>
+  <text x="196" y="576" font-size="30" class="strong">Показан ключ А</text>
+  <text x="564" y="523" font-size="29">Осталось 0,1 BTC</text>
+  <text x="564" y="576" font-size="30" class="strong">Нужен ключ Б</text>
+  <text x="380" y="655" font-size="30" class="strong">Ключ для остатка ещё скрыт</text>
+</svg>

@@ -114,6 +114,21 @@
     }
   }
 
+  .post-caption {
+    font-size: .8rem;
+    line-height: 1.35;
+    text-align: center;
+    color: var(--gray-500);
+  }
+
+  > .post-caption {
+    margin: .5rem 0 1.5rem;
+  }
+
+  > :is(table, .audio-player):has(+ .post-caption) {
+    margin-bottom: 0;
+  }
+
   .imageWrapper {
     margin: 1.5em 0;
     text-align: center;

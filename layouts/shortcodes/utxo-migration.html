@@ -1,0 +1,82 @@
+{{- /* Galaxy Research, block 978754. Labels at 100% and 25% are independently rounded.
+       Columns: threshold, count, BTC share, full-capacity label, quarter-capacity value, unit. */ -}}
+{{- $rows := slice
+  (slice "Все выходы" "159,6 млн" "100" "121 дн." 483 "дн.")
+  (slice "от 0,0001" "63,8 млн" "99,99" "58 дн." 234 "дн.")
+  (slice "от 0,001" "38,7 млн" "99,95" "35 дн." 140 "дн.")
+  (slice "от 0,01" "17,1 млн" "99,6" "16 дн." 63 "дн.")
+  (slice "от 0,1" "5,2 млн" "97,7" "5 дн." 20 "дн.")
+  (slice "от 1" "1,1 млн" "91,6" "1,1 дн." 4.3 "дн.")
+  (slice "от 10" "164 661" "80,2" "4,1 ч" 16.4 "ч")
+  (slice "от 100" "22 830" "57,4" "32 мин" 2.1 "ч")
+-}}
+{{- $id := printf "migration-%d" .Ordinal -}}
+<style>
+.utxo-time {font-size:.88rem;line-height:1.35;font-variant-numeric:tabular-nums}
+.utxo-time fieldset {border:0;padding:0;margin:0;min-width:0}
+.utxo-time legend {font-weight:600;padding:0;margin-bottom:.55rem}
+.utxo-time input {position:absolute;opacity:0;width:1px;height:1px}
+.utxo-time label {display:inline-block;text-align:center;width:calc((100% - 1em) / 3);padding:.6rem 0;border-radius:4px;background:var(--gray-100);cursor:pointer;font-weight:600}
+.utxo-time input:checked + label {background:var(--color-link);color:#222}
+.utxo-time input:focus-visible + label {outline:2px solid currentColor;outline-offset:3px}
+.utxo-time [data-share] {display:none}
+.utxo-time input[value="100"]:checked ~ * [data-share="100"],
+.utxo-time input[value="25"]:checked ~ * [data-share="25"],
+.utxo-time input[value="10"]:checked ~ * [data-share="10"] {display:inline}
+.utxo-time .ut-row {display:grid;grid-template-columns:1.15fr 1fr 1.1fr;gap:.22rem;text-align:right;padding:.42rem 0}
+.utxo-time .ut-row > :first-child {text-align:left}
+.utxo-time .ut-head {margin-top:.65rem;font-size:.78rem;border-bottom:1px solid var(--gray-200);align-items:end}
+.utxo-time small {display:block;font-size:.76rem;font-weight:400}
+.utxo-time .ut-axis {display:flex;justify-content:space-between;font-size:.76rem;margin-top:.45rem}
+.utxo-time .ut-track {display:flex;grid-column:1/-1;background:linear-gradient(to right,transparent 49.8%,var(--gray-500) 49.8% 50.2%,transparent 50.2%),var(--gray-100);border-radius:3px}
+.utxo-time .ut-track i {height:7px;border-radius:3px;background:var(--color-link)}
+.utxo-time .imageWrapper {margin:.6rem 0 0}
+</style>
+<figure class="utxo-time">
+  <fieldset>
+    <legend>Сколько места в каждом блоке отвести под переводы?</legend>
+    {{ range $share := slice 100 25 10 }}
+      <input type="radio" name="{{ $id }}" id="{{ $id }}-{{ $share }}" value="{{ $share }}" {{ if eq $share 100 }}checked{{ end }}>
+      <label for="{{ $id }}-{{ $share }}">{{ $share }}%</label>
+    {{ end }}
+    <div class="ut-axis" aria-hidden="true">
+      <span>0</span>
+      <span data-share="100">½ года</span><span data-share="100">1 год</span>
+      <span data-share="25">1 год</span><span data-share="25">2 года</span>
+      <span data-share="10">2 года</span><span data-share="10">4 года</span>
+    </div>
+    <div role="table" aria-label="Время перевода всех выходов от указанной суммы" aria-live="polite">
+      <div class="ut-row ut-head" role="row">
+        <strong role="columnheader">Сумма, BTC<small>Число UTXO</small></strong>
+        <strong role="columnheader">Доля всех BTC</strong>
+        <strong role="columnheader">Время</strong>
+      </div>
+      {{ range $row := $rows }}
+        {{ $quarter := index $row 4 }}
+        {{ $unit := index $row 5 }}
+        {{ $days := float $quarter }}
+        {{ if eq $unit "ч" }}{{ $days = div $days 24.0 }}{{ end }}
+        <div class="ut-row" role="row">
+          <span role="rowheader">{{ index $row 0 }}<small>{{ index $row 1 }}</small></span>
+          <span role="cell">{{ index $row 2 }}%</span>
+          <strong role="cell">
+            <span data-share="100">{{ index $row 3 }}</span>
+            <span data-share="25">{{ replace (string $quarter) "." "," }} {{ $unit }}</span>
+            <span data-share="10">{{ replace (printf "%.6g" (mul (float $quarter) 2.5)) "." "," }} {{ $unit }}</span>
+          </strong>
+          <span class="ut-track" aria-hidden="true">
+            {{ range $share, $years := dict "100" 1 "25" 2 "10" 4 }}
+              {{ $duration := div (mul $days 25.0) (float $share) }}
+              <i data-share="{{ $share }}" style="width:{{ div (mul $duration 100.0) (mul $years 365.0) }}%"></i>
+            {{ end }}
+          </span>
+        </div>
+      {{ end }}
+    </div>
+    <div><small data-share="10">Для 10% приведена оценка по округлённым данным Galaxy для 25%. Время увеличено в 2,5 раза.</small></div>
+  </fieldset>
+  <figcaption class="imageWrapper post-caption">
+    <p>Шкала времени меняется вместе с долей блока. В каждую строку входят все выходы от указанной суммы и выше.</p>
+    {{ with .Inner | strings.TrimSpace }}<p>{{ . | markdownify }}</p>{{ end }}
+  </figcaption>
+</figure>
