@@ -1,0 +1,16 @@
+{{- $src := .Get "src" -}}
+{{- $svg := .Page.Resources.GetMatch $src -}}
+{{- $query := "(prefers-color-scheme: dark)" -}}
+{{- /* Select the palette in the page even when embedded SVGs inherit a light scheme. */ -}}
+{{- $content := replace $svg.Content (print "@media " $query) "@media all" -}}
+{{- if eq $content $svg.Content -}}
+  {{- errorf "Missing dark palette in %s at %s" $src .Position -}}
+{{- end -}}
+{{- $path := replace $svg.RelPermalink ".svg" "-dark.svg" -}}
+{{- $dark := resources.FromString (strings.TrimPrefix "/" $path) $content -}}
+{{- if .Inner }}<div class="imageWrapper">{{ end }}
+<picture>
+  <source media="{{ $query }}" srcset="{{ $dark.RelPermalink }}">
+  <img src="{{ $src }}" alt="{{ .Get "alt" }}">
+</picture>
+{{- with .Inner }}{{ . }}</div>{{ end -}}
