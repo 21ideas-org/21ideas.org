@@ -31,9 +31,7 @@ Bitcoin address: `bc1q805dq3u6t76nd5av3jdln0vy6zxt4y5djem4s5`
 
 ![onchain](/img/0.webp)
 
----
-
-You can also support the project by going to our [page](https://tallycoin.app/@21ideas/) on Tallycoin.<---> 
+<---> 
 
 ## Lightning
 Lightning address: 
