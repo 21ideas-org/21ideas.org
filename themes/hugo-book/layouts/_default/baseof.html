@@ -27,7 +27,7 @@
       </div>
     </aside>
 
-    <div class="book-page book-page-{{ .Kind }}">
+    <div class="book-page book-page-{{ .Kind }}{{ with .Params.pageClass }} {{ . }}{{ end }}">
       <header class="book-header">
         {{ partial "docs/header" (dict "Page" . "ShowToc" $showMobileToc) }}
         {{ if $showMobileToc }}
