@@ -64,7 +64,7 @@ languages:
           url: https://gm.21ideas.org/
           weight: 3
         - name: Сторожевая вышка
-          url: https://sec.21ideas.org
+          url: https://tower21.org/ru/
           weight: 5
 
 menu:
