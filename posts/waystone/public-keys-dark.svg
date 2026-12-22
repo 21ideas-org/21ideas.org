@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="445" viewBox="0 0 760 445" role="img" aria-labelledby="title desc">
+  <title id="title">Когда публичный ключ виден в блокчейне</title>
+  <desc id="desc">18 декабря 2026 года ключи были видны для 5,65 млн BTC. Из них 3,79 млн приходились на повторное использование адресов и 1,86 млн на P2PK и Taproot.</desc>
+  <metadata>Glassnode · https://quantum.glassnode.com/data/quantum.json · 2026-12-18</metadata>
+  <style>
+    svg { font: 26px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-variant-numeric: tabular-nums; fill: #333 }
+    .heading { font-weight: 700; font-size: 32px }
+    .grid { stroke: #dee2e6; stroke-width: 1.5 }
+    .gray { fill: #dee2e6 }
+    .line { color: #646c74 }
+    .accent { fill: #ff9500 }
+    .pale { fill: #ffcb80 }
+    @media all {
+      svg { fill: #e9ecef }
+      .grid { stroke: #596169 }
+      .gray { fill: #868e96 }
+      .line { color: #ced4da }
+    }
+  </style>
+  <text class="heading" x="15" y="39">Для 28,1% BTC публичный ключ уже виден</text>
+  <text x="15" y="80">5,65 млн BTC из 20,13 млн · 18 декабря 2026</text>
+  <defs><clipPath id="bar"><rect x="15" y="112" width="730" height="55" rx="8"/></clipPath></defs>
+  <g clip-path="url(#bar)">
+    <rect x="15.00" y="112" width="137.42" height="55" class="accent"/>
+    <rect x="152.42" y="112" width="67.59" height="55" class="pale"/>
+    <rect x="220.01" y="112" width="524.99" height="55" class="gray"/>
+  </g>
+  <rect x="15" y="199" width="21" height="21" rx="3" class="accent"/>
+  <text x="52" y="219">Повторное использование адреса</text>
+  <text x="52" y="254" font-weight="700">3,79 млн BTC</text>
+  <text x="745" y="235" text-anchor="end" class="heading">18,8%</text>
+  <path class="grid" d="M15 271H745"/>
+  <rect x="15" y="284" width="21" height="21" rx="3" class="pale"/>
+  <text x="52" y="304">Ключ виден сразу (P2PK и Taproot)</text>
+  <text x="52" y="339" font-weight="700">1,86 млн BTC</text>
+  <text x="745" y="320" text-anchor="end" class="heading">9,3%</text>
+  <path class="grid" d="M15 356H745"/>
+  <rect x="15" y="369" width="21" height="21" rx="3" class="gray"/>
+  <text x="52" y="389">Ключ не виден в блокчейне</text>
+  <text x="52" y="424" font-weight="700">14,47 млн BTC</text>
+  <text x="745" y="405" text-anchor="end" class="heading">71,9%</text>
+</svg>

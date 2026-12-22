@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="824" height="584" viewBox="0 0 824 584" role="img" aria-labelledby="title desc">
+  <title id="title">Сокращение остатка BTC в выходах с раскрытыми ключами или скриптами за 1–13 декабря 2026 года</title>
+  <desc id="desc">Наибольшее снижение пришлось на P2SH, 561 705 BTC. Затем идут P2PKH, 179 198 BTC, P2TR, 48 564 BTC, P2WPKH, 43 136 BTC, P2WSH, 25 422 BTC и P2PK, 20 250 BTC.</desc>
+  <style>
+    /* Same palette as themes/hugo-book/assets/_defaults.scss. */
+    svg {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-variant-numeric: tabular-nums;
+      fill: #333;
+    }
+    .background { fill: white }
+    .divider { stroke: #e9ecef; stroke-width: 2 }
+    .bars { fill: #ff9500 }
+    @media all {
+      svg { fill: #e9ecef }
+      .background { fill: #343a40 }
+      .divider { stroke: rgba(255, 255, 255, 0.2) }
+    }
+  </style>
+  <rect class="background" width="824" height="584"/>
+  <g>
+    <text x="32" y="51" font-size="36" font-weight="700">Снижение остатка по типам выходов</text>
+    <text x="32" y="92" font-size="29">Выходы с раскрытым ключом или скриптом</text>
+    <path class="divider" d="M32 119H792M32 504H792"/>
+    <g font-size="32">
+      <text x="32" y="169">P2SH</text>
+      <text x="32" y="230">P2PKH</text>
+      <text x="32" y="291">P2TR</text>
+      <text x="32" y="352">P2WPKH</text>
+      <text x="32" y="413">P2WSH</text>
+      <text x="32" y="474">P2PK</text>
+    </g>
+    <g class="bars">
+      <rect x="188" y="135" width="442" height="42"/>
+      <rect x="188" y="196" width="141.01" height="42"/>
+      <rect x="188" y="257" width="38.21" height="42"/>
+      <rect x="188" y="318" width="33.94" height="42"/>
+      <rect x="188" y="379" width="20" height="42"/>
+      <rect x="188" y="440" width="15.93" height="42"/>
+    </g>
+    <g font-size="33" font-weight="700" text-anchor="end">
+      <text x="792" y="169">561 705</text>
+      <text x="792" y="230">179 198</text>
+      <text x="792" y="291">48 564</text>
+      <text x="792" y="352">43 136</text>
+      <text x="792" y="413">25 422</text>
+      <text x="792" y="474">20 250</text>
+    </g>
+    <g font-size="27">
+      <text x="32" y="553">1–13 декабря 2026 · BTC</text>
+      <text x="792" y="553" text-anchor="end">Kumar &amp; Sahay, табл. V</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Bitcoin Whitepaper | 21ideas</title>
+    <link>https://21ideas.org/en/whitepaper/</link>
+    <description>This tag feed has been retired. Visit the Bitcoin whitepaper page to download the original PDF.</description>
+    <item>
+      <title>Bitcoin Whitepaper</title>
+      <link>https://21ideas.org/en/whitepaper/</link>
+      <guid>https://21ideas.org/en/whitepaper/</guid>
+    </item>
+  </channel>
+</rss>

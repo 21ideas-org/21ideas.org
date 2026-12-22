@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="476" viewBox="0 0 760 476" role="img" aria-labelledby="title desc">
+  <title id="title">Taproot при совместной трате</title>
+  <desc id="desc">В выходе записан публичный ключ. Узел проверяет подпись по ключу из выхода. Возврат через год — условие скрыто.</desc>
+  <style>
+    svg { font: 27px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #333; text-anchor: middle }
+    .box { fill: #f8f9fa; stroke: #adb5bd; stroke-width: 2 }
+    .route { stroke: #ff9500; stroke-width: 5; fill: none }
+    .unused { stroke: #adb5bd; stroke-width: 3; stroke-dasharray: 9 8; fill: none }
+    .strong { font-weight: 700 }
+    @media all {
+      svg { fill: #e9ecef }
+      .box { fill: rgba(255,255,255,.1); stroke: rgba(255,255,255,.2) }
+      .unused { stroke: rgba(255,255,255,.5) }
+    }
+  </style>
+  <text x="380" y="40" font-size="34" class="strong">Taproot · совместный платёж</text>
+  <rect class="box" x="115" y="68" width="530" height="100" rx="5"/>
+  <text x="380" y="105">При получении виден</text>
+  <text x="380" y="144" class="strong">Публичный ключ</text>
+  <path class="unused" d="M380 168V208H565V253"/>
+  <path class="route" d="M380 168V208H195V246m-10-10 10 10 10-10"/>
+  <rect class="box" x="14" y="256" width="362" height="132" rx="5"/>
+  <rect class="box" x="384" y="256" width="362" height="132" rx="5"/>
+  <path class="route" d="M15 258H375"/>
+  <text x="195" y="310" class="strong">Совместная трата</text>
+  <text x="195" y="353">Общая подпись</text>
+  <text x="565" y="310" class="strong">Возврат через год</text>
+  <text x="565" y="353">Условие скрыто</text>
+  <text x="380" y="449">Узел проверяет подпись по ключу из выхода</text>
+</svg>

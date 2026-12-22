@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="575" viewBox="0 0 760 575" role="img" aria-labelledby="title desc">
+  <title id="title">SHRINCS · без сохранения состояния</title>
+  <desc id="desc">Ключи восстановлены. Номер следующего ключа неизвестен, но платёж можно подписать без счётчика.</desc>
+  <style>
+    svg { font: 27px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #333; text-anchor: middle }
+    .box { fill: #f8f9fa; stroke: #adb5bd; stroke-width: 2 }
+    .route { stroke: #ff9500; stroke-width: 5; fill: none }
+    .unused { stroke: #adb5bd; stroke-width: 3; stroke-dasharray: 9 8; fill: none }
+    .strong { font-weight: 700 }
+    @media all {
+      svg { fill: #e9ecef }
+      .box { fill: rgba(255,255,255,.1); stroke: rgba(255,255,255,.2) }
+      .unused { stroke: rgba(255,255,255,.5) }
+    }
+  </style>
+  <text x="380" y="44" font-size="35" class="strong">SHRINCS · без сохранения состояния</text>
+  <text x="380" y="91" font-size="29">Кошелёк восстановлен из сид-фразы</text>
+  <rect class="box" x="12" y="136" width="352" height="152" rx="7"/>
+  <rect class="box" x="396" y="136" width="352" height="152" rx="7"/>
+  <text x="188" y="198" font-size="32" class="strong">Ключи</text>
+  <text x="188" y="247" font-size="29">восстановлены</text>
+  <text x="572" y="173" font-size="28" class="strong">Номер следующего</text>
+  <text x="572" y="208" font-size="28" class="strong">ключа</text>
+  <text x="572" y="247" font-size="29">неизвестен</text>
+  <path class="route" d="M188 288V326H380M572 288V326H380"/>
+  <path class="route" d="M380 326v48m-10-11 10 11 10-11"/>
+  <rect class="box" x="15" y="390" width="730" height="110" rx="7"/>
+  <text x="380" y="435" font-size="31" class="strong">Кошелёк подписывает платёж</text>
+  <text x="380" y="476" font-size="29">без счётчика одноразовых ключей</text>
+  <text x="380" y="550" font-size="29">Размер подписи — 5 777 байт</text>
+</svg>

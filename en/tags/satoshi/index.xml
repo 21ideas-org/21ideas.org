@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Satoshi on 21ideas</title><link>https://21ideas.org/en/tags/satoshi/</link><description>Recent content in Satoshi on 21ideas</description><generator>Hugo</generator><language>en</language><lastBuildDate>Thu, 17 Dec 2026 19:23:32 +0400</lastBuildDate><atom:link href="https://21ideas.org/en/tags/satoshi/index.xml" rel="self" type="application/rss+xml"/><item><title>Bitcoin Whitepaper</title><link>https://21ideas.org/en/whitepaper/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://21ideas.org/en/whitepaper/</guid><description>&lt;p&gt;On &lt;a href="https://bitcoin-calendar.org/en/events/2008-10-31/bitcoin-whitepaper-day"&gt;October 31, 2008&lt;/a&gt;, Satoshi Nakamoto sent a message to the Cryptography mailing list with the subject line “Bitcoin P2P e-cash paper.” It contained a link to a nine-page PDF.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://media.21ideas.org/epubs/whitepaper.pdf"&gt;Download the Bitcoin whitepaper (PDF)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="seven-facts-about-the-bitcoin-whitepaper"&gt;
+ Seven facts about the Bitcoin whitepaper
+ &lt;a class="anchor" href="#seven-facts-about-the-bitcoin-whitepaper"&gt;#&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Satoshi wrote the code first.&lt;/strong&gt; In &lt;a href="https://www.metzdowd.com/pipermail/cryptography/2008-November/014832.html"&gt;a reply to Hal Finney&lt;/a&gt;, Satoshi explained that writing the software was the only way to be sure the design would work. The paper came afterward.&lt;/p&gt;</description></item><item><title>Was Satoshi a Greedy Miner?</title><link>https://21ideas.org/en/was-satoshi-a-greedy-miner/</link><pubDate>Fri, 16 Sep 2022 00:00:00 +0000</pubDate><guid>https://21ideas.org/en/was-satoshi-a-greedy-miner/</guid><description>&lt;p&gt;Technical analysis of mining behavior exhibited by an entity that is plausibly Satoshi Nakamoto.&lt;/p&gt;
+&lt;blockquote class="book-hint btc"&gt;
+ &lt;p&gt;This article by &lt;a href="https://twitter.com/lopp"&gt;Jameson Lopp&lt;/a&gt; was published in his &lt;a href="https://blog.lopp.net/was-satoshi-a-greedy-miner"&gt;blog&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://21ideas.org/contribute/"&gt;Contribute&lt;/a&gt;.&lt;/p&gt;
+
+&lt;/blockquote&gt;
+
+&lt;p&gt;If you spend enough time in the crypto ecosystem then you&amp;rsquo;ll no doubt come across arguments that some projects have unfair token distributions because they were &amp;ldquo;premined&amp;rdquo; / &amp;ldquo;instamined&amp;rdquo; / &amp;ldquo;fast mined&amp;rdquo; by the project founders, effectively enriching themselves from the initial launch of the project.&lt;/p&gt;</description></item></channel></rss>

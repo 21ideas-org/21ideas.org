@@ -1,0 +1,255 @@
+# 21ideas
+
+> Explore Bitcoin through free guides, essays and books. Start with the basics or learn how Bitcoin works in practice.
+> Daily Bitcoin news digest — [GM, bitcoiner](https://gm.21ideas.org/en/).
+
+## Docs
+- [Start](https://21ideas.org/en/start/): A short reading list on Bitcoin transactions, mining and privacy, with links to the original whitepaper and beginner guides.
+- [Theory](https://21ideas.org/en/theory/)
+- [Practice](https://21ideas.org/en/practice/)
+- [Rabbithole](https://21ideas.org/en/rabbithole/): Explore Bitcoin through books and essays by Yan Pritzker, Jonathan Bier and Giacomo Zucco.
+
+### Start
+- [Bitcoin Basics](https://21ideas.org/en/start/start/): Basic Bitcoin guide for newcomers.
+- [Using Bitcoin](https://21ideas.org/en/start/guide/): A practical guide to buying, storing, and spending bitcoin, with tips for keeping your wallet and transactions secure.
+- [Don’t Play Shitcoin Gambling Games](https://21ideas.org/en/shitcoin-gambling-games/)
+
+### Theory
+- [Economics](https://21ideas.org/en/economics/)
+- [Security](https://21ideas.org/en/security/)
+- [Privacy](https://21ideas.org/en/privacy/)
+- [Protocol](https://21ideas.org/en/protocol/)
+- [History](https://21ideas.org/en/history/)
+- [Philosophy](https://21ideas.org/en/philosophy/)
+- [Future](https://21ideas.org/en/future/)
+- [Lightning](https://21ideas.org/en/lightning/)
+
+#### Economics
+- [Gradually, Then Suddenly](https://21ideas.org/en/gradually-then-suddenly/)
+- [Discovering Bitcoin](https://21ideas.org/en/discovering-bitcoin/)
+- [Bitcoin Is Not Harmful For The Environment](https://21ideas.org/en/bitcoin-is-not-harmful-for-the-environment/)
+- [The Seven Network Effects of Bitcoin](https://21ideas.org/en/seven-network-effects-of-bitcoin/)
+- [Masters and Slaves of Money](https://21ideas.org/en/masters-and-slaves-of-money/)
+- [Structural Adjustment](https://21ideas.org/en/structural-adjustment/): The IMF and World Bank do not seek to fix poverty, but only to enrich creditor nations. Could Bitcoin create a better global economic system for the developing world?
+- [In Defense Of Deflation](https://21ideas.org/en/in-defense-of-deflation/)
+- [Comparison of Monetary Standards](https://21ideas.org/en/comparison-of-monetary-standards/)
+- [Petrodollar Negative Effects](https://21ideas.org/en/petrodollar-negative-effects/)
+- [Shelling Out: The Origins of Money](https://21ideas.org/en/shelling-out/): The precursors of money, along with language, enabled early modern humans to solve problems of cooperation that other animals cannot – including problems of reciprocal altruism, kin altruism, and the mitigation of aggression.
+- [Bitcoin and the Rhythms of History](https://21ideas.org/en/bitcoin-rhythms-of-history/)
+- [Bitcoin & the HOPF Cycle of the Internet](https://21ideas.org/en/bitcoin-and-the-hopf-cycle-of-the-internet/)
+- [Money, blockchains, and social scalability](https://21ideas.org/en/money-blockchains-and-social-scalability/)
+- [What Is Money](https://21ideas.org/en/what-is-money/)
+- [Only The Strong Survive](https://21ideas.org/en/only-the-strong-survive/): A Philosophical, Technical, and Economic Critique of Prospects in “Crypto” Beyond Bitcoin.
+- [Dollar-Cost Averaging](https://21ideas.org/en/dollar-cost-averaging/)
+- [Jevons Paradox: Contrary Truth](https://21ideas.org/en/jevons-paradox/)
+
+##### Gradually, Then Suddenly
+- [Intro](https://21ideas.org/en/gradually-then-suddenly/intro/)
+- [Bitcoin Can’t Be Copied](https://21ideas.org/en/gradually-then-suddenly/bitcoin-cant-be-copied/)
+- [Bitcoin Is Not Too Volatile](https://21ideas.org/en/gradually-then-suddenly/bitcoin-is-not-too-volatile/)
+- [Bitcoin Does Not Waste Energy](https://21ideas.org/en/gradually-then-suddenly/bitcoin-does-not-waste-energy/)
+- [Bitcoin is Not Too Slow](https://21ideas.org/en/gradually-then-suddenly/bitcoin-is-not-too-slow/)
+- [Bitcoin Fixes This](https://21ideas.org/en/gradually-then-suddenly/bitcoin-fixes-this/)
+- [Bitcoin, Not Blockchain](https://21ideas.org/en/gradually-then-suddenly/bitcoin-not-blockchain/)
+- [Bitcoin is Not Backed by Nothing](https://21ideas.org/en/gradually-then-suddenly/bitcoin-is-not-backed-by-nothing/)
+- [Bitcoin is Not a Pyramid Scheme](https://21ideas.org/en/gradually-then-suddenly/bitcoin-is-not-a-pyramid-scheme/)
+- [Bitcoin Cannot be Banned](https://21ideas.org/en/gradually-then-suddenly/bitcoin-cannot-be-banned/)
+- [Bitcoin is Not for Criminals](https://21ideas.org/en/gradually-then-suddenly/bitcoin-is-not-for-criminals/)
+- [Bitcoin Obsoletes All Other Money](https://21ideas.org/en/gradually-then-suddenly/bitcoin-obsoletes-all-other-money/)
+- [Bitcoin is a Rally Cry](https://21ideas.org/en/gradually-then-suddenly/bitcoin-is-a-rally-cry/)
+- [Bitcoin is Common Sense](https://21ideas.org/en/gradually-then-suddenly/bitcoin-is-common-sense/)
+- [Bitcoin is Antifragile](https://21ideas.org/en/gradually-then-suddenly/bitcoin-is-antifragile/)
+- [Bitcoin is One for All](https://21ideas.org/en/gradually-then-suddenly/bitcoin-is-one-for-all/)
+- [Bitcoin is the Great Definancialization](https://21ideas.org/en/gradually-then-suddenly/bitcoin-is-the-great-definancialization/)
+
+##### Discovering Bitcoin
+- [Introduction](https://21ideas.org/en/discovering-bitcoin/intro/): Welcome to the introduction to a series of seven articles, entitled “Discovering Bitcoin: A Brief Overview From Cavemen to the Lightning Network.”
+- [About Time](https://21ideas.org/en/discovering-bitcoin/about-time/): In part one of Giacomo Zucco’s “Discovering Bitcoin” series, he reimagines the period of monetary history prior to fiat money.
+- [About People](https://21ideas.org/en/discovering-bitcoin/about-people/): Giacomo Zucco continues his Discovering Bitcoin series, building on ideas around growing wealth and exploring the concepts of exchange, specialization and “darkness.”
+- [Introducing Money](https://21ideas.org/en/discovering-bitcoin/introducing-money/): In part three of Giacomo Zucco’s “Discovering Bitcoin” series, he explores the concepts of scarcity, liquidity and social “hardness” of goods.
+- [A Wrong Turn (New Plan Needed)!](https://21ideas.org/en/discovering-bitcoin/a-wrong-turn-new-plan-needed/): In part four of Giacomo Zucco’s “Discovering Bitcoin” series, he explores the concepts of virtualization, monopolies and decentralization.
+- [Digital Scarcity](https://21ideas.org/en/discovering-bitcoin/digital-scarcity/): In the fifth installment of Giacomo Zucco’s “Discovering Bitcoin” series, he explores concepts of scarcity in the “virtual” world, energy consumption and digital “hardness.”
+- [Digital Contracts](https://21ideas.org/en/discovering-bitcoin/digital-contracts/): In the sixth installment of Giacomo Zucco’s “Discovering Bitcoin” series, he explores concepts of proving ownership, smart contracts and CoinJoins.
+- [The Missing Pieces](https://21ideas.org/en/discovering-bitcoin/the-missing-pieces/): In the conclusion to the “Discovering Bitcoin” series, Giacomo Zucco explores concepts of unique chronology, mining fees and off-chain transactions.
+
+#### Security
+- [Bitcoin Wallets: How, Why and When to Hold Your Own Private Keys](https://21ideas.org/en/how-to-hold-private-keys/)
+- [What is a bitcoin seed phrase and how does it work?](https://21ideas.org/en/seed/)
+- [Ultimate guide to storing your bitcoin seed phrase backups](https://21ideas.org/en/seed-security/)
+- [Is your passphrase strong enough?](https://21ideas.org/en/passphrase/)
+- [What is multisig?](https://21ideas.org/en/what-is-multisig/): Why multisig is the best approach for long-term cold storage for most people, and how to make the most of it for your generational wealth.
+- [The best Bitcoin hardware wallets](https://21ideas.org/en/hwws/): An overview of the most popular devices, including Trezor, Ledger, Coldcard, and more.
+- [Multisig Part I: Why Multisig?](https://21ideas.org/en/multisig-1/)
+- [Multisig Part II: Single Keys are the Foundation of Multisignature](https://21ideas.org/en/multisig-2/)
+
+#### Privacy
+- [Bitcoin Privacy: Best Practices](https://21ideas.org/en/privacy/best-practices/): There is a sacred realm of privacy where essential rights and liberties into which the law, generally speaking, must not intrude.
+- [no-KYC only. Avoid the creep](https://21ideas.org/en/privacy/no-kyc/)
+- [Bitcoin Privacy](https://21ideas.org/en/wiki-bitcoin-privacy/): While Bitcoin can support strong privacy, many ways of using it are usually not very private. With a proper understanding of the technology, bitcoin can indeed be used in a very private and anonymous way.
+- [Bitcoin Becomes Critical](https://21ideas.org/en/bitcoin-becomes-critical/): An EU draft resolution calling for a “balance” between encryption and surveillance once again underscored the need for technologies like Bitcoin.
+- [BIP47, the ugly duckling](https://21ideas.org/en/bip47-the-ugly-duckling/): One of the most important scourges on the Bitcoin protocol is address reuse. The transparency and distribution of the network makes this practice dangerous for the user's privacy. To avoid problems related to this, it is advisable to use a new blank receiving address for any new payment.
+- [Understanding Bitcoin Privacy with OXT](https://21ideas.org/en/privacy/oxt/)
+- [CoinJoin Overview](https://21ideas.org/en/privacy/coinjoin/)
+- [Bitcoin Fungibility](https://21ideas.org/en/bitcoin-fungibility/): Presentation on the current state of the Bitcoin ecosystem in terms of fungibility and privacy issues
+- [#FreeSamourai](https://21ideas.org/en/freesamourai/): Samourai Wallet's founders were arrested, indicted, and charged despite following the law.
+
+##### Understanding Bitcoin Privacy with OXT
+- [Part 1: Chain Analysis And Transaction Privacy](https://21ideas.org/en/privacy/oxt-1/)
+- [Part 2: Chain Analysis Core Concepts](https://21ideas.org/en/privacy/oxt-2/)
+- [Part 3: Defences Against Chain Analysis](https://21ideas.org/en/privacy/oxt-3/)
+- [Part 4: Applying Chain Analysis Concepts To Improve User Privacy](https://21ideas.org/en/privacy/oxt-4/)
+
+#### Protocol
+- [Who Controls Bitcoin Core?](https://21ideas.org/en/who-controls-bitcoin-core/): Understanding how the focal point of Bitcoin development operates.
+- [Bitcoin's Eternal Struggle](https://21ideas.org/en/bitcoins-eternal-struggle/): Как Биткоин процветает на грани порядка и хаоса.
+- [On Bitcoin’s UX](https://21ideas.org/en/on-bitcoins-ux/): В Биткоин-пространстве продолжается дискуссия на тему пользовательского опыта (UX). Биткоин до сих пор выглядит странно, неуклюже и порой сложно. Таким же был и, возможно, до сих пор остается интернет
+- [Bitcoin: Digital Gold or Peer-to-Peer Cash?](https://21ideas.org/en/bitcoin-digital-gold-or-ecash/)
+- [Bitcoin Governance](https://21ideas.org/en/bitcoin-governance/)
+- [Trusted Third Parties are Security Holes](https://21ideas.org/en/trusted-third-parties/)
+- [21 Million is Non-Negotiable](https://21ideas.org/en/21-million-is-non-negotiable/)
+- [Proof of Work, a pictorial essay](https://21ideas.org/en/proof-of-work/)
+- [Proof of stake is a scam](https://21ideas.org/en/proof-of-stake-is-a-scam/)
+- [Was Satoshi a Greedy Miner?](https://21ideas.org/en/was-satoshi-a-greedy-miner/): Technical analysis of mining behavior exhibited by an entity that is plausibly Satoshi Nakamoto.
+- [What Is SegWit](https://21ideas.org/en/segwit/)
+- [What Is Taproot](https://21ideas.org/en/taproot/)
+- [The Coercion Of Ethereum's Difficulty Bomb](https://21ideas.org/en/coercion-of-ethereums-difficulty-bomb/): The perpetual Ethereum difficulty bomb is evidence that blockchains can be coercive, and Bitcoin is evidence that they don’t have to be.
+- [Understanding the RGB protocol](https://21ideas.org/en/rgb/)
+- [Bitcoin Difficulty Adjustment](https://21ideas.org/en/difficulty/): The Difficulty Adjustment is the great missing innovation that made Bitcoin work.
+- [Bitcoin address types](https://21ideas.org/en/bitcoin-address-types/)
+- [Myths About the Bitcoin Halving](https://21ideas.org/en/myths-about-halving/): The next Bitcoin halving is almost here. We explore whether the halving is priced in, if other coins are a model for Bitcoin, and fear of a mining death spiral.
+- [SHA256 and Bitcoin Mining Walkthrough](https://21ideas.org/en/mining-walkthrough/): How is Bitcoin defended by energy? And what is a nonce? These questions and more are answered within!
+- [What Is UTXO And How To Manage Them](https://21ideas.org/en/protocol/utxo/)
+- [Transaction Size](https://21ideas.org/en/transaction-size/)
+- [On Ossification](https://21ideas.org/en/on-ossification/): An impassioned argument for why we should continue striving to improve the Bitcoin protocol.
+
+##### What Is UTXO And How To Manage Them
+- [What is a Bitcoin UTXO](https://21ideas.org/en/protocol/utxo-1/)
+- [Too Many UTXOs: How To Avoid High Fees](https://21ideas.org/en/protocol/utxo-2/)
+- [UTXOs Privacy](https://21ideas.org/en/protocol/utxo-3/)
+
+#### History
+- [The Genesis Files](https://21ideas.org/en/gf/)
+- [Hal Finney — The Life And Death Of A Cypherpunk Legend](https://21ideas.org/en/hal-finney/)
+- [Bitcoin and Me](https://21ideas.org/en/bitcoin-and-me/)
+- [The Bitcoin Reformation](https://21ideas.org/en/bitcoin-reformation/)
+- [A complete history of Bitcoin’s consensus forks](https://21ideas.org/en/bitcoin-forks/): In this piece, we list 19 Bitcoin consensus rule changes (or 18 as an accidental one “failed”), which represents what we believe to be almost every significant such event in Bitcoin’s history. At least three of these incidents resulted in an identifiable chainsplit, lasting approximately 51, 24, and six blocks, in 2010, 2013 and 2015, respectively. 
+- [Analyzing the 2013 Bitcoin fork](https://21ideas.org/en/analyzing-2013-fork/)
+- [Ford Proposes Money Based on Energy](https://21ideas.org/en/energy-backed-money/): Henry Ford wanted to replace gold with an energy currency and stop wars with it.
+
+##### The Genesis Files
+- [Intro](https://21ideas.org/en/gf/genesis-intro/)
+- [Part I: How David Chaum’s eCash Spawned a Cypherpunk Dream](https://21ideas.org/en/gf/genesis-1/): Bitcoin and other cryptocurrencies can trace their roots to this earlier, privacy-focussed payment system for the internet.
+- [Part II: Hashcash or How Adam Back Designed Bitcoin’s Motor Block](https://21ideas.org/en/gf/genesis-2/): A look at how the technology underlying Hashcash — proof of work — would shape research into digital money for more than a decade to come.
+- [Part III: If Bitcoin Had a First Draft, Wei Dai’s B-Money Was It](https://21ideas.org/en/gf/genesis-3/): “Efficient cooperation requires a medium of exchange (money) and a way to enforce contracts,” Dai explained when he introduced b-money in November of 1998.
+- [Part IV: With Bit Gold, Szabo Was Inches Away From Inventing Bitcoin](https://21ideas.org/en/gf/genesis-4/): Digital currency, a cash for the internet, was always a central goal for the Cypherpunks. But few dived into the subject matter like Nick Szabo did.
+- [Part V: How Hal Finney’s Quest For Digital Cash Led To RPOW (And More)](https://21ideas.org/en/gf/genesis-5/): Pioneering cryptographer Hal Finney saw the need for an untraceable form of digital cash, and his work ultimately fostered the creation of Bitcoin.
+
+#### Philosophy
+- [What I've Learned From Bitcoin](https://21ideas.org/en/what-i-learned-from-bitcoin/)
+- [Why Bitcoin, Not Shitcoin](https://21ideas.org/en/not-shitcoin/): Why bitcoin is not only the best investment of our time, and the only good “crypto,” but the only moral, economic and philosophically sound place to store your wealth.
+- [Inalienable Property Rights](https://21ideas.org/en/inalienable-property-rights/)
+- [The Crypto Anarchist Manifesto](https://21ideas.org/en/crypto-anarchist-manifesto/)
+- [A Cypherpunk's Manifesto](https://21ideas.org/en/cypherpunks-manifesto/)
+- [Is Bitcoin Like the Dutch Tulip Bubble?](https://21ideas.org/en/dutch-tulip-bubble/)
+- [Everyone's a Scammer](https://21ideas.org/en/everyones-a-scammer/)
+- [The Freedom of Value](https://21ideas.org/en/freedom-of-value/)
+- [Bitcoin Is The Only Real Meme](https://21ideas.org/en/bitcoin-meme/)
+- [The Number Zero and Bitcoin](https://21ideas.org/en/number-zero-and-bitcoin/)
+- [Dear Crypto & Fiat Bros](https://21ideas.org/en/crypto-bro/)
+- [Fighting Fake Bitcoin](https://21ideas.org/en/fighting-fake-bitcoin/)
+- [Bitcoin is The Mycelium of Money](https://21ideas.org/en/bitcoin-is-the-mycelium/)
+- [Proof of Life. Why Bitcoin is a Living Organism](https://21ideas.org/en/proof-of-life/)
+- [A Most Peaceful Revolution](https://21ideas.org/en/most-peaceful-revolution/)
+- [Bitcoin Universe](https://21ideas.org/en/bitcoin-universe/)
+- [Bitcoin Dissidents](https://21ideas.org/en/bitcoin-dissidents/): The global pandemic and interwoven political and economic crises became fertile ground for Bitcoin to become a tool for human rights.
+- [Bitcoin Equals Freedom](https://21ideas.org/en/bitcoin-equals-freedom/)
+
+##### What I've Learned From Bitcoin
+- [Part I. Philosophical Teachings of Bitcoin](https://21ideas.org/en/what-i-learned-from-bitcoin-1/)
+- [Part II. Economic Teachings of Bitcoin](https://21ideas.org/en/what-i-learned-from-bitcoin-2/)
+- [Part III. Technological Teachings of Bitcoin](https://21ideas.org/en/what-i-learned-from-bitcoin-3/)
+
+#### Future
+- [Bitcoin Astronomy](https://21ideas.org/en/ba/)
+- [Hey Bitcoin, Slow Down!](https://21ideas.org/en/hey-bitcoin-slow-down/)
+- [Can Bitcoin Survive An Apocalypse?](https://21ideas.org/en/apocalypse/): Could Bitcoin stick it out like a roach, or would a worldwide collapse lead to the inevitable demise of Bitcoin?
+- [Bitcoin and Ocean Thermal Energy](https://21ideas.org/en/bitcoin-and-oceans/)
+
+##### Bitcoin Astronomy
+- [Part I](https://21ideas.org/en/ba/1/)
+- [Part II](https://21ideas.org/en/ba/2/)
+- [Part III](https://21ideas.org/en/ba/3/)
+
+#### Lightning
+- [What is Lightning Network?](https://21ideas.org/en/what-is-lightning-network/): Why do you need a Lightning Network, how does it work and how do you use it?
+- [Lightning Wallets](https://21ideas.org/en/lightning-wallets/): Today there are many wallets with support of the Lightning Network. This article will help you to choose the solution that will suit your needs.
+- [How Lightning Address Works](https://21ideas.org/en/how-lightning-address-works/)
+- [Lightning Network Privacy](https://21ideas.org/en/lightning-network-privacy/)
+- [Is Lightning centralized?](https://21ideas.org/en/is-lightning-centralized/)
+- [Lightning Network Explained](https://21ideas.org/en/lightning-network-explained/)
+- [Solutions to inbound liquidity problem](https://21ideas.org/en/inbound-liquidity-problem/): If you want to accept payments through lightning network or to properly balance your channels — your node needs to have sufficient inbound capacity. This article describes what that is and practical ways to get it.
+
+### Practice
+- [Buy](https://21ideas.org/en/practice/buy/)
+- [Hodl](https://21ideas.org/en/practice/hodl/)
+- [Interact](https://21ideas.org/en/practice/interact/)
+- [Privacy](https://21ideas.org/en/practice-privacy/)
+- [Lightning](https://21ideas.org/en/practice/lightning/)
+
+#### Buy
+- [Buy and Hodl Bitcoin for Beginners](https://21ideas.org/en/newbie-buy/): The easiest way to buy bitcoins for beginners.
+- [Buy noKYC Bitcoin with HodlHodl](https://21ideas.org/en/hodl-hodl/)
+- [RoboSats: Private P2P Exchange](https://21ideas.org/en/robosats/)
+
+#### Hodl
+- [Electrum Bitcoin Wallet](https://21ideas.org/en/electrum/)
+- [Installing Blue Wallet](https://21ideas.org/en/blue/)
+- [SeedSigner: DIY Bitcoin Signing Device](https://21ideas.org/en/seedsigner/): This comprehensive how-to guide walks you through unboxing, setting up and signing bitcoin transactions with the air-gapped SeedSigner device.
+- [What is Coldcard?](https://21ideas.org/en/coldcard/)
+
+#### Interact
+- [Why You Should Run Your Own Bitcoin Node](https://21ideas.org/en/practice/bitcoin-node/): Here’s why it's necessary to participate in the Bitcoin Core network of nodes, for six simple reasons.
+- [Orangepilling in 5 min](https://21ideas.org/en/orangepilling-in-5-min/): What do you do when you meet someone casually at a party or social event and they ask you the tiny question with the huge answer: What is Bitcoin?
+- [5 tips for teaching Bitcoin](https://21ideas.org/en/5-tips-for-teaching-bitcoin/)
+
+#### Privacy
+- [Dojo x86 Bitcoin Node Guide](https://21ideas.org/en/practice-privacy/dojo/)
+- [RoninDojo x86 Installation Guide](https://21ideas.org/en/practice-privacy/ronindojo/)
+- [GrapheneOS: De-Google your phone](https://21ideas.org/en/grapheneos/)
+
+##### Dojo x86 Bitcoin Node Guide
+- [Introduction](https://21ideas.org/en/practice-privacy/dojo-0/)
+- [Installing Bitcoin Core & Tor](https://21ideas.org/en/practice-privacy/dojo-1/)
+- [Installing Fulcrum Indexer](https://21ideas.org/en/practice-privacy/dojo-2/)
+- [Installing Mempool Explorer](https://21ideas.org/en/practice-privacy/dojo-3/)
+- [Installing Samourai Dojo](https://21ideas.org/en/practice-privacy/dojo-4/)
+- [Firewall Configuration](https://21ideas.org/en/practice-privacy/dojo-5/)
+- [Installing Package Updates](https://21ideas.org/en/practice-privacy/dojo-6/)
+
+#### Lightning
+- [Phoenix: The Non-Custodial Lightning Wallet](https://21ideas.org/en/phoenix/): How to use the Lightning Network without trusting anyone?
+- [LNbits: A Swiss knife among Lightning apps](https://21ideas.org/en/lnbits/): Today, we're going to take a look at a wallet app accessible right from the browser that boasts so many features that it's the envy of any software. This is LNbits.
+- [Alby and Nostr](https://21ideas.org/en/alby-and-nostr/)
+- [Recurring Lightning Payments](https://21ideas.org/en/zapplanner/): This guide covers the process of setting up recurring Lightning payments - both custodial and non-custodial.
+- [Lightning Liquidity Management Guide](https://21ideas.org/en/lightning-liquidity-management-guide/): Lessons learned from running a routing node on the Lightning Network.
+- [Starting with Mutiny Wallet (archive)](https://21ideas.org/en/mutiny/)
+
+### Rabbithole
+
+#### Books
+- [Bitcoin Whitepaper](https://21ideas.org/en/whitepaper/): Download the Bitcoin whitepaper and discover how Satoshi Nakamoto wrote it, who replied and how the PDF ended up in the blockchain.
+- [Inventing Bitcoin](https://21ideas.org/en/inventing-bitcoin/): Learn how Bitcoin works with Yan Pritzker’s step-by-step guide. Get a free English copy from Swan Bitcoin or read the Russian translation by 21ideas.
+- [Bitcoin: Sovereignty Through Mathematics](https://21ideas.org/en/sovereignty-through-mathematics/): Explore Knut Svanholm’s book on Bitcoin, scarcity and individual freedom. Find the original English edition or read the free Russian translation by 21ideas.
+- [The Bullish Case for Bitcoin](https://21ideas.org/en/the-bullish-case-for-bitcoin/): Explore Vijay Boyapati’s argument for Bitcoin as a store of value. Read the original essay, listen to audiobook samples or read the book in Russian.
+- [21 Ways to Look at Bitcoin](https://21ideas.org/en/21-ways/): Explore Bitcoin as an idea, a clock and a scarce digital good. Read the published chapters of Gigi’s 21 Ways in English or Russian.
+- [The Sovereign Individual](https://21ideas.org/en/the-sovereign-individual/): Explore Davidson and Rees-Mogg’s predictions about digital money and state power. Read an English excerpt or browse the Russian translation on 21ideas.
+- [The Blocksize War](https://21ideas.org/en/the-blocksize-war/): Read all 21 chapters of Jonathan Bier’s account of Bitcoin’s block size debate in English on Farside Investors or in Russian on 21ideas.
+- [The Price of Tomorrow](https://21ideas.org/en/the-price-of-tomorrow/): Explore Jeff Booth’s argument about technology, debt and falling prices. Find the English edition or read and listen to the Russian translation.
+- [Презентации Анила](https://21ideas.org/en/anil-slides/): Анил — независимый биткоин-преподаватель, создающий наглядные визуальные слайды, объясняющие принципы работы биткоина.
+- [Биткоин-деньги](https://21ideas.org/en/bitcoin-money/): Эта книга Майкла Караса - отличный первый шаг для понимания важнейших функций и свойств денег как для самых маленьких, так и для взрослых новичков.
+- [В защиту дефляции](https://21ideas.org/en/v-zaschitu-defliazii-book/): Эта книга Филипа Багуса поясняет почему дефляция сама по себе не страшна.
+- [Дорога к рабству](https://21ideas.org/en/doroga-k-rabstvu/): Иллюстрированная версия бессмертной работы Фридриха Хайека.
+
+### Contribute
+- [Adding an Article](https://21ideas.org/en/github/): How to become a 21ideas contributor? How to add an article? This material will cover the basics of interacting with the project via GitHub and VS Code.
+
