@@ -1,0 +1,50 @@
+.video-finder:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: .5rem 1rem;
+  margin: 1.5rem 0;
+}
+.video-finder label {
+  flex: 1 1 17rem;
+  font-weight: 600;
+}
+.video-finder input {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: .5rem;
+  padding: .75rem;
+  color: inherit;
+  background: var(--gray-100);
+  font: inherit;
+  font-weight: normal;
+  border: 1px solid var(--gray-500);
+  border-radius: .35rem;
+}
+.video-finder output {
+  padding: .6rem 0;
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+}
+.markdown .video-finder ~ details {
+  margin: .65rem 0;
+  border-inline-start: 3px solid var(--color-link);
+}
+.markdown .video-finder ~ details details {
+  margin-top: .5rem;
+  background: var(--body-background);
+}
+.markdown .video-finder ~ details summary {
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.markdown .video-finder ~ details[open] > summary {
+  font-weight: 600;
+}
+.markdown .video-finder ~ details summary:hover {
+  color: var(--color-link);
+}
+.markdown .video-finder ~ details:has(details) {
+  background: var(--gray-100);
+}
