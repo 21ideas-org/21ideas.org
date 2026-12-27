@@ -1,0 +1,21 @@
+{{- $css := resources.Get "playlists.css" | minify | fingerprint -}}
+{{- $js := resources.Get "playlists.js" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+<div class="playlists">
+  {{- range .Page.Params.playlists }}
+    <section class="playlist" aria-labelledby="title-{{ .id }}">
+      <h2 id="title-{{ .id }}">{{ .title }}</h2>
+      <div class="playlist-actions">
+        <button type="button" hidden aria-expanded="false" aria-controls="player-{{ .id }}">
+          <span>Показать плеер</span><span>Закрыть плеер</span>
+        </button>
+        <a href="https://open.spotify.com/playlist/{{ .id }}">Открыть в Spotify</a>
+      </div>
+      <div id="player-{{ .id }}"></div>
+      <template>
+        <iframe title="Spotify — {{ .title }}" src="https://open.spotify.com/embed/playlist/{{ .id }}?utm_source=generator" width="100%" height="352" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      </template>
+    </section>
+  {{- end }}
+</div>
+<script defer src="{{ $js.RelPermalink }}"></script>
