@@ -1,0 +1,10 @@
+{{- $css := resources.Get "video-finder.css" | minify | fingerprint -}}
+{{- $js := resources.Get "video-finder.js" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+<div class="video-finder" hidden>
+  <label>Поиск по названию или серии
+    <input type="search" placeholder="Например, майнинг" autocomplete="off">
+  </label>
+  <output aria-live="polite"></output>
+</div>
+<script defer src="{{ $js.RelPermalink }}"></script>
