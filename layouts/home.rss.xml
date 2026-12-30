@@ -1,0 +1,25 @@
+{{- /* Navigation weights must not push recent publications out of a reader's first fetch. */ -}}
+{{- $pages := sort .Site.RegularPages "PublishDate" "desc" -}}
+{{- $limit := .Site.Config.Services.RSS.Limit -}}
+{{- if gt $limit 0 }}{{ $pages = first $limit $pages }}{{ end -}}
+{{- $hasTitle := and .Title (ne .Title .Site.Title) -}}
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ if $hasTitle }}{{ .Title }} on {{ end }}{{ .Site.Title }}</title>
+    <link>{{ .Permalink }}</link>
+    <description>Recent content {{ if $hasTitle }}in {{ .Title }} {{ end }}on {{ .Site.Title }}</description>
+    <generator>Hugo</generator>
+    <language>{{ .Site.Language.Locale }}</language>
+    <atom:link href="{{ (.OutputFormats.Get "rss").Permalink }}" rel="self" type="application/rss+xml" />
+    {{ range $pages }}
+    <item>
+      <title>{{ .Title }}</title>
+      <link>{{ .Permalink }}</link>
+      <pubDate>{{ .PublishDate.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
+      <guid>{{ .Permalink }}</guid>
+      <description>{{ .Summary | transform.XMLEscape | safeHTML }}</description>
+    </item>
+    {{ end }}
+  </channel>
+</rss>
